@@ -145,7 +145,7 @@ export function CategoryView({ category }: CategoryViewProps) {
           </div>
 
           <div className="bg-white border border-slate-200 rounded-lg p-6 sm:p-8 space-y-4">
-            <h2 className="text-xl font-bold text-slate-900">Overview & Construction Standards</h2>
+            <h2 className="text-xl font-bold text-slate-900">{category.h1}: Overview & Standards</h2>
             {category.overviewParagraphs.map((para, i) => (
               <p key={i} className="text-base text-slate-600 leading-relaxed max-w-4xl">
                 {para}

@@ -173,7 +173,7 @@ export function LocationView({ location }: LocationViewProps) {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             <div className="bg-white border border-slate-200 rounded-lg p-6">
               <h2 className="text-lg font-bold text-slate-900 mb-3">
-                {location.placeName} Stock & Dispatch Highlights
+                {location.h1}: Stock & Dispatch
               </h2>
               <ul className="space-y-2.5 text-sm text-slate-600">
                 {location.localInventoryNotes.map((note) => (

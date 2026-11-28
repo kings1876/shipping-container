@@ -7,7 +7,7 @@ export const HOME_SEO = {
   h1: 'Shipping Containers for Sale',
   title: 'Shipping Containers for Sale USA | Steelridge Containers', // 56 chars
   metaDescription:
-    'Buy new one-trip, used cargo-worthy, and modified shipping containers or container homes across the USA with direct tilt-bed delivery.', // 138 chars
+    'Buy new one-trip, used cargo-worthy, and modified shipping containers or container homes across the USA with direct tilt-bed delivery.', // 134 chars
   primaryKeyword: 'shipping container',
   keywordVolume: '60,500',
   keywordKd: '37',
@@ -27,7 +27,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     h1: 'Shipping Containers for Sale',
     title: 'Shipping Containers for Sale | Steelridge Direct USA', // 52 chars
     metaDescription:
-      'Browse new one-trip, used WWT, 10ft, 20ft, 40ft, and High Cube ISO shipping containers for sale nationwide. Direct depot pricing from $1,850.', // 143 chars
+      'Browse new one-trip, used WWT, 10ft, 20ft, 40ft, and High Cube ISO shipping containers for sale nationwide. Direct depot pricing from $1,850.', // 141 chars
     primaryKeyword: 'shipping containers for sale',
     keywordVolume: '40,500',
     keywordKd: '31',
@@ -41,7 +41,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Rows of new and used Corten steel shipping containers stocked at a US supply depot',
     kicker: 'National Inventory Hub',
     summary:
-      'Direct-sale ISO 1496-1 Corten steel shipping containers stocked across 19 US regional yards. Every unit is inspected for structural integrity, intact door gaskets, and weather-tight flooring prior to dispatch.',
+      'Shipping containers for sale at direct depot prices, from $1,850. Direct-sale ISO 1496-1 Corten steel shipping containers stocked across 19 US regional yards. Every unit is inspected for structural integrity, intact door gaskets, and weather-tight flooring prior to dispatch.',
     overviewParagraphs: [
       'Steelridge Containers sells new one-trip and inspected used ISO steel containers directly to commercial contractors, farms, municipalities, and residential landowners across all 48 contiguous states. We operate strictly as a container sales and custom fabrication supplier—we do not offer short-term rentals or equipment leasing.',
       'All standard dry-van containers are engineered from 14-gauge Corten A weathering steel with 1-1/8 inch marine-grade hardwood or bamboo subflooring over heavy structural cross-members. Select by length, height, door configuration, or condition grade below.',
@@ -143,9 +143,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'Used Containers',
     h1: 'Used Shipping Containers for Sale',
-    title: 'Used Shipping Containers for Sale | From $1,850', // 48 chars
+    title: 'Used Shipping Containers for Sale | From $1,850', // 47 chars
     metaDescription:
-      'Buy inspected Wind & Watertight and Cargo-Worthy used shipping containers from $1,850. 20ft and 40ft 2nd hand steel units delivered across the US.', // 146 chars
+      'Used shipping containers for sale from $1,850: inspected Wind & Watertight and Cargo-Worthy 20ft and 40ft steel units, delivered across the US.', // 143 chars
     primaryKeyword: 'used shipping containers for sale',
     keywordVolume: '6,600',
     keywordKd: '17',
@@ -253,9 +253,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'New / One-Trip Containers',
     h1: 'New Shipping Containers for Sale',
-    title: 'New One-Trip Shipping Containers for Sale | From $3,290', // 56 chars
+    title: 'New One-Trip Shipping Containers for Sale | From $3,290', // 55 chars
     metaDescription:
-      'Shop new one-trip shipping containers with factory lockboxes, waist-high door handles, and pristine marine paint. Direct US delivery from $3,290.', // 143 chars
+      'New shipping containers for sale from $3,290: one-trip units with factory lockboxes and clean marine paint, delivered direct across the US.', // 139 chars
     primaryKeyword: 'new shipping containers for sale',
     keywordVolume: '880',
     keywordKd: '30',
@@ -355,9 +355,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: '20ft Containers',
     h1: 'Used & New 20ft Shipping Containers for Sale',
-    title: 'Used 20 Foot Shipping Containers for Sale | From $1,850', // 56 chars
+    title: 'Used 20 Foot Shipping Containers for Sale | From $1,850', // 55 chars
     metaDescription:
-      'Shop used 20 foot shipping containers and new one-trip 20ft steel boxes from $1,850. Fits a single parking stall with 1,172 cu ft dry storage.', // 143 chars
+      'Shop used 20 foot shipping containers and new one-trip 20ft steel boxes from $1,850. Fits a single parking stall with 1,172 cu ft dry storage.', // 142 chars
     primaryKeyword: 'used 20 foot shipping containers',
     keywordVolume: '3,600',
     keywordKd: '0',
@@ -371,7 +371,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: '20ft steel shipping container positioned on flat concrete pad with open doors',
     kicker: '20-Foot Standard & High Cube',
     summary:
-      'Our most requested footprint across residential lots, farms, and construction sites. A 20ft shipping container fits comfortably inside a standard driveway or single parking space while holding the contents of a 2–3 bedroom home.',
+      'Used 20 foot shipping containers and new one-trip 20ft units, from $1,850. Our most requested footprint across residential lots, farms, and construction sites. A 20ft shipping container fits comfortably inside a standard driveway or single parking space while holding the contents of a 2–3 bedroom home.',
     overviewParagraphs: [
       'Whether you are looking for an economical used 20 foot shipping container for tool and ATV storage or a one-trip 20ft unit for an off-grid cabin build, the 20-foot standard module offers unmatched maneuverability. Tilt-bed trucks require roughly 60 feet of straight clearance to slide a 20ft unit off safely.',
       'Standard 20ft containers measure 8\'6" tall, while 20ft High Cube models add a full vertical foot (9\'6") for tall racking, HVAC clearance, or workshop conversions.',
@@ -457,9 +457,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: '40ft Containers',
     h1: 'Used & New 40ft Shipping Containers for Sale',
-    title: 'Used 40 Foot Shipping Containers for Sale | From $2,650', // 56 chars
+    title: 'Used 40 Foot Shipping Containers for Sale | From $2,650', // 55 chars
     metaDescription:
-      'Buy used 40 foot shipping containers and new 40ft units from $2,650. 320 sq ft of lockable Corten steel storage with direct flatbed or tilt delivery.', // 147 chars
+      'Used 40 foot shipping containers for sale from $2,650, plus new 40ft units. 320 sq ft of lockable Corten steel, delivered by flatbed or tilt-bed.', // 145 chars
     primaryKeyword: 'used 40 foot shipping containers for sale',
     keywordVolume: '320',
     keywordKd: '0',
@@ -473,7 +473,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: '40ft used steel shipping container ready for commercial dispatch',
     kicker: '40-Foot Standard Height (8\'6")',
     summary:
-      'Maximize your storage dollar per square foot. A 40ft standard shipping container provides 320 square feet of secure floor space—twice the capacity of a 20ft unit for roughly 35–40% more investment.',
+      'Used 40 foot shipping containers for sale from $2,650, plus new one-trip 40ft units. Maximize your storage dollar per square foot. A 40ft standard shipping container provides 320 square feet of secure floor space—twice the capacity of a 20ft unit for roughly 35–40% more investment.',
     overviewParagraphs: [
       'Used 40 foot shipping containers are the backbone of commercial inventory warehousing, agricultural feed storage, and long-span structural container builds. Every unit features 14-gauge corrugated Corten steel walls and heavy-duty double cargo doors on the end frame.',
       'Because 40ft containers require a longer rollback trailer, our dispatch coordinators verify driveway turning radii and 100-foot straight drop clearance prior to scheduling delivery.',
@@ -548,9 +548,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: '40ft High Cube',
     h1: '40ft High Cube Shipping Containers for Sale',
-    title: '40ft High Cube Shipping Container for Sale | From $2,890', // 58 chars
+    title: '40ft High Cube Shipping Container for Sale | From $2,890', // 56 chars
     metaDescription:
-      'Shop 40ft High Cube shipping containers (9\'6" tall) in used WWT and new one-trip grades. Ideal for pallet racking, equipment, and container homes.', // 146 chars
+      '40ft high cube shipping container for sale in used WWT and new one-trip grades. 9ft 6in tall for racking, equipment and container homes.', // 136 chars
     primaryKeyword: '40ft high cube shipping container for sale',
     keywordVolume: '1,900',
     keywordKd: '12',
@@ -719,9 +719,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'Side Door Containers',
     h1: 'Side Door Shipping Containers for Sale',
-    title: 'Side Door Shipping Containers for Sale | From $5,400', // 54 chars
+    title: 'Side Door Shipping Containers for Sale | From $5,400', // 52 chars
     metaDescription:
-      'Buy 20ft and 40ft open-side shipping containers with full-length bi-fold side doors for pallet forklift access and pop-up retail conversions.', // 142 chars
+      'Side door shipping containers for sale in 20ft and 40ft, with full-length bi-fold side doors for forklift access and pop-up retail builds.', // 138 chars
     primaryKeyword: 'side door shipping containers for sale',
     keywordVolume: '170',
     keywordKd: '0',
@@ -798,9 +798,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'Conex Boxes',
     h1: 'Conex Shipping Containers for Sale',
-    title: 'Conex Boxes & Shipping Containers for Sale | From $1,950', // 58 chars
+    title: 'Conex Boxes & Shipping Containers for Sale | From $1,950', // 56 chars
     metaDescription:
-      'Buy heavy-duty steel Conex boxes for sale in 10ft, 20ft, and 40ft lengths. Jobsite tool security and weatherproof ground storage shipped US-wide.', // 144 chars
+      'Conex shipping containers for sale in 10ft, 20ft and 40ft lengths. Heavy-duty steel for jobsite tool security and weatherproof storage, US-wide.', // 144 chars
     primaryKeyword: 'conex shipping containers for sale',
     keywordVolume: '140',
     keywordKd: '28',
@@ -888,9 +888,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'Wooden Containers',
     h1: 'Wooden Shipping Containers for Sale',
-    title: 'Wooden Shipping Containers & ISPM-15 Crates | Steelridge', // 58 chars
+    title: 'Wooden Shipping Containers for Sale | ISPM-15 Crates', // 52 chars
     metaDescription:
-      'Buy ISPM-15 heat-treated wooden shipping containers and export timber crates for palletized freight, machinery, and indoor warehouse storage.', // 142 chars
+      'Wooden shipping containers for sale: ISPM-15 heat-treated export crates for palletized freight, machinery and indoor warehouse storage.', // 135 chars
     primaryKeyword: 'wooden shipping containers for sale',
     keywordVolume: '260',
     keywordKd: '0',
@@ -966,9 +966,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     isHub: true,
     navLabel: 'Modified Containers',
     h1: 'Modified Shipping Containers',
-    title: 'Modified Shipping Containers | Offices, Barns & Workshops', // 59 chars
+    title: 'Modified Shipping Containers | Offices, Barns & Workshops', // 57 chars
     metaDescription:
-      'Custom modified shipping containers built to order: insulated mobile offices, workshops, roll-up doors, electrical packages, barns, and ramps.', // 143 chars
+      'Custom modified shipping containers built to order: insulated mobile offices, workshops, roll-up doors, electrical packages, barns, and ramps.', // 142 chars
     primaryKeyword: 'modified shipping containers',
     keywordVolume: '1,600',
     keywordKd: '19',
@@ -1056,7 +1056,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Container Homes for Sale',
     h1: 'Shipping Container Homes for Sale',
-    title: 'Shipping Container Homes for Sale | Turnkey From $48,500', // 59 chars
+    title: 'Shipping Container Homes for Sale | Turnkey From $48,500', // 56 chars
     metaDescription:
       'Shop turnkey shipping container homes for sale from $48,500. Studio ADUs, 1-bedroom cabins, and multi-module family homes delivered US-wide.', // 140 chars
     primaryKeyword: 'shipping container homes for sale',
@@ -1072,7 +1072,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Turnkey modern steel shipping container home on concrete piers at dusk',
     kicker: 'Turnkey Residential Modules',
     summary:
-      'Code-engineered residential shipping container homes built in our climate-controlled US facility from brand-new 20ft and 40ft High Cube Corten modules. Delivered 95% complete and ready for foundation anchoring and utility tie-in.',
+      'Shipping container homes for sale, turnkey from $48,500. Code-engineered residential shipping container homes built in our climate-controlled US facility from brand-new 20ft and 40ft High Cube Corten modules. Delivered 95% complete and ready for foundation anchoring and utility tie-in.',
     overviewParagraphs: [
       'Every Steelridge container home is built on virgin one-trip High Cube steel modules—never retired chemical or unknown-cargo used boxes. Walls are framed with galvanized steel studs, insulated with closed-cell spray foam, and finished with low-E dual-pane tempered glass, quartz counters, and high-efficiency mini-split HVAC.',
       'We supply stamped structural and MEP plan sets for local county building permit review prior to fabrication.',
@@ -1158,9 +1158,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Prefab Container Homes',
     h1: 'Prefab & Modular Shipping Container Homes',
-    title: 'Prefab Shipping Container Homes | Modular Builds From $54k', // 59 chars
+    title: 'Prefab Shipping Container Homes | Modular Builds From $54k', // 58 chars
     metaDescription:
-      'Prebuilt prefab shipping container homes engineered in a controlled US factory. Pre-plumbed, wired, insulated modular homes shipped ready to set.', // 146 chars
+      'Prebuilt prefab shipping container homes engineered in a controlled US factory. Pre-plumbed, wired, insulated modular homes shipped ready to set.', // 145 chars
     primaryKeyword: 'prefab shipping container homes',
     keywordVolume: '1,900',
     keywordKd: '19',
@@ -1176,7 +1176,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Prefabricated modular shipping container home erected on piers with timber deck',
     kicker: 'Factory-Built Modular Construction',
     summary:
-      'Avoid multi-month rural contractor delays. Our prebuilt modular container homes undergo structural welding, rough-in MEP inspections, insulation, and interior finishes indoors before shipping directly to your prepared piers.',
+      'Prefab shipping container homes built in our US factory and delivered ready to set. Avoid multi-month rural contractor delays. Our prebuilt modular container homes undergo structural welding, rough-in MEP inspections, insulation, and interior finishes indoors before shipping directly to your prepared piers.',
     overviewParagraphs: [
       'Traditional stick-built construction on remote acreage faces unpredictable labor costs and weather exposure. Prefabricated shipping container homes compress on-site assembly down to 1–3 days of crane placement and utility tie-in.',
       'Each prebuilt module arrives pre-wired to a 200-amp main panel, pre-plumbed with PEX-A manifold lines, and tested for air-tight thermal performance.',
@@ -1252,9 +1252,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     isGuideHub: true,
     navLabel: 'Container Homes Guide Hub',
     h1: 'Shipping Container Homes',
-    title: 'Shipping Container Homes: Architecture, Costs & Guides', // 55 chars
+    title: 'Shipping Container Homes: Architecture, Costs & Guides', // 54 chars
     metaDescription:
-      'Complete architectural resource for shipping container homes: engineering plans, foundation piers, insulation R-values, costs, and turnkey models.', // 143 chars
+      'Complete architectural resource for shipping container homes: engineering plans, foundation piers, insulation R-values, costs, and turnkey models.', // 146 chars
     primaryKeyword: 'shipping container homes',
     keywordVolume: '40,500',
     keywordKd: '17',
@@ -1268,7 +1268,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Two-story architectural shipping container residence with cantilevered deck',
     kicker: 'Architecture & Engineering Resource Hub',
     summary:
-      'Everything homeowners, owner-builders, and architects need to evaluate, permit, fund, and construct steel shipping container residences across the United States.',
+      'Shipping container homes explained: design, permits, costs and turnkey models. Everything homeowners, owner-builders, and architects need to evaluate, permit, fund, and construct steel shipping container residences across the United States.',
     overviewParagraphs: [
       'Shipping container homes pair industrial Corten steel structural frames with modern prefabricated comfort. Because ISO corners carry immense vertical point loads—up to 190,000 pounds per post when stacked—containers allow dramatic cantilevers and fast erection on remote pier foundations.',
       'Use this hub to explore our architectural planning guides, compare DIY container builds against factory-finished prefab homes, and review regional permitting realities before purchasing steel modules.',
@@ -1346,7 +1346,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: '3-Bedroom Container Homes',
     h1: '3-Bedroom Shipping Container Homes for Sale',
-    title: '3 Bedroom Shipping Container Homes for Sale | From $138k', // 58 chars
+    title: '3 Bedroom Shipping Container Homes for Sale | From $138k', // 56 chars
     metaDescription:
       'Shop spacious 3-bedroom shipping container homes for sale from $138,000. Multi-module 1,280 to 1,600 sq ft layouts with 2 full baths and decks.', // 143 chars
     primaryKeyword: '3 bedroom shipping container homes for sale',
@@ -1362,7 +1362,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Multi-module 3 bedroom shipping container family residence with deck and glass walls',
     kicker: 'Full-Size Family Residences (1,280–1,600 sq ft)',
     summary:
-      'Engineered from three or four joined 40ft High Cube Corten modules, our 3-bedroom shipping container homes deliver genuine family livability—featuring open-span living rooms, primary suites, walk-in closets, and two full baths.',
+      '3 bedroom shipping container homes for sale from $138,000. Engineered from three or four joined 40ft High Cube Corten modules, our 3-bedroom shipping container homes deliver genuine family livability—featuring open-span living rooms, primary suites, walk-in closets, and two full baths.',
     overviewParagraphs: [
       'Single-container homes work well for studios and weekend retreats, but full-time family living benefits from joining multiple 40ft High Cube modules side-by-side or in an L-shaped courtyard layout. Removing interior sidewalls with welded I-beam headers opens up 16-foot-wide living and kitchen spans.',
       'Available in single-story Ranch (3 × 40ft HC) and two-story Cantilever (4 × 40ft HC) configurations, each 3-bedroom home includes stamped engineering for wind and snow loads nationwide.',
@@ -1425,9 +1425,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Container Barns',
     h1: 'Shipping Container Barns for Sale',
-    title: 'Shipping Container Barns & Ag Shelters | From $16,900', // 56 chars
+    title: 'Shipping Container Barns & Ag Shelters | From $16,900', // 53 chars
     metaDescription:
-      'Shop steel shipping container barns for tractors, livestock feed, hay, and workshops. Dual-container truss canopy kits and welded steel shops.', // 141 chars
+      'Shop steel shipping container barns for tractors, livestock feed, hay, and workshops. Dual-container truss canopy kits and welded steel shops.', // 142 chars
     primaryKeyword: 'shipping container barn',
     keywordVolume: '1,600',
     keywordKd: '0',
@@ -1441,7 +1441,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Steel shipping container barn with covered equipment bay and roll-up shop doors',
     kicker: 'Agricultural & Ranch Outbuildings',
     summary:
-      'Combine two lockable steel shipping containers with a heavy-gauge arched or gable galvanized steel roof truss to create an instant, hurricane-rated ranch barn, tractor bay, and secure tack room.',
+      'Shipping container barns for tractors, hay, livestock feed and workshops. Combine two lockable steel shipping containers with a heavy-gauge arched or gable galvanized steel roof truss to create an instant, hurricane-rated ranch barn, tractor bay, and secure tack room.',
     overviewParagraphs: [
       'Traditional pole barns require extensive perimeter excavation and leave tools vulnerable to theft and rodents. A shipping container barn anchors two 20ft or 40ft containers parallel to one another (typically 20 to 30 feet apart) and spans the center bay with an engineered steel roof system.',
       'You gain two completely fire-resistant, rodent-proof enclosed workshops or tack rooms flanking a shaded 800 to 1,200 square foot covered equipment bay for tractors, RVs, and hay.',
@@ -1504,9 +1504,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Container Ramps',
     h1: 'Heavy-Duty Shipping Container Ramps for Sale',
-    title: 'Shipping Container Ramps for Sale | 15,000–30,000 lb Cap', // 59 chars
+    title: 'Shipping Container Ramps for Sale | 15,000–30,000 lb Cap', // 56 chars
     metaDescription:
-      'Shop steel shipping container ramps for forklifts, tractors, and pallet jacks. Serrated diamond-plate loading ramps rated up to 30,000 lbs.', // 140 chars
+      'Shop steel shipping container ramps for forklifts, tractors, and pallet jacks. Serrated diamond-plate loading ramps rated up to 30,000 lbs.', // 139 chars
     primaryKeyword: 'shipping container ramp',
     keywordVolume: '1,000',
     keywordKd: '0',
@@ -1520,7 +1520,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Heavy steel container loading ramp engineered for forklifts and equipment',
     kicker: 'Forklift & Equipment Loading Accessories',
     summary:
-      'Bridge the 6.5-inch step into any ground-level shipping container safely. Our all-welded steel container ramps hook directly into the container door lock bar or frame sill with anti-slip serrated traction.',
+      'Shipping container ramps rated up to 30,000 lbs for forklifts, tractors and pallet jacks. Bridge the 6.5-inch step into any ground-level shipping container safely. Our all-welded steel container ramps hook directly into the container door lock bar or frame sill with anti-slip serrated traction.',
     overviewParagraphs: [
       'Standard ISO containers sit roughly 6.5 inches above ground level on their structural bottom side rails. Driving a loaded forklift, skid steer, or lawn tractor over makeshift timber planks risks tipping and floor damage.',
       'Steelridge container ramps are fabricated from heavy structural steel angle and diamond-plate or bar-grating decking, rated from 15,000 lbs for pallet jacks and utility tractors up to 30,000 lbs for commercial warehouse forklifts.',

@@ -7,9 +7,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Texas',
     stateCode: 'TX',
     h1: 'Shipping Containers for Sale in Texas',
-    title: 'Shipping Containers for Sale in Texas | From $1,850', // 52 chars
+    title: 'Shipping Containers for Sale in Texas | From $1,850', // 51 chars
     metaDescription:
-      'Buy new and used shipping containers across Texas from depots in Houston, Dallas, and San Antonio. Direct tilt-bed delivery in 2–4 days.', // 138 chars
+      'Shipping containers for sale in Texas from $1,850, delivered from our Houston, Dallas & San Antonio yards in 2–4 business days statewide.', // 137 chars
     primaryKeyword: 'shipping containers for sale in texas',
     keywordMetrics: '170 / KD 16',
     depotName: 'Steelridge Texas Regional Network',
@@ -47,9 +47,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Houston, TX',
     stateCode: 'TX',
     h1: 'Shipping Containers for Sale in Houston, TX',
-    title: 'Shipping Containers for Sale Houston TX | From $1,850', // 55 chars
+    title: 'Shipping Containers for Sale Houston TX | From $1,850', // 53 chars
     metaDescription:
-      'Buy 20ft and 40ft shipping containers in Houston, TX direct from our East Houston yard. Lowest port-corridor pricing and 48-hour tilt-bed delivery.', // 146 chars
+      'Shipping containers for sale in Houston, TX from $1,850, delivered from our Houston, TX yard in 1–3 business days across Greater Houston.', // 137 chars
     primaryKeyword: 'shipping containers for sale houston tx',
     keywordMetrics: '390 / KD 0 · $7.47 CPC',
     depotName: 'Steelridge East Houston Yard',
@@ -87,9 +87,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Dallas, TX',
     stateCode: 'TX',
     h1: 'Shipping Containers for Sale in Dallas, TX',
-    title: 'Shipping Containers for Sale Dallas TX | From $1,950', // 54 chars
+    title: 'Shipping Containers for Sale Dallas TX | From $1,950', // 52 chars
     metaDescription:
-      'Used and new 20ft & 40ft shipping containers for sale in Dallas-Fort Worth. Direct South Dallas intermodal yard dispatch in 2–3 business days.', // 142 chars
+      'Shipping containers for sale in Dallas, TX from $1,950, delivered from our Hutchins / Dallas, TX yard in 2–3 business days across DFW Metroplex.', // 144 chars
     primaryKeyword: 'shipping containers for sale dallas tx',
     keywordMetrics: '140 / KD 10',
     depotName: 'Steelridge DFW Intermodal Depot',
@@ -127,9 +127,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'San Antonio, TX',
     stateCode: 'TX',
     h1: 'Shipping Containers for Sale in San Antonio, TX',
-    title: 'Shipping Containers for Sale San Antonio TX | Steelridge', // 58 chars
+    title: 'Shipping Containers for Sale San Antonio TX | Steelridge', // 56 chars
     metaDescription:
-      'Buy 20ft, 40ft, and modified shipping containers in San Antonio and the Texas Hill Country. Fast delivery from our I-35 South depot.', // 134 chars
+      'Shipping containers for sale in San Antonio, TX from $1,980, delivered from our San Antonio, TX yard in 2–3 business days across Bexar & Hill Country.', // 150 chars
     primaryKeyword: 'shipping containers for sale san antonio tx',
     keywordMetrics: '140 / KD 8',
     depotName: 'Steelridge Alamo Depot',
@@ -167,9 +167,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Los Angeles, CA',
     stateCode: 'CA',
     h1: 'Shipping Containers for Sale in Los Angeles, CA',
-    title: 'Shipping Containers for Sale Los Angeles CA | Steelridge', // 58 chars
+    title: 'Shipping Containers for Sale Los Angeles CA | Steelridge', // 56 chars
     metaDescription:
-      'Buy new one-trip and WWT used shipping containers in Los Angeles & Inland Empire. Low-cost SoCal depot inventory and seismic-ready container homes.', // 146 chars
+      'Shipping containers for sale in Los Angeles, CA from $1,890, delivered from our Carson / Los Angeles, CA yard in 1–3 business days across SoCal.', // 144 chars
     primaryKeyword: 'shipping containers for sale los angeles ca',
     keywordMetrics: '170 / KD 14 · $9.59 CPC',
     depotName: 'Steelridge South Bay / Carson Yard',
@@ -207,9 +207,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Phoenix, AZ',
     stateCode: 'AZ',
     h1: 'Shipping Containers for Sale in Phoenix, AZ',
-    title: 'Shipping Containers for Sale Phoenix AZ | From $2,150', // 55 chars
+    title: 'Shipping Containers for Sale Phoenix AZ | From $2,150', // 53 chars
     metaDescription:
-      'Buy heat-coated new and used 20ft & 40ft shipping containers in Phoenix, AZ. Delivered across Maricopa County, Mesa, Scottsdale, and Tucson.', // 139 chars
+      'Shipping containers for sale in Phoenix, AZ from $2,150, delivered from our Tolleson / Phoenix, AZ yard in 2–3 business days across Valley of the Sun.', // 150 chars
     primaryKeyword: 'shipping containers for sale phoenix az',
     keywordMetrics: '140 / KD 11 · $8.50 CPC',
     depotName: 'Steelridge West Phoenix Depot',
@@ -247,9 +247,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Chicago, IL',
     stateCode: 'IL',
     h1: 'Shipping Containers for Sale in Chicago, IL',
-    title: 'Shipping Containers for Sale Chicago IL | From $1,990', // 55 chars
+    title: 'Shipping Containers for Sale Chicago IL | From $1,990', // 53 chars
     metaDescription:
-      'Shop 20ft and 40ft shipping containers for sale in Chicago, IL. Direct Midwest rail hub stock with tilt-bed delivery across Chicagoland.', // 136 chars
+      'Shipping containers for sale in Chicago, IL from $1,990, delivered from our Joliet / Chicago, IL yard in 2–4 business days across Chicagoland.', // 142 chars
     primaryKeyword: 'shipping containers for sale chicago il',
     keywordMetrics: '140 / KD 12',
     depotName: 'Steelridge Chicagoland Rail Yard',
@@ -287,9 +287,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'New York',
     stateCode: 'NY',
     h1: 'Shipping Containers for Sale in New York',
-    title: 'Shipping Containers for Sale New York | NJ/NY Depot', // 53 chars
+    title: 'Shipping Containers for Sale New York | NJ/NY Depot', // 51 chars
     metaDescription:
-      'Buy new one-trip and used steel shipping containers in New York, Long Island, and Hudson Valley. Direct Port Newark corridor dispatch.', // 134 chars
+      'Shipping containers for sale in New York from $1,990. New and used 20ft and 40ft units, delivered in 2–4 business days across NY Metro & Upstate.', // 145 chars
     primaryKeyword: 'shipping containers for sale new york',
     keywordMetrics: '140 / KD 15',
     depotName: 'Steelridge NY-NJ Metro Yard',
@@ -327,9 +327,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Tampa, FL',
     stateCode: 'FL',
     h1: 'Shipping Containers for Sale in Tampa, FL',
-    title: 'Shipping Containers for Sale Tampa FL | Hurricane-Rated', // 57 chars
+    title: 'Shipping Containers for Sale Tampa FL | Hurricane-Rated', // 55 chars
     metaDescription:
-      'Buy Wind & Watertight used and new one-trip shipping containers in Tampa, FL. FBC hurricane tie-down ready units delivered across Central FL.', // 140 chars
+      'Shipping containers for sale in Tampa, FL from $2,050. New and used units from our Tampa, FL yard, delivered in 2–3 business days across Tampa Bay & I-4.', // 153 chars
     primaryKeyword: 'shipping containers for sale tampa fl',
     keywordMetrics: '110 / KD 8 · $12.50 CPC',
     depotName: 'Steelridge Tampa Bay Yard',
@@ -367,9 +367,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Kansas City, MO',
     stateCode: 'MO',
     h1: 'Shipping Containers for Sale in Kansas City, MO',
-    title: 'Shipping Containers for Sale Kansas City MO | From $2,090', // 59 chars
+    title: 'Shipping Containers for Sale Kansas City MO | From $2,090', // 57 chars
     metaDescription:
-      'Shop 20ft and 40ft shipping containers in Kansas City, MO & KS. Heavy Corten steel boxes for farms, contractors, and warehouses delivered fast.', // 141 chars
+      'Shipping containers for sale in Kansas City, MO from $2,090, delivered from our Kansas City, MO yard in 2–4 business days across MO & KS.', // 137 chars
     primaryKeyword: 'shipping containers for sale kansas city mo',
     keywordMetrics: '140 / KD 5',
     depotName: 'Steelridge Heartland Intermodal Yard',
@@ -407,9 +407,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Tulsa, OK',
     stateCode: 'OK',
     h1: 'Shipping Containers for Sale in Tulsa, OK',
-    title: 'Shipping Containers for Sale Tulsa OK | Steelridge Direct', // 59 chars
+    title: 'Shipping Containers for Sale Tulsa OK | Steelridge Direct', // 57 chars
     metaDescription:
-      'Buy 20ft and 40ft used and new shipping containers in Tulsa, OK. Direct Green Country delivery for ranches, oilfield equipment, and cabins.', // 140 chars
+      'Shipping containers for sale in Tulsa, OK from $2,150. New and used units from our Tulsa, OK yard, delivered in 2–3 business days across NE Oklahoma.', // 149 chars
     primaryKeyword: 'shipping containers for sale tulsa ok',
     keywordMetrics: '140 / KD 4',
     depotName: 'Steelridge Green Country Yard',
@@ -447,9 +447,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Oklahoma City, OK',
     stateCode: 'OK',
     h1: 'Shipping Containers for Sale in Oklahoma City, OK',
-    title: 'Shipping Containers for Sale Oklahoma City OK | From $2,150', // 60 chars
+    title: 'Shipping Containers for Sale Oklahoma City OK | From $2,150', // 59 chars
     metaDescription:
-      'New one-trip and used WWT shipping containers for sale in Oklahoma City, OK. Fast delivery to Edmond, Norman, Moore, and Central Oklahoma.', // 138 chars
+      'Shipping containers for sale in Oklahoma City, OK from $2,150, delivered from our Oklahoma City, OK yard in 2–3 business days across Central OK.', // 144 chars
     primaryKeyword: 'shipping containers for sale oklahoma city ok',
     keywordMetrics: '110 / KD 5',
     depotName: 'Steelridge Central OK Depot',
@@ -487,9 +487,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Albuquerque, NM',
     stateCode: 'NM',
     h1: 'Shipping Containers for Sale in Albuquerque, NM',
-    title: 'Shipping Containers for Sale Albuquerque NM | Steelridge', // 58 chars
+    title: 'Shipping Containers for Sale Albuquerque NM | Steelridge', // 56 chars
     metaDescription:
-      'Buy 20ft and 40ft shipping containers in Albuquerque, NM. High-desert dry storage and off-grid solar container cabins delivered statewide.', // 138 chars
+      'Shipping containers for sale in Albuquerque, NM from $2,290, delivered from our Albuquerque, NM yard in 3–5 business days across New Mexico.', // 140 chars
     primaryKeyword: 'shipping containers for sale albuquerque nm',
     keywordMetrics: '170 / KD 6',
     depotName: 'Steelridge Rio Grande Yard',
@@ -527,9 +527,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Maine',
     stateCode: 'ME',
     h1: 'Shipping Containers for Sale in Maine',
-    title: 'Shipping Containers for Sale in Maine | Snow-Load Ready', // 57 chars
+    title: 'Shipping Containers for Sale in Maine | Snow-Load Ready', // 55 chars
     metaDescription:
-      'Buy 20ft and 40ft shipping containers in Maine. Weatherproof Corten steel storage for logging, coastal boats, and northern container cabins.', // 140 chars
+      'Shipping containers for sale in Maine from $2,190, delivered from our Portland / Auburn, ME yard in 3–5 business days statewide.', // 128 chars
     primaryKeyword: 'shipping containers for sale in maine',
     keywordMetrics: '170 / KD 9',
     depotName: 'Steelridge New England Yard',
@@ -567,9 +567,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Minnesota',
     stateCode: 'MN',
     h1: 'Shipping Containers for Sale in Minnesota',
-    title: 'Shipping Containers for Sale Minnesota | Twin Cities Yard', // 59 chars
+    title: 'Shipping Containers for Sale Minnesota | Twin Cities Yard', // 57 chars
     metaDescription:
-      'Buy new and used 20ft & 40ft shipping containers in Minnesota. Twin Cities depot stock with delivery to Minneapolis, St. Paul, and Duluth.', // 138 chars
+      'Shipping containers for sale in Minnesota from $2,150, delivered from our Minneapolis / St. Paul, MN yard in 2–4 business days across MN.', // 137 chars
     primaryKeyword: 'shipping containers for sale minnesota',
     keywordMetrics: '110 / KD 11',
     depotName: 'Steelridge Twin Cities Depot',
@@ -607,9 +607,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Portland, OR',
     stateCode: 'OR',
     h1: 'Shipping Containers for Sale in Portland, OR',
-    title: 'Shipping Containers for Sale Portland OR | From $2,050', // 56 chars
+    title: 'Shipping Containers for Sale Portland OR | From $2,050', // 54 chars
     metaDescription:
-      'Shop used WWT and new one-trip shipping containers in Portland, OR. Moisture-sealed steel units delivered across the Willamette Valley.', // 136 chars
+      'Shipping containers for sale in Portland, OR from $2,050. New and used units from our Portland, OR yard, delivered in 2–4 business days across OR & SW WA.', // 154 chars
     primaryKeyword: 'shipping containers for sale portland or',
     keywordMetrics: '110 / KD 10',
     depotName: 'Steelridge Columbia River Yard',
@@ -647,9 +647,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Las Vegas, NV',
     stateCode: 'NV',
     h1: 'Shipping Containers for Sale in Las Vegas, NV',
-    title: 'Shipping Containers for Sale Las Vegas NV | From $2,190', // 58 chars
+    title: 'Shipping Containers for Sale Las Vegas NV | From $2,190', // 55 chars
     metaDescription:
-      'Buy 20ft and 40ft steel shipping containers in Las Vegas, NV. Direct delivery across Clark County, Henderson, North Las Vegas, and Pahrump.', // 138 chars
+      'Shipping containers for sale in Las Vegas, NV from $2,190, delivered from our North Las Vegas, NV yard in 2–3 business days across Clark County.', // 144 chars
     primaryKeyword: 'shipping containers for sale las vegas nv',
     keywordMetrics: '110 / KD 4',
     depotName: 'Steelridge Mojave Depot',
@@ -687,9 +687,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Seattle, WA',
     stateCode: 'WA',
     h1: 'Shipping Containers for Sale in Seattle, WA',
-    title: 'Shipping Containers for Sale Seattle WA | From $1,950', // 56 chars
+    title: 'Shipping Containers for Sale Seattle WA | From $1,950', // 53 chars
     metaDescription:
-      'Buy new one-trip and used shipping containers in Seattle & Tacoma, WA. Port-corridor pricing with direct delivery across Puget Sound.', // 134 chars
+      'Shipping containers for sale in Seattle, WA from $1,950, delivered from our Tacoma / Seattle, WA yard in 1–3 business days across Puget Sound.', // 142 chars
     primaryKeyword: 'shipping containers for sale seattle wa',
     keywordMetrics: '110 / KD 10',
     depotName: 'Steelridge Puget Sound Yard',
@@ -727,9 +727,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Charleston, SC',
     stateCode: 'SC',
     h1: 'Shipping Containers for Sale in Charleston, SC',
-    title: 'Shipping Containers for Sale Charleston SC | From $1,890', // 59 chars
+    title: 'Shipping Containers for Sale Charleston SC | From $1,890', // 56 chars
     metaDescription:
-      'Buy 20ft and 40ft shipping containers in Charleston, SC direct from our port-side depot. Fast Lowcountry delivery from $1,890.', // 128 chars
+      'Shipping containers for sale in Charleston, SC from $1,890, delivered from our North Charleston, SC yard in 1–3 business days across Lowcountry.', // 144 chars
     primaryKeyword: 'shipping containers for sale charleston sc',
     keywordMetrics: '110 / KD 6',
     depotName: 'Steelridge Lowcountry Port Yard',
