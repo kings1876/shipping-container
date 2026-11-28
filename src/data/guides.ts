@@ -17,7 +17,6 @@ export const GUIDE_PAGES: GuidePageData[] = [
       'sea container sizes',
       'standard shipping container sizes',
       'high cube shipping container sizes',
-      'shipping container sizes and prices',
     ],
     readTime: '6 min read',
     updatedDate: 'November 2026',
@@ -72,7 +71,6 @@ export const GUIDE_PAGES: GuidePageData[] = [
     supportingKeywords: [
       'how much do used shipping containers cost',
       'shipping containers for sale cost',
-      'delivered container prices usa',
       'shipping container price',
       'price used shipping container',
       'price 20 foot shipping container',
@@ -187,7 +185,6 @@ export const GUIDE_PAGES: GuidePageData[] = [
     supportingKeywords: [
       'shipping container home blueprints',
       '4 bedroom shipping container home plans',
-      'modular container floor plans',
     ],
     readTime: '6 min read',
     updatedDate: 'November 2026',
@@ -273,11 +270,7 @@ export const GUIDE_PAGES: GuidePageData[] = [
       'Foundations for shipping container homes compared: concrete piers, perimeter stem walls and slab-on-grade, plus when each is needed.', // 132 chars
     primaryKeyword: 'foundations for shipping container homes',
     keywordMetrics: '140 / KD 5',
-    supportingKeywords: [
-      'shipping container home footings',
-      'concrete piers for shipping containers',
-      'container weld plate anchors',
-    ],
+    supportingKeywords: [],
     readTime: '5 min read',
     updatedDate: 'November 2026',
     summary:
@@ -316,7 +309,6 @@ export const GUIDE_PAGES: GuidePageData[] = [
     keywordMetrics: '480 / KD 16',
     supportingKeywords: [
       'modern shipping container homes',
-      'luxury container home interior',
     ],
     readTime: '5 min read',
     updatedDate: 'November 2026',
@@ -354,11 +346,7 @@ export const GUIDE_PAGES: GuidePageData[] = [
       'Pros and cons of shipping container homes: an honest look at build speed, steel durability, insulation, permits and interior width.', // 131 chars
     primaryKeyword: 'pros and cons of shipping container homes',
     keywordMetrics: '140 / KD 0',
-    supportingKeywords: [
-      'are shipping container homes worth it',
-      'container house disadvantages',
-      'corten steel home longevity',
-    ],
+    supportingKeywords: [],
     readTime: '6 min read',
     updatedDate: 'November 2026',
     summary:
@@ -395,11 +383,7 @@ export const GUIDE_PAGES: GuidePageData[] = [
       'Where to buy used shipping containers, and how to inspect them: roof light checks, door seals, floor cross-members and broker red flags.', // 136 chars
     primaryKeyword: 'where to buy used shipping containers',
     keywordMetrics: '170 / KD 28',
-    supportingKeywords: [
-      'used shipping container inspection checklist',
-      'how to inspect a used conex',
-      'avoiding shipping container scams',
-    ],
+    supportingKeywords: [],
     readTime: '6 min read',
     updatedDate: 'November 2026',
     summary:
@@ -436,11 +420,7 @@ export const GUIDE_PAGES: GuidePageData[] = [
       'One trip vs used shipping containers: compare price, cosmetic condition, lockboxes and resale value to pick the right grade for your use.', // 137 chars
     primaryKeyword: 'one trip vs used shipping containers',
     keywordMetrics: '320 / KD 4',
-    supportingKeywords: [
-      'new vs used shipping container',
-      'is a one trip container worth it',
-      'conex condition comparison',
-    ],
+    supportingKeywords: [],
     readTime: '5 min read',
     updatedDate: 'November 2026',
     summary:
@@ -489,9 +469,7 @@ export const GUIDE_PAGES: GuidePageData[] = [
     primaryKeyword: 'shipping container delivery and site prep',
     keywordMetrics: '260 / KD 6',
     supportingKeywords: [
-      'tilt bed shipping container delivery',
       'how to level a shipping container',
-      'clearance for 40ft container delivery',
     ],
     readTime: '5 min read',
     updatedDate: 'November 2026',
@@ -529,11 +507,7 @@ export const GUIDE_PAGES: GuidePageData[] = [
       'Shipping container permits by state: county zoning, accessory storage limits, HOA rules and IRC building permits for container homes.', // 133 chars
     primaryKeyword: 'shipping container permits by state',
     keywordMetrics: '480 / KD 14',
-    supportingKeywords: [
-      'do you need a permit for a shipping container',
-      'shipping container zoning laws',
-      'container home building codes',
-    ],
+    supportingKeywords: [],
     readTime: '6 min read',
     updatedDate: 'November 2026',
     summary:
@@ -571,11 +545,7 @@ export const GUIDE_PAGES: GuidePageData[] = [
       'Shipping container grades explained: New One-Trip, IICL, Cargo-Worthy, Wind & Watertight and As-Is, so you buy the grade you need.', // 130 chars
     primaryKeyword: 'shipping container grades explained',
     keywordMetrics: '390 / KD 8',
-    supportingKeywords: [
-      'cargo worthy vs wind and watertight',
-      'one trip container meaning',
-      'shipping container condition grades',
-    ],
+    supportingKeywords: [],
     readTime: '5 min read',
     updatedDate: 'November 2026',
     summary:

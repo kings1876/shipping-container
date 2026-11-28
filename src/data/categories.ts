@@ -11,11 +11,7 @@ export const HOME_SEO = {
   primaryKeyword: 'shipping container',
   keywordVolume: '60,500',
   keywordKd: '37',
-  supportingKeywords: [
-    'buy shipping containers',
-    'new and used shipping containers',
-    'shipping containers for sale near me',
-  ],
+  supportingKeywords: [],
 };
 
 const BASE_CATEGORY_PAGES: CategoryPageData[] = [
@@ -31,10 +27,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     primaryKeyword: 'shipping containers for sale',
     keywordVolume: '40,500',
     keywordKd: '31',
-    supportingKeywords: [
-      'buy shipping containers',
-      'cargo containers for sale',
-    ],
+    supportingKeywords: [],
     priceFrom: 1850,
     image: SITE_IMAGES.heroYard,
     imageAlt: 'Rows of new and used Corten steel shipping containers stocked at a US supply depot',
@@ -149,7 +142,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordVolume: '6,600',
     keywordKd: '17',
     supportingKeywords: [
-      'used shipping containers',
       '2nd hand shipping containers for sale',
       'cheap used shipping containers for sale',
       'old shipping containers for sale',
@@ -259,8 +251,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '30',
     supportingKeywords: [
       'one trip shipping containers for sale',
-      'cheap shipping containers for sale',
-      'brand new cargo containers',
     ],
     priceFrom: 3290,
     image: SITE_IMAGES.photo40Standard,
@@ -547,11 +537,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     metaDescription:
       '40ft high cube shipping container for sale in used WWT and new one-trip grades. 9ft 6in tall for racking, equipment and container homes.', // 136 chars
     primaryKeyword: '40ft high cube shipping container for sale',
-    keywordVolume: '1,900',
-    keywordKd: '12',
-    supportingKeywords: [
-      '9ft 6in tall shipping container',
-    ],
+    keywordVolume: '260',
+    keywordKd: '8',
+    supportingKeywords: [],
     priceFrom: 2890,
     image: SITE_IMAGES.photo40HighCube,
     imageAlt: 'Blue 40ft high cube steel shipping container with a 9ft 6in height label',
@@ -640,7 +628,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '16',
     supportingKeywords: [
       '10 shipping containers for sale',
-      'mini steel storage container',
     ],
     priceFrom: 2450,
     image: SITE_IMAGES.photo10Standard,
@@ -717,10 +704,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     primaryKeyword: 'side door shipping containers for sale',
     keywordVolume: '170',
     keywordKd: '0',
-    supportingKeywords: [
-      'full side access container',
-      'bi-fold side door conex',
-    ],
+    supportingKeywords: [],
     priceFrom: 5400,
     image: SITE_IMAGES.modifiedWorkshop,
     imageAlt: 'Side-opening shipping container configured for wide forklift and workshop access',
@@ -796,9 +780,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordVolume: '140',
     keywordKd: '28',
     supportingKeywords: [
-      'conex box for sale',
-      'steel conex storage boxes',
-      'jobsite conex container',
       'conex box',
     ],
     priceFrom: 1950,
@@ -888,8 +869,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '0',
     supportingKeywords: [
       'wood shipping crates for sale',
-      'ispm 15 wooden cargo containers',
-      'collapsible wooden pallet boxes',
     ],
     priceFrom: 1250,
     image: SITE_IMAGES.container20New,
@@ -964,9 +943,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     primaryKeyword: 'modified shipping containers',
     keywordVolume: '1,600',
     keywordKd: '19',
-    supportingKeywords: [
-      'storage container conversions',
-    ],
+    supportingKeywords: [],
     priceFrom: 7800,
     image: SITE_IMAGES.modifiedWorkshop,
     imageAlt: 'Custom modified charcoal shipping container workshop with roll-up door and windows',
@@ -1054,7 +1031,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '14',
     supportingKeywords: [
       'container homes for sale near me',
-      'turnkey steel container cabins',
       'pre built container homes for sale',
       'storage container houses for sale',
       'expandable container homes for sale',
@@ -1255,11 +1231,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     primaryKeyword: 'shipping container homes',
     keywordVolume: '40,500',
     keywordKd: '17',
-    supportingKeywords: [
-      'container home architecture',
-      'cargo container home guide',
-      'steel modular residences',
-    ],
+    supportingKeywords: [],
     priceFrom: null,
     image: SITE_IMAGES.heroContainerHome,
     imageAlt: 'Two-story architectural shipping container residence with cantilevered deck',
@@ -1349,11 +1321,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     primaryKeyword: '3 bedroom shipping container homes for sale',
     keywordVolume: '1,000',
     keywordKd: '0',
-    supportingKeywords: [
-      '3 bed container home floor plan',
-      'multi container family home',
-      '40ft 3 bedroom container house',
-    ],
+    supportingKeywords: [],
     priceFrom: 138000,
     image: SITE_IMAGES.heroContainerHome,
     imageAlt: 'Multi-module 3 bedroom shipping container family residence with deck and glass walls',
@@ -1430,8 +1398,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '0',
     supportingKeywords: [
       'shipping container barn kits',
-      'shipping container truss shelter',
-      'farm equipment container barn',
     ],
     priceFrom: 16900,
     image: SITE_IMAGES.modifiedWorkshop,
@@ -1507,11 +1473,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     primaryKeyword: 'shipping container ramp',
     keywordVolume: '1,000',
     keywordKd: '0',
-    supportingKeywords: [
-      'forklift shipping container ramp',
-      'steel conex loading ramp',
-      'heavy duty container ramp',
-    ],
+    supportingKeywords: [],
     priceFrom: 1190,
     image: SITE_IMAGES.deliveryTiltBed,
     imageAlt: 'Heavy steel container loading ramp engineered for forklifts and equipment',

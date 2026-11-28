@@ -3,6 +3,7 @@
 Market: United States (Google US, English). Business model: SELLING containers (new, used, modified). No rental.
 Format per page: URL | Page type | H1 | Primary keyword (US monthly vol / KD) | Supporting keywords.
 Volumes: OpenSEO / DataForSEO, Nov 2026. KD = keyword difficulty 0-100.
+Per-keyword record: `keyword-research.csv`, synced to the page data on 2026-11-29 (one row per keyword; role PRIMARY / support / bank / excluded). Where this file and the CSV differ, the CSV and `src/data/*` are current.
 
 ## Build rules
 - One primary keyword per page. Never target the same primary on two pages.
@@ -21,7 +22,7 @@ Volumes: OpenSEO / DataForSEO, Nov 2026. KD = keyword difficulty 0-100.
 /new-shipping-containers-for-sale/ | Category | New & One-Trip Shipping Containers for Sale | new shipping containers for sale (880 / 30) | one trip shipping containers for sale (170 / 16), cheap shipping containers for sale (320 / 27)
 /20ft-shipping-containers-for-sale/ | Category | 20ft Shipping Containers for Sale | used 20 foot shipping containers (3,600 / 0) | used 20 foot shipping containers for sale (590 / 0), 20ft used shipping containers for sale (590 / 0), 20 shipping container for sale (390 / 2)
 /40ft-shipping-containers-for-sale/ | Category | 40ft Shipping Containers for Sale | used 40 foot shipping containers for sale (320 / 0) | 40ft used shipping containers for sale (320 / 0), 40ft shipping containers for sale near me (480 / 0)
-/40ft-high-cube-shipping-containers-for-sale/ | Category | 40ft High Cube Containers for Sale | 40ft high cube shipping container for sale (check vol) | high cube shipping container sizes (590 / 0)
+/40ft-high-cube-shipping-containers-for-sale/ | Category | 40ft High Cube Containers for Sale | 40ft high cube shipping container for sale (260 / 8) | high cube shipping container sizes (590 / 0)
 /10ft-shipping-containers-for-sale/ | Category | 10ft & Small Shipping Containers for Sale | small shipping containers for sale (720 / 16) | 10 shipping containers for sale (260 / 0), 8x10 shipping containers for sale (170 / 0)
 /side-door-shipping-containers/ | Category | Side Door Shipping Containers | side door shipping containers for sale (170 / 0) | open side containers
 /wooden-shipping-containers-for-sale/ | Category (optional, low priority) | Wooden Shipping Containers | wooden shipping containers for sale (260 / 0) | high CPC ($16) but check intent first

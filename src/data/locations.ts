@@ -331,7 +331,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     metaDescription:
       'Shipping containers for sale in Tampa, FL from $2,050. New and used units from our Tampa, FL yard, delivered in 2–3 business days across Tampa Bay & I-4.', // 153 chars
     primaryKeyword: 'shipping containers for sale tampa fl',
-    keywordMetrics: '110 / KD 8 · $12.50 CPC',
+    keywordMetrics: '110 / KD 0 · $12.50 CPC',
     depotName: 'Steelridge Tampa Bay Yard',
     depotCity: 'Tampa, FL',
     depotAddress: '4915 Causeway Blvd, Tampa, FL 33619',
@@ -371,7 +371,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     metaDescription:
       'Shipping containers for sale in Kansas City, MO from $2,090, delivered from our Kansas City, MO yard in 2–4 business days across MO & KS.', // 137 chars
     primaryKeyword: 'shipping containers for sale kansas city mo',
-    keywordMetrics: '140 / KD 5',
+    keywordMetrics: '140 / KD 0',
     depotName: 'Steelridge Heartland Intermodal Yard',
     depotCity: 'Kansas City, MO',
     depotAddress: '6200 Front St, Kansas City, MO 64120',
@@ -411,7 +411,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     metaDescription:
       'Shipping containers for sale in Tulsa, OK from $2,150. New and used units from our Tulsa, OK yard, delivered in 2–3 business days across NE Oklahoma.', // 149 chars
     primaryKeyword: 'shipping containers for sale tulsa ok',
-    keywordMetrics: '140 / KD 4',
+    keywordMetrics: '140 / KD 0',
     depotName: 'Steelridge Green Country Yard',
     depotCity: 'Tulsa, OK',
     depotAddress: '2140 N Mingo Rd, Tulsa, OK 74116',
