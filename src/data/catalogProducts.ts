@@ -2682,52 +2682,6 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 20ft High Cube Observation Container is a container building you can buy outright for delivery across the lower 48 states. The starting price of $5,850 is the depot price, with delivery quoted for your ZIP code.",
-      "Listed features include insulated walls, air conditioning, extra height (9ft 6in), large windows, CSC plate. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
-    ],
-    "slug": "20ft-high-cube-observation-container",
-    "categoryPath": "/shipping-container-offices/",
-    "name": "20ft High Cube Observation Container",
-    "shortName": "20ft High Cube Observation Container",
-    "condition": "New, Built to Order",
-    "price": 5850,
-    "sizeLabel": "20ft",
-    "typeLabel": "container building",
-    "image": "/images/atlas-20ft-high-cube-observation-container.webp",
-    "gallery": [
-      "/images/atlas-g-506-1.webp",
-      "/images/atlas-g-506-2.webp",
-      "/images/atlas-g-506-3.webp",
-      "/images/atlas-g-506-4.webp"
-    ],
-    "summary": "20ft High Cube Observation Container. Includes insulated walls, air conditioning, extra height (9ft 6in). From $5,850, sales only.",
-    "features": [
-      {
-        "label": "Ready to Work In",
-        "detail": "Fitted out as a workspace, with the equipment listed on the spec sheet."
-      },
-      {
-        "label": "Insulated Steel Shell",
-        "detail": "A steel container structure with insulation for year-round use."
-      },
-      {
-        "label": "Portable",
-        "detail": "Moves by flatbed and can be relocated if your plans change."
-      }
-    ],
-    "bestFor": [
-      "Job-site offices",
-      "Cafes and pop-up businesses",
-      "Backyard workspaces"
-    ],
-    "related": [
-      "20ft-custom-container-office-and-tiny-home",
-      "21ft-x-8ft-custom-cabin-office-canteen",
-      "modified-20ft-container-office-with-glass-door-and-ac"
-    ]
-  },
-  {
-    "description": [
       "If you are looking for a 20ft reefer container, the 20ft Refrigerated Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $5,000 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include a refrigeration unit. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
@@ -3063,7 +3017,6 @@ const ROWS: CatalogRow[] = [
       "Conversion projects"
     ],
     "related": [
-      "40ft-full-side-access-high-cube-container",
       "40ft-one-trip-high-cube-shipping-container",
       "40ft-high-cube-shipping-container"
     ],
@@ -3174,51 +3127,6 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 40ft End to End Tunnel Shipping Container is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $3,285 is the depot price, with delivery quoted for your ZIP code.",
-      "Listed features include doors at both ends. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
-    ],
-    "slug": "40ft-end-to-end-tunnel-shipping-container",
-    "categoryPath": "/40ft-shipping-containers-for-sale/",
-    "name": "40ft End to End Tunnel Shipping Container",
-    "shortName": "40ft End to End Tunnel Shipping Container",
-    "condition": "New",
-    "price": 3285,
-    "sizeLabel": "40ft",
-    "typeLabel": "shipping container",
-    "image": "/images/atlas-40ft-end-to-end-tunnel-shipping-container.webp",
-    "gallery": [
-      "/images/atlas-g-757-1.webp",
-      "/images/atlas-g-757-2.webp",
-      "/images/atlas-g-757-3.webp"
-    ],
-    "summary": "40ft End to End Tunnel Shipping Container. Includes doors at both ends. From $3,285, sales only.",
-    "features": [
-      {
-        "label": "Steel Container Build",
-        "detail": "Corten steel shell with ISO corner castings, suited to storage, transport or conversion."
-      },
-      {
-        "label": "Secure Doors",
-        "detail": "Lockable door gear to protect what you store."
-      },
-      {
-        "label": "Delivered in the Lower 48",
-        "detail": "We arrange flatbed or tilt-bed delivery to your site."
-      }
-    ],
-    "bestFor": [
-      "Secure storage",
-      "Job-site and farm use",
-      "Conversion projects"
-    ],
-    "related": [
-      "converted-40ft-shipping-container",
-      "used-40ft-shipping-container",
-      "40ft-new-shipping-container"
-    ]
-  },
-  {
-    "description": [
       "If you are looking for a reefer container, the 40ft Refrigerated Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $6,030 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include a refrigeration unit. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
@@ -3270,52 +3178,6 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 40ft Full Side Access High Cube Container is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $6,500 is the depot price, with delivery quoted for your ZIP code.",
-      "Listed features include side access doors, extra height (9ft 6in), one-trip condition. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
-    ],
-    "slug": "40ft-full-side-access-high-cube-container",
-    "categoryPath": "/40ft-high-cube-shipping-containers-for-sale/",
-    "name": "40ft Full Side Access High Cube Container",
-    "shortName": "40ft Full Side Access High Cube Container",
-    "condition": "New / One-Trip",
-    "price": 6500,
-    "sizeLabel": "40ft",
-    "typeLabel": "shipping container",
-    "image": "/images/atlas-40ft-full-side-access-high-cube-container.webp",
-    "gallery": [
-      "/images/atlas-g-330-1.webp",
-      "/images/atlas-g-330-2.webp",
-      "/images/atlas-g-330-3.webp",
-      "/images/atlas-g-330-4.webp"
-    ],
-    "summary": "40ft Full Side Access High Cube Container. Includes side access doors, extra height (9ft 6in), one-trip condition. From $6,500, sales only.",
-    "features": [
-      {
-        "label": "Steel Container Build",
-        "detail": "Corten steel shell with ISO corner castings, suited to storage, transport or conversion."
-      },
-      {
-        "label": "Secure Doors",
-        "detail": "Lockable door gear to protect what you store."
-      },
-      {
-        "label": "Delivered in the Lower 48",
-        "detail": "We arrange flatbed or tilt-bed delivery to your site."
-      }
-    ],
-    "bestFor": [
-      "Secure storage",
-      "Job-site and farm use",
-      "Conversion projects"
-    ],
-    "related": [
-      "40ft-high-cube-one-trip-shipping-container-953",
-      "40ft-one-trip-high-cube-shipping-container",
-      "40ft-high-cube-shipping-container"
-    ]
-  },
-  {
-    "description": [
       "If you are looking for an intermodal shipping container, the 40ft One-Trip High Cube Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $4,950 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include extra height (9ft 6in), one-trip condition, lockbox protection, CSC plate. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
@@ -3358,7 +3220,6 @@ const ROWS: CatalogRow[] = [
     ],
     "related": [
       "40ft-high-cube-one-trip-shipping-container-953",
-      "40ft-full-side-access-high-cube-container",
       "40ft-high-cube-shipping-container"
     ],
     "kw": "intermodal shipping container",
@@ -3408,7 +3269,6 @@ const ROWS: CatalogRow[] = [
     ],
     "related": [
       "40ft-high-cube-one-trip-shipping-container-953",
-      "40ft-full-side-access-high-cube-container",
       "40ft-one-trip-high-cube-shipping-container"
     ],
     "kw": "40ft high cube container",
