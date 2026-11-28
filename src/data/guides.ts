@@ -317,8 +317,6 @@ export const GUIDE_PAGES: GuidePageData[] = [
     supportingKeywords: [
       'modern shipping container homes',
       'luxury container home interior',
-      'two story container home',
-      'off grid shipping container home',
     ],
     readTime: '5 min read',
     updatedDate: 'November 2026',

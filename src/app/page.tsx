@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { HOME_SEO } from '../data/categories';
+import { SITE_IMAGES } from '../data/images';
 import { clampDescription, clampTitle } from '../lib/site';
 import { HomeView } from '../views/HomeView';
 
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     title: clampTitle(HOME_SEO.title),
     description: clampDescription(HOME_SEO.metaDescription),
     url: '/',
+    images: [SITE_IMAGES.heroYard],
   },
 };
 

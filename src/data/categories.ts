@@ -33,7 +33,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '31',
     supportingKeywords: [
       'buy shipping containers',
-      'steel storage containers for sale',
       'cargo containers for sale',
     ],
     priceFrom: 1850,
@@ -154,7 +153,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '2nd hand shipping containers for sale',
       'cheap used shipping containers for sale',
       'old shipping containers for sale',
-      'where to buy used shipping containers',
       'used shipping containers near me',
     ],
     priceFrom: 1850,
@@ -364,7 +362,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     supportingKeywords: [
       'used 20 foot shipping containers for sale',
       '20ft used shipping containers for sale',
-      '20 shipping container for sale',
     ],
     priceFrom: 1850,
     image: SITE_IMAGES.photo20Standard,
@@ -464,9 +461,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordVolume: '320',
     keywordKd: '0',
     supportingKeywords: [
-      '40ft used shipping containers for sale',
       '40ft shipping containers for sale near me',
-      '40 foot cargo container',
     ],
     priceFrom: 2650,
     image: SITE_IMAGES.photo40Standard,
@@ -555,8 +550,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordVolume: '1,900',
     keywordKd: '12',
     supportingKeywords: [
-      'high cube shipping container sizes',
-      '40ft hc shipping container',
       '9ft 6in tall shipping container',
     ],
     priceFrom: 2890,
@@ -647,7 +640,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '16',
     supportingKeywords: [
       '10 shipping containers for sale',
-      '8x10 shipping containers for sale',
       'mini steel storage container',
     ],
     priceFrom: 2450,
@@ -726,7 +718,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordVolume: '170',
     keywordKd: '0',
     supportingKeywords: [
-      'open side shipping container',
       'full side access container',
       'bi-fold side door conex',
     ],
@@ -974,8 +965,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordVolume: '1,600',
     keywordKd: '19',
     supportingKeywords: [
-      'container offices',
-      'shipping container workshops',
       'storage container conversions',
     ],
     priceFrom: 7800,
@@ -1065,7 +1054,6 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '14',
     supportingKeywords: [
       'container homes for sale near me',
-      'tiny shipping container homes for sale',
       'turnkey steel container cabins',
       'pre built container homes for sale',
       'storage container houses for sale',

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { allPaths, resolvePage, slugToPath } from '../../lib/routes';
+import { SITE_IMAGES } from '../../data/images';
 import { clampDescription, clampTitle } from '../../lib/site';
 import { CategoryView } from '../../views/CategoryView';
 import { GuideView } from '../../views/GuideView';
@@ -24,13 +25,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!page) return {};
   const title = clampTitle(page.data.title);
   const description = clampDescription(page.data.metaDescription);
+  // Next replaces (does not merge) the layout's openGraph/twitter objects, so the card type is set again here.
+  const image =
+    page.kind === 'category' || page.kind === 'product'
+      ? page.data.image
+      : page.kind === 'location'
+        ? SITE_IMAGES.deliveryTiltBed
+        : SITE_IMAGES.heroYard;
   return {
     title: { absolute: title },
     description,
     alternates: { canonical: path },
     ...(page.kind === 'product' && page.data.noindex ? { robots: { index: false, follow: true } } : {}),
-    openGraph: { title, description, url: path },
-    twitter: { title, description },
+    openGraph: { title, description, url: path, images: [image] },
+    twitter: { card: 'summary_large_image', title, description, images: [image] },
   };
 }
 
