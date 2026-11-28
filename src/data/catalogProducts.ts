@@ -838,9 +838,11 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 40ft Modified Container House is a container home you can buy outright for delivery across the lower 48 states. The starting price of $35,100 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for a shipping container with bathroom, the 40ft Modified Container House is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $35,100 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include a bathroom. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this shipping container with bathroom",
+    "metaPhrase": "a shipping container with bathroom",
     "slug": "40ft-modified-container-house",
     "categoryPath": "/shipping-container-homes-for-sale/",
     "name": "40ft Modified Container House",
@@ -880,7 +882,10 @@ const ROWS: CatalogRow[] = [
       "luxury-3-bedroom-prefabricated-modular-container-home-villa",
       "luxury-1bhk-duplex-container-home-with-spacious-outdoor-deck",
       "4-bedroom-2-story-luxury-modular-container-home-villa"
-    ]
+    ],
+    "kw": "shipping container with bathroom",
+    "vol": "320",
+    "kd": "0"
   },
   {
     "description": [
@@ -2138,9 +2143,11 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 10ft High Cube Shipping Container is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $1,485 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for a small conex box, the 10ft High Cube Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $1,485 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include extra height (9ft 6in). Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this small conex box",
+    "metaPhrase": "a small conex box",
     "slug": "10ft-high-cube-shipping-container",
     "categoryPath": "/10ft-shipping-containers-for-sale/",
     "name": "10ft High Cube Shipping Container",
@@ -2180,13 +2187,18 @@ const ROWS: CatalogRow[] = [
       "10ft-used-shipping-container-1132",
       "new-10ft-shipping-container",
       "10-hc-used-container-with-rollup-door"
-    ]
+    ],
+    "kw": "small conex box",
+    "vol": "480",
+    "kd": "0"
   },
   {
     "description": [
-      "The 10ft Shipping Container With Roll Up Door is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $1,620 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for conex box storage, the 10ft Shipping Container With Roll Up Door is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $1,620 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include roll-up doors. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this conex box",
+    "metaPhrase": "conex box storage",
     "slug": "10ft-shipping-container-with-roll-up-door",
     "categoryPath": "/10ft-shipping-containers-for-sale/",
     "name": "10ft Shipping Container With Roll Up Door",
@@ -2225,7 +2237,10 @@ const ROWS: CatalogRow[] = [
       "10ft-used-shipping-container-1132",
       "new-10ft-shipping-container",
       "10-hc-used-container-with-rollup-door"
-    ]
+    ],
+    "kw": "conex box storage",
+    "vol": "1000",
+    "kd": "14"
   },
   {
     "description": [
@@ -2275,9 +2290,11 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 20ft Once-Used Shipping Container is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $2,475 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for a used conex box, the 20ft Once-Used Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $2,475 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include roll-up doors, lockbox protection. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this used conex box",
+    "metaPhrase": "a used conex box",
     "slug": "20ft-once-used-shipping-container",
     "categoryPath": "/20ft-shipping-containers-for-sale/",
     "name": "20ft Once-Used Shipping Container",
@@ -2312,7 +2329,10 @@ const ROWS: CatalogRow[] = [
       "20ft-high-cube-custom-shipping-container-conversion",
       "20ft-custom-shipping-container-conversion",
       "20ft-used-shipping-container-1091"
-    ]
+    ],
+    "kw": "used conex box for sale",
+    "vol": "1600",
+    "kd": "9"
   },
   {
     "description": [
@@ -2860,9 +2880,11 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 20ft High Cube Full Side Access Container is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $4,050 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for a 20 ft side opening shipping container, the 20ft High Cube Full Side Access Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $4,050 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include side access doors, extra height (9ft 6in), one-trip condition, lockbox protection, CSC plate. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this 20 ft side opening shipping container",
+    "metaPhrase": "a 20 ft side opening shipping container",
     "slug": "20ft-high-cube-full-side-access-container",
     "categoryPath": "/20ft-shipping-containers-for-sale/",
     "name": "20ft High Cube Full Side Access Container",
@@ -2902,15 +2924,18 @@ const ROWS: CatalogRow[] = [
       "20ft-high-cube-custom-shipping-container-conversion",
       "20ft-custom-shipping-container-conversion",
       "20ft-used-shipping-container-1091"
-    ]
+    ],
+    "kw": "20 ft side opening shipping container",
+    "vol": "210",
+    "kd": "0"
   },
   {
     "description": [
-      "If you are looking for an used 40ft container, the Used 40ft Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $1,935 is the depot price, and delivery is quoted for your ZIP code.",
+      "If you are looking for a used 40ft container, the Used 40ft Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $1,935 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include roll-up doors, lockbox protection. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
     "about": "About this used 40ft container",
-    "metaPhrase": "an used 40ft container",
+    "metaPhrase": "a used 40ft container",
     "slug": "used-40ft-shipping-container",
     "categoryPath": "/40ft-shipping-containers-for-sale/",
     "name": "Used 40ft Shipping Container",
@@ -3002,9 +3027,11 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 40ft High Cube One Trip Shipping Container is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $2,700 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for a 40 ft conex box, the 40ft High Cube One Trip Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $2,700 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include extra height (9ft 6in), one-trip condition. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this 40 ft conex box",
+    "metaPhrase": "a 40 ft conex box",
     "slug": "40ft-high-cube-one-trip-shipping-container-953",
     "categoryPath": "/40ft-high-cube-shipping-containers-for-sale/",
     "name": "40ft High Cube One Trip Shipping Container",
@@ -3039,7 +3066,10 @@ const ROWS: CatalogRow[] = [
       "40ft-full-side-access-high-cube-container",
       "40ft-one-trip-high-cube-shipping-container",
       "40ft-high-cube-shipping-container"
-    ]
+    ],
+    "kw": "40 ft conex box for sale",
+    "vol": "210",
+    "kd": "0"
   },
   {
     "description": [
@@ -3286,9 +3316,11 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 40ft One-Trip High Cube Shipping Container is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $4,950 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for an intermodal shipping container, the 40ft One-Trip High Cube Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $4,950 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include extra height (9ft 6in), one-trip condition, lockbox protection, CSC plate. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this intermodal shipping container",
+    "metaPhrase": "an intermodal shipping container",
     "slug": "40ft-one-trip-high-cube-shipping-container",
     "categoryPath": "/40ft-high-cube-shipping-containers-for-sale/",
     "name": "40ft One-Trip High Cube Shipping Container",
@@ -3328,7 +3360,10 @@ const ROWS: CatalogRow[] = [
       "40ft-high-cube-one-trip-shipping-container-953",
       "40ft-full-side-access-high-cube-container",
       "40ft-high-cube-shipping-container"
-    ]
+    ],
+    "kw": "intermodal shipping container",
+    "vol": "1300",
+    "kd": "14"
   },
   {
     "description": [
@@ -3382,9 +3417,11 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 20ft High Cube Double Door New (One Trip) Shipping Container is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $1,564 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for a 20ft conex box, the 20ft High Cube Double Door New (One Trip) Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $1,564 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include doors at both ends, extra height (9ft 6in), one-trip condition. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this 20ft conex box",
+    "metaPhrase": "a 20ft conex box",
     "slug": "20ft-high-cube-double-door-new-one-trip-shipping-container",
     "categoryPath": "/20ft-shipping-containers-for-sale/",
     "name": "20ft High Cube Double Door New (One Trip) Shipping Container",
@@ -3419,7 +3456,10 @@ const ROWS: CatalogRow[] = [
       "20ft-high-cube-custom-shipping-container-conversion",
       "20ft-custom-shipping-container-conversion",
       "20ft-used-shipping-container-1091"
-    ]
+    ],
+    "kw": "20ft conex box",
+    "vol": "880",
+    "kd": "2"
   },
   {
     "description": [
@@ -3524,9 +3564,11 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 10ft One-Trip High Cube Shipping Container is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $2,500 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for an ISO shipping container, the 10ft One-Trip High Cube Shipping Container is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $2,500 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include extra height (9ft 6in), one-trip condition, lockbox protection, CSC plate. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this ISO shipping container",
+    "metaPhrase": "an ISO shipping container",
     "slug": "10ft-one-trip-high-cube-shipping-container",
     "categoryPath": "/10ft-shipping-containers-for-sale/",
     "name": "10ft One-Trip High Cube Shipping Container",
@@ -3565,7 +3607,10 @@ const ROWS: CatalogRow[] = [
       "10ft-used-shipping-container-1132",
       "new-10ft-shipping-container",
       "10-hc-used-container-with-rollup-door"
-    ]
+    ],
+    "kw": "iso shipping container",
+    "vol": "390",
+    "kd": "18"
   },
   {
     "description": [
@@ -3620,9 +3665,11 @@ const ROWS: CatalogRow[] = [
   },
   {
     "description": [
-      "The 10ft Shipping Container with End Roll-Up Door is a shipping container you can buy outright for delivery across the lower 48 states. The starting price of $1,350 is the depot price, with delivery quoted for your ZIP code.",
+      "If you are looking for a 10 ft conex box, the 10ft Shipping Container with End Roll-Up Door is one of the options we sell outright, with delivery across the lower 48 states. The starting price of $1,350 is the depot price, and delivery is quoted for your ZIP code.",
       "Listed features include roll-up doors. Specifications can vary by unit, so we confirm size, finish and inclusions with you before you order."
     ],
+    "about": "About this 10 ft conex box",
+    "metaPhrase": "a 10 ft conex box",
     "slug": "10ft-shipping-container-with-end-roll-up-door",
     "categoryPath": "/10ft-shipping-containers-for-sale/",
     "name": "10ft Shipping Container with End Roll-Up Door",
@@ -3660,7 +3707,10 @@ const ROWS: CatalogRow[] = [
       "10ft-used-shipping-container-1132",
       "new-10ft-shipping-container",
       "10-hc-used-container-with-rollup-door"
-    ]
+    ],
+    "kw": "10 ft conex box",
+    "vol": "320",
+    "kd": "0"
   },
   {
     "description": [
@@ -4480,7 +4530,7 @@ const cap = (s: string) => s.replace(/\b[a-z]/g, (c) => c.toUpperCase());
 
 function toProduct(r: CatalogRow): ProductPageData {
   const priceText = `$${r.price.toLocaleString('en-US')}`;
-  const kwTitle = r.kw ? cap(r.kw).replace(/\bFt\b/g, 'ft') : '';
+  const kwTitle = r.kw ? cap(r.kw).replace(/\bFt\b/g, 'ft').replace(/\bIso\b/g, 'ISO').replace(/\bFor Sale$/, 'for Sale') : '';
   const longTitle = r.kw ? `${kwTitle} | ${r.shortName} ${priceText}` : '';
   const saleTitle = /for sale$/i.test(r.kw ?? '') ? `${kwTitle} | From ${priceText}` : `${kwTitle} for Sale | From ${priceText}`;
   const title = r.kw
