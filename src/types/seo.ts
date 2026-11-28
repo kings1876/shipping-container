@@ -60,6 +60,8 @@ export interface CategoryPageData {
   };
   relatedCategories: string[];
   relatedGuides: string[];
+  /** Product slugs to show on a category that lists products filed under other categories. */
+  featuredProducts?: string[];
   faqs: FaqItem[];
 }
 

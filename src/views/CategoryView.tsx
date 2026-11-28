@@ -49,7 +49,11 @@ export function CategoryView({ category }: CategoryViewProps) {
 
   const categoryProducts = category.isHub
     ? PRODUCT_PAGES.slice(0, 8)
-    : PRODUCT_PAGES.filter((p) => p.categoryPath === category.path);
+    : category.featuredProducts
+      ? category.featuredProducts
+          .map((slug) => PRODUCT_PAGES.find((p) => p.slug === slug))
+          .filter((p): p is NonNullable<typeof p> => Boolean(p))
+      : PRODUCT_PAGES.filter((p) => p.categoryPath === category.path);
 
   const isHomeRelated =
     category.path.includes('container-home') ||

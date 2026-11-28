@@ -31,7 +31,7 @@ export const CATEGORY_GROUPS: CategoryGroup[] = [
     title: 'Storage & Sheds',
     blurb: 'Containers for storing tools, equipment, vehicles and inventory on your own property.',
     hubPath: '/storage-containers-for-sale/',
-    categoryPaths: ['/storage-containers-for-sale/', '/shipping-container-sheds/'],
+    categoryPaths: ['/storage-containers-for-sale/', '/shipping-container-sheds/', '/prefab-sheds/', '/metal-storage-buildings/'],
   },
   {
     id: 'modified',
@@ -60,6 +60,10 @@ export const CATEGORY_GROUPS: CategoryGroup[] = [
       '/prefab-shipping-container-homes/',
       '/shipping-container-homes/',
       '/3-bedroom-shipping-container-homes-for-sale/',
+      '/modular-homes-for-sale/',
+      '/affordable-prefab-homes/',
+      '/prefab-adu/',
+      '/pre-built-cabins/',
     ],
   },
 ];

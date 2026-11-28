@@ -36,6 +36,15 @@ Volumes: OpenSEO / DataForSEO, Nov 2026. KD = keyword difficulty 0-100.
 /shipping-container-barns/ | Category | Shipping Container Barns | shipping container barn (1,600 / 0)
 /shipping-container-ramps/ | Accessory product | Shipping Container Ramps | shipping container ramp (1,000 / 0, CPC $7)
 
+### Added 2026-11-28 (keyword round 5, OpenSEO)
+/prefab-adu/ | Category | Prefab ADU Homes Built from Shipping Containers | prefab adu (6,600 / 2) | prefab adu homes, backyard adu prefab, 1 bedroom adu prefab, 2 bedroom adu prefab, modern adu prefab, best prefab adu, prefab adu cost, 2 story adu
+/modular-homes-for-sale/ | Category | Modular Homes for Sale, Built from Steel Containers | modular homes for sale (49,500 / 8) | 2 story modular homes for sale, small modular homes for sale, modular homes for sale with prices, discounted modular homes for sale, cheap modular homes, modular and prefab homes, two story prefab homes, modern prefab homes
+/affordable-prefab-homes/ | Category | Affordable Prefab Homes Built from Shipping Containers | affordable prefab homes (3,600 / 0) | cheap / budget / inexpensive / economical / most affordable prefab homes, prefab homes low cost, prefab homes to buy, prefab small house for sale, small house prefab homes, affordable container homes for sale
+/pre-built-cabins/ | Category | Pre-Built Cabins for Sale | pre built cabins (2,400 / 16) | modular cabins, buy a prefab cabin, prefab cabin prices, affordable prefab cabins
+/prefab-sheds/ | Category | Prefab Sheds Made from Steel Containers | prefab shed (9,900 / 9) | pre built sheds, metal shed, heavy duty metal shed, galvanized steel shed, large / insulated / backyard / cheap storage sheds for sale, modern shed
+/metal-storage-buildings/ | Category | Metal Storage Buildings: Portable Steel Containers | metal storage buildings (27,100 / 0) | portable storage buildings, galvanized steel storage container, new storage container for sale
+These pages list products filed under other categories through `featuredProducts`. Round-5 keywords for products we do not sell (flat rack, open top, reefer, A-frame and timber-size sheds) stay in the CSV as bank rows.
+
 ## 4. Location pages (local/near-me, low KD, high CPC). Build as /shipping-containers-for-sale/{state-or-city}/
 Phase 1 priority:
 /shipping-containers-for-sale/texas/ | shipping containers for sale in texas (170 / 16)
