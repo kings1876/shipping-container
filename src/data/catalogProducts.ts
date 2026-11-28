@@ -2185,8 +2185,9 @@ const ROWS: CatalogRow[] = [
     "price": 1485,
     "sizeLabel": "10ft",
     "typeLabel": "shipping container",
-    "image": "/images/atlas-10ft-high-cube-shipping-container.webp",
+    "image": "/images/photo-10ft-high-cube-shipping-container.webp",
     "gallery": [
+      "/images/atlas-10ft-high-cube-shipping-container.webp",
       "/images/atlas-g-713-1.webp",
       "/images/atlas-g-713-2.webp",
       "/images/atlas-g-713-3.webp",
@@ -2434,8 +2435,10 @@ const ROWS: CatalogRow[] = [
     "price": 1261,
     "sizeLabel": "20ft",
     "typeLabel": "shipping container",
-    "image": "/images/atlas-20ft-standard-storage-container.webp",
-    "gallery": [],
+    "image": "/images/photo-20ft-storage-shipping-container.webp",
+    "gallery": [
+      "/images/atlas-20ft-standard-storage-container.webp"
+    ],
     "features": [
       {
         "label": "Steel Container Build",
@@ -2480,8 +2483,9 @@ const ROWS: CatalogRow[] = [
     "price": 1665,
     "sizeLabel": "20ft",
     "typeLabel": "shipping container",
-    "image": "/images/atlas-20ft-standard-shipping-container.webp",
+    "image": "/images/photo-20ft-standard-shipping-container.webp",
     "gallery": [
+      "/images/atlas-20ft-standard-shipping-container.webp",
       "/images/atlas-g-739-1.webp",
       "/images/atlas-g-739-2.webp",
       "/images/atlas-g-739-3.webp",
@@ -2532,8 +2536,9 @@ const ROWS: CatalogRow[] = [
     "price": 1638,
     "sizeLabel": "20ft",
     "typeLabel": "shipping container",
-    "image": "/images/atlas-20ft-high-cube-shipping-container-730.webp",
+    "image": "/images/photo-20ft-high-cube-shipping-container.webp",
     "gallery": [
+      "/images/atlas-20ft-high-cube-shipping-container-730.webp",
       "/images/atlas-g-730-1.webp",
       "/images/atlas-g-730-2.webp",
       "/images/atlas-g-730-3.webp",
@@ -2683,8 +2688,9 @@ const ROWS: CatalogRow[] = [
     "price": 3150,
     "sizeLabel": "20ft",
     "typeLabel": "shipping container",
-    "image": "/images/atlas-20ft-one-trip-high-cube-shipping-container.webp",
+    "image": "/images/photo-20ft-high-cube-shipping-container.webp",
     "gallery": [
+      "/images/atlas-20ft-one-trip-high-cube-shipping-container.webp",
       "/images/atlas-g-516-1.webp",
       "/images/atlas-g-516-2.webp",
       "/images/atlas-g-516-3.webp"
@@ -3038,8 +3044,10 @@ const ROWS: CatalogRow[] = [
     "price": 2700,
     "sizeLabel": "40ft",
     "typeLabel": "shipping container",
-    "image": "/images/atlas-40ft-high-cube-one-trip-shipping-container-953.webp",
-    "gallery": [],
+    "image": "/images/photo-40ft-high-cube-shipping-container.webp",
+    "gallery": [
+      "/images/atlas-40ft-high-cube-one-trip-shipping-container-953.webp"
+    ],
     "features": [
       {
         "label": "Steel Container Build",
@@ -3237,8 +3245,9 @@ const ROWS: CatalogRow[] = [
     "price": 4950,
     "sizeLabel": "40ft",
     "typeLabel": "shipping container",
-    "image": "/images/atlas-40ft-one-trip-high-cube-shipping-container.webp",
+    "image": "/images/photo-40ft-high-cube-shipping-container.webp",
     "gallery": [
+      "/images/atlas-40ft-one-trip-high-cube-shipping-container.webp",
       "/images/atlas-g-323-1.webp",
       "/images/atlas-g-323-2.webp",
       "/images/atlas-g-323-3.webp",
@@ -3486,8 +3495,9 @@ const ROWS: CatalogRow[] = [
     "price": 2500,
     "sizeLabel": "10ft",
     "typeLabel": "shipping container",
-    "image": "/images/atlas-10ft-one-trip-high-cube-shipping-container.webp",
+    "image": "/images/photo-10ft-high-cube-shipping-container.webp",
     "gallery": [
+      "/images/atlas-10ft-one-trip-high-cube-shipping-container.webp",
       "/images/atlas-g-545-1.webp",
       "/images/atlas-g-545-2.webp",
       "/images/atlas-g-545-3.webp"
