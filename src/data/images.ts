@@ -35,4 +35,7 @@ export const SITE_IMAGES = {
   photo40HighCube: '/images/photo-40ft-high-cube-shipping-container.webp',
   photo45Standard: '/images/photo-45ft-standard-shipping-container.webp',
   photo45HighCube: '/images/photo-45ft-high-cube-shipping-container.webp',
+  photo40Storage: '/images/photo-40ft-storage-shipping-container.webp',
+  photo53HighCube: '/images/photo-53ft-high-cube-shipping-container.webp',
+  photoPool: '/images/photo-shipping-container-pool.webp',
 } as const;
