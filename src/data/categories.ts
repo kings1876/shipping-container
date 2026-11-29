@@ -136,9 +136,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'Used Containers',
     h1: 'Used Shipping Containers for Sale',
-    title: 'Used Shipping Containers for Sale | From $1,850', // 47 chars
+    title: 'Used Shipping Containers for Sale | From {from}', // 47 chars
     metaDescription:
-      'Used shipping containers for sale from $1,850: inspected Wind & Watertight and Cargo-Worthy 20ft and 40ft steel units, delivered across the US.', // 143 chars
+      'Used shipping containers for sale from {from}: inspected Wind & Watertight and Cargo-Worthy 20ft and 40ft steel units, delivered across the US.', // 143 chars
     primaryKeyword: 'used shipping containers for sale',
     keywordVolume: '6,600',
     keywordKd: '17',
@@ -226,6 +226,19 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/guides/one-trip-vs-used-shipping-containers/',
       '/guides/shipping-container-grades-explained/',
     ],
+    featuredProducts: [
+      '10-hc-used-container-with-rollup-door',
+      '10ft-used-shipping-container-1132',
+      '10ft-used-shipping-container',
+      '20ft-used-shipping-container',
+      '20ft-used-shipping-container-1091',
+      '20ft-cargo-worthy-shipping-container',
+      '20ft-once-used-shipping-container',
+      'used-40ft-shipping-container',
+      '40ft-used-shipping-container',
+      '40ft-cargo-worthy-shipping-container',
+      '40ft-high-cube-used-shipping-container',
+    ],
     faqs: [
       {
         question: 'What is the difference between Wind & Watertight and Cargo-Worthy?',
@@ -244,9 +257,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'New / One-Trip Containers',
     h1: 'New Shipping Containers for Sale',
-    title: 'New One-Trip Shipping Containers for Sale | From $3,290', // 55 chars
+    title: 'New One-Trip Shipping Containers for Sale | From {from}', // 55 chars
     metaDescription:
-      'New shipping containers for sale from $3,290: one-trip units with factory lockboxes and clean marine paint, delivered direct across the US.', // 139 chars
+      'New shipping containers for sale from {from}: one-trip units with factory lockboxes and clean marine paint, delivered direct across the US.', // 139 chars
     primaryKeyword: 'new shipping containers for sale',
     keywordVolume: '880',
     keywordKd: '30',
@@ -330,6 +343,23 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/guides/one-trip-vs-used-shipping-containers/',
       '/guides/shipping-container-cost/',
       '/guides/shipping-container-delivery-and-site-prep/',
+    ],
+    featuredProducts: [
+      '10ft-high-cube-shipping-container',
+      'new-10ft-shipping-container',
+      '10ft-one-trip-shipping-container',
+      '10ft-one-trip-high-cube-shipping-container',
+      '20ft-high-cube-double-door-new-one-trip-shipping-container',
+      '20ft-high-cube-shipping-container-730',
+      '20ft-standard-shipping-container',
+      '20ft-one-trip-high-cube-shipping-container',
+      '20ft-one-trip-shipping-container',
+      '20ft-one-trip-shipping-container-489',
+      '40ft-high-cube-one-trip-shipping-container-953',
+      '40ft-new-shipping-container',
+      '40ft-one-trip-shipping-container',
+      '40ft-high-cube-one-trip-shipping-container',
+      '40ft-one-trip-high-cube-shipping-container',
     ],
     faqs: [
       {
@@ -699,7 +729,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'Side Door Containers',
     h1: 'Side Door Shipping Containers for Sale',
-    title: 'Side Door Shipping Containers for Sale | From $5,400', // 52 chars
+    title: 'Side Door Shipping Containers for Sale | From {from}', // 52 chars
     metaDescription:
       'Side door shipping containers for sale in 20ft and 40ft, with full-length bi-fold side doors for forklift access and pop-up retail builds.', // 138 chars
     primaryKeyword: 'side door shipping containers for sale',
@@ -761,6 +791,12 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/guides/shipping-container-sizes/',
       '/guides/shipping-container-delivery-and-site-prep/',
     ],
+    featuredProducts: [
+      '20ft-shipping-container-with-roll-up-side-doors',
+      '20ft-high-cube-full-side-access-container',
+      '40ft-open-side-doors-shipping-container',
+      '40ft-storage-container-with-roll-up-side-doors',
+    ],
     faqs: [
       {
         question: 'Do side-door shipping containers leak in heavy rain?',
@@ -774,7 +810,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'Conex Boxes',
     h1: 'Conex Shipping Containers for Sale',
-    title: 'Conex Boxes & Shipping Containers for Sale | From $1,950', // 56 chars
+    title: 'Conex Boxes & Shipping Containers for Sale | From {from}', // 56 chars
     metaDescription:
       'Conex shipping containers for sale in 10ft, 20ft and 40ft lengths. Heavy-duty steel for jobsite tool security and weatherproof storage, US-wide.', // 144 chars
     primaryKeyword: 'conex shipping containers for sale',
@@ -848,6 +884,16 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     relatedGuides: [
       '/guides/buying-a-used-shipping-container-checklist/',
       '/guides/shipping-container-cost/',
+    ],
+    featuredProducts: [
+      '10ft-used-shipping-container',
+      'new-10ft-shipping-container',
+      '20ft-used-shipping-container',
+      '20ft-cargo-worthy-shipping-container',
+      '20ft-one-trip-shipping-container',
+      '40ft-used-shipping-container',
+      '40ft-high-cube-used-shipping-container',
+      '40ft-one-trip-shipping-container',
     ],
     faqs: [
       {
@@ -1130,7 +1176,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Prefab Container Homes',
     h1: 'Prefab & Modular Shipping Container Homes',
-    title: 'Prefab Shipping Container Homes | Modular Builds From $54k', // 58 chars
+    title: 'Prefab Shipping Container Homes | Modular Builds From {from}', // length varies with the listed price
     metaDescription:
       'Prebuilt prefab shipping container homes engineered in a controlled US factory. Pre-plumbed, wired, insulated modular homes shipped ready to set.', // 145 chars
     primaryKeyword: 'prefab shipping container homes',
@@ -1211,6 +1257,13 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/guides/how-much-do-shipping-container-homes-cost/',
       '/guides/shipping-container-home-plans/',
       '/guides/pros-and-cons-of-shipping-container-homes/',
+    ],
+    featuredProducts: [
+      '40ft-luxury-good-quality-prefab-modern-container-home',
+      'high-quality-20ft-prefab-shipping-container-house',
+      '20ft-pre-assembled-container-home',
+      'luxury-40ft-prefab-container-house-with-easy-folding-sandwich-panels',
+      'luxury-3-bedroom-prefabricated-modular-container-home-villa',
     ],
     faqs: [
       {
@@ -1316,9 +1369,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: '3-Bedroom Container Homes',
     h1: '3-Bedroom Shipping Container Homes for Sale',
-    title: '3 Bedroom Shipping Container Homes for Sale | From $138k', // 56 chars
+    title: '3 Bedroom Shipping Container Homes for Sale | From {from}', // length varies with the listed price
     metaDescription:
-      'Shop spacious 3-bedroom shipping container homes for sale from $138,000. Multi-module 1,280 to 1,600 sq ft layouts with 2 full baths and decks.', // 143 chars
+      'Shop spacious 3-bedroom shipping container homes for sale from {from}. Multi-module 1,280 to 1,600 sq ft layouts with 2 full baths and decks.', // 143 chars
     primaryKeyword: '3 bedroom shipping container homes for sale',
     keywordVolume: '1,000',
     keywordKd: '0',
@@ -1328,7 +1381,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: '3 bedroom shipping container home with two upper modules, timber-lined balconies and glass walls',
     kicker: 'Full-Size Family Residences (1,280–1,600 sq ft)',
     summary:
-      '3 bedroom shipping container homes for sale from $138,000. Engineered from three or four joined 40ft High Cube Corten modules, our 3-bedroom shipping container homes deliver genuine family livability—featuring open-span living rooms, primary suites, walk-in closets, and two full baths.',
+      '3 bedroom shipping container homes for sale from {from}. Engineered from three or four joined 40ft High Cube Corten modules, our 3-bedroom shipping container homes deliver genuine family livability—featuring open-span living rooms, primary suites, walk-in closets, and two full baths.',
     overviewParagraphs: [
       'Single-container homes work well for studios and weekend retreats, but full-time family living benefits from joining multiple 40ft High Cube modules side-by-side or in an L-shaped courtyard layout. Removing interior sidewalls with welded I-beam headers opens up 16-foot-wide living and kitchen spans.',
       'Available in single-story Ranch (3 × 40ft HC) and two-story Cantilever (4 × 40ft HC) configurations, each 3-bedroom home includes stamped engineering for wind and snow loads nationwide.',
@@ -1377,6 +1430,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/guides/shipping-container-home-plans/',
       '/guides/how-much-do-shipping-container-homes-cost/',
       '/guides/shipping-container-home-foundations/',
+    ],
+    featuredProducts: [
+      'luxury-3-bedroom-prefabricated-modular-container-home-villa',
     ],
     faqs: [
       {
