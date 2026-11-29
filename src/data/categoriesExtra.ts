@@ -279,7 +279,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     h1: 'Shipping Container Garages for Sale',
     title: 'Shipping Container Garages for Sale | From {from}', // length varies with the listed price
     metaDescription:
-      'Buy a shipping container garage with an 8ft roll-up door, steel man door and lighting. 20ft and 40ft garage containers from {from}, delivered in the US.', // length varies with the listed price
+      'Buy a shipping container garage with an 8ft roll-up door, steel man door and lighting. 40ft high cube garage containers from {from}, delivered in the US.', // length varies with the listed price
     primaryKeyword: 'shipping container garage',
     keywordVolume: '2,900',
     keywordKd: '0',
@@ -288,12 +288,12 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '2 shipping container garage',
       'container home garage',
     ],
-    priceFrom: 9800,
+    priceFrom: 14900,
     image: SITE_IMAGES.catGarage,
     imageAlt: 'Weathered steel shipping container with double doors on a gravel pad',
     kicker: 'Container Garages',
     summary:
-      'Shipping container garages for sale from {from}. A steel garage for cars, bikes, boats and tools. Choose a 20ft single-car garage or a 40ft double-depth garage with a roll-up door.',
+      'Shipping container garages for sale from {from}. A steel garage for cars, bikes, boats and tools. A 40ft high cube garage gives double-depth space with a roll-up door and extra headroom.',
     overviewParagraphs: [
       'A container garage is a cost-effective alternative to a stick-built garage. Each unit is a used or one-trip ISO container with a framed roll-up door cut into the end or side, plus a lockable steel man door if you want one.',
       'High cube 40ft containers give extra headroom for lifts, shelving and taller vehicles. Insulation, lighting and electrical are optional extras.',
@@ -304,13 +304,12 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       { label: 'Optional Power and Insulation', detail: 'Add foam, lights and outlets to turn it into a heated workspace.' },
     ],
     specs: [
-      specRow('20ft Single-Car Garage', 'Modified Used WWT', '20', 9800),
       specRow('40ft High Cube Garage', 'Modified Used WWT', '40hc', 14900),
     ],
     deliveryInfo: {
       method: 'Tilt-bed delivery to ground level',
       leadTime: '3 to 6 weeks for modification, plus delivery',
-      clearanceRequired: '60 ft clearance for 20ft; 100 ft for 40ft',
+      clearanceRequired: '100 ft of straight clearance for a 40ft unit',
       sitePrep: 'Compacted gravel or concrete pad with a ramp area in front of the door',
     },
     relatedCategories: [
@@ -322,9 +321,9 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     relatedGuides: ['/guides/shipping-container-delivery-and-site-prep/', '/guides/shipping-container-permits-by-state/'],
     faqs: [
       {
-        question: 'Will a car fit in a 20ft container garage?',
+        question: 'Will a car fit in a 40ft container garage?',
         answer:
-          'A compact or mid-size car fits lengthwise in a 20ft unit, but door width is limited to a standard container width. A 40ft high cube gives more room for larger vehicles and storage.',
+          'Yes. A 40ft high cube holds a full-size car or pickup lengthwise with room left for storage or a workbench. Door width is limited to the standard container width, so measure wider vehicles first.',
       },
     ],
   },
