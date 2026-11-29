@@ -605,8 +605,8 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       'modern prefab homes',
     ],
     priceFrom: 6349,
-    image: SITE_IMAGES.heroContainerHome,
-    imageAlt: 'Modern shipping container home with large windows and a timber deck',
+    image: SITE_IMAGES.homeModularStacked,
+    imageAlt: 'Stacked modular container home units with an exterior steel staircase and upper walkway',
     kicker: 'Container Modular Homes',
     summary:
       'Our modular homes for sale are built from steel shipping containers in a factory, then delivered as finished modules. Choose from 1 to 4 bedroom and 2-story layouts, sold outright from $6,349.',

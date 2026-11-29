@@ -1037,8 +1037,8 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '2 bedroom 40 foot container home',
     ],
     priceFrom: 48500,
-    image: SITE_IMAGES.heroContainerHome,
-    imageAlt: 'Turnkey modern steel shipping container home on concrete piers at dusk',
+    image: SITE_IMAGES.homeDuplexWoods,
+    imageAlt: 'Two-story black shipping container home for sale on a wooded lot with a shade sail and deck',
     kicker: 'Turnkey Residential Modules',
     summary:
       'Shipping container homes for sale, turnkey from $48,500. Code-engineered residential shipping container homes built in our climate-controlled US facility from brand-new 20ft and 40ft High Cube Corten modules. Delivered 95% complete and ready for foundation anchoring and utility tie-in.',
@@ -1143,8 +1143,8 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       'prebuilt shipping container homes',
     ],
     priceFrom: 54000,
-    image: SITE_IMAGES.heroContainerHome,
-    imageAlt: 'Prefabricated modular shipping container home erected on piers with timber deck',
+    image: SITE_IMAGES.homePrefab40,
+    imageAlt: 'Prefab shipping container home with dark corrugated siding, clerestory windows and a covered deck',
     kicker: 'Factory-Built Modular Construction',
     summary:
       'Prefab shipping container homes built in our US factory and delivered ready to set. Avoid multi-month rural contractor delays. Our prebuilt modular container homes undergo structural welding, rough-in MEP inspections, insulation, and interior finishes indoors before shipping directly to your prepared piers.',
@@ -1233,8 +1233,8 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '17',
     supportingKeywords: [],
     priceFrom: null,
-    image: SITE_IMAGES.heroContainerHome,
-    imageAlt: 'Two-story architectural shipping container residence with cantilevered deck',
+    image: SITE_IMAGES.homeTwoStoryRoofDeck,
+    imageAlt: 'Two-story shipping container home with wood cladding, glass doors and a rooftop deck',
     kicker: 'Architecture & Engineering Resource Hub',
     summary:
       'Shipping container homes explained: design, permits, costs and turnkey models. Everything homeowners, owner-builders, and architects need to evaluate, permit, fund, and construct steel shipping container residences across the United States.',
@@ -1323,8 +1323,8 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     keywordKd: '0',
     supportingKeywords: [],
     priceFrom: 138000,
-    image: SITE_IMAGES.heroContainerHome,
-    imageAlt: 'Multi-module 3 bedroom shipping container family residence with deck and glass walls',
+    image: SITE_IMAGES.home3BedVilla,
+    imageAlt: '3 bedroom shipping container home with two upper modules, timber-lined balconies and glass walls',
     kicker: 'Full-Size Family Residences (1,280–1,600 sq ft)',
     summary:
       '3 bedroom shipping container homes for sale from $138,000. Engineered from three or four joined 40ft High Cube Corten modules, our 3-bedroom shipping container homes deliver genuine family livability—featuring open-span living rooms, primary suites, walk-in closets, and two full baths.',
