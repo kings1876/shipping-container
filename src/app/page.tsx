@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { HOME_SEO } from '../data/categories';
 import { SITE_IMAGES } from '../data/images';
+import { PRODUCT_PAGES } from '../data/products';
 import { clampDescription, clampTitle } from '../lib/site';
 import { HomeView } from '../views/HomeView';
 
@@ -17,5 +18,5 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  return <HomeView />;
+  return <HomeView productCount={PRODUCT_PAGES.length} />;
 }

@@ -14,7 +14,7 @@ import { LOCATION_PAGES } from '../data/locations';
 
 type FilterTab = 'all' | 'core' | 'modified' | 'homes';
 
-export function HomeView() {
+export function HomeView({ productCount }: { productCount: number }) {
   const [activeTab, setActiveTab] = useState<FilterTab>('all');
 
   const featuredCards = CATEGORY_PAGES.filter((cat) => {
@@ -55,11 +55,24 @@ export function HomeView() {
         path="/"
         breadcrumbs={[{ label: 'Home', path: '/' }]}
         productSchema={{
-          name: 'ISO Steel Shipping Containers for Sale',
+          name: 'Steelridge Shipping Container Store: New, Used & Modified Containers',
           description: HOME_SEO.metaDescription,
           lowPrice: 1850,
           highPrice: 179500,
           image: SITE_IMAGES.heroYard,
+        }}
+        organization={{
+          description:
+            'Steelridge Containers is a US shipping container store selling new one-trip, used and modified shipping containers and container homes outright (no rentals), with tilt-bed delivery across the lower 48 states.',
+          knowsAbout: [
+            'New one-trip shipping containers',
+            'Used shipping containers',
+            'High cube shipping containers',
+            'Modified shipping containers',
+            'Shipping container homes',
+            'Shipping container delivery and site prep',
+          ],
+          catalog: { name: 'Shipping container store catalog', path: '/products/', numberOfItems: productCount },
         }}
       />
 
@@ -99,7 +112,7 @@ export function HomeView() {
               <div className="h-full min-h-[280px] sm:min-h-[360px] rounded-lg overflow-hidden border border-slate-800 bg-slate-900">
                 <SafeImage
                   src={SITE_IMAGES.heroYard}
-                  alt="Rows of new one-trip and used Corten steel shipping containers at a US supply yard"
+                  alt="Rows of new one-trip and used steel containers for sale at a shipping container store yard"
                   className="w-full h-full object-cover"
                   fallbackTitle="Steelridge Regional Container Supply Yard"
                 />

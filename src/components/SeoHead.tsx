@@ -19,6 +19,12 @@ interface SeoHeadProps {
   productSchema?: ProductOfferSchemaInput;
   articleHeadline?: string;
   faqs?: FaqItem[];
+  /** Extra Organization fields, used on the home page. */
+  organization?: {
+    description: string;
+    knowsAbout: string[];
+    catalog: { name: string; path: string; numberOfItems: number };
+  };
 }
 
 /** Renders the JSON-LD graph. Title, description and canonical come from generateMetadata. */
@@ -29,6 +35,7 @@ export function SeoHead({
   productSchema,
   articleHeadline,
   faqs,
+  organization,
 }: SeoHeadProps) {
   const origin = SITE_URL;
   const canonicalUrl = `${origin}${path}`;
@@ -41,6 +48,18 @@ export function SeoHead({
       url: origin,
       telephone: '+1-800-555-0194',
       areaServed: 'US',
+      ...(organization
+        ? {
+            description: organization.description,
+            knowsAbout: organization.knowsAbout,
+            hasOfferCatalog: {
+              '@type': 'OfferCatalog',
+              name: organization.catalog.name,
+              url: `${origin}${organization.catalog.path}`,
+              numberOfItems: organization.catalog.numberOfItems,
+            },
+          }
+        : {}),
     },
     {
       '@type': 'BreadcrumbList',
