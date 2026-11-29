@@ -1,4 +1,4 @@
-import { ProductPageData } from '../types/seo';
+import { ContainerSpecRow, ProductPageData } from '../types/seo';
 import { CATALOG_PRODUCTS } from './catalogProducts';
 import { SITE_IMAGES } from './images';
 import { SizeKey, specRow } from './sizes';
@@ -23,7 +23,7 @@ const CONDITION: Record<ConditionKey, { label: string; grade: string; features: 
     grade: 'Wind & Watertight',
     features: [
       { label: 'Inspected Wind & Watertight', detail: 'Dark-room light test and door-seal check on every unit.' },
-      { label: 'Best Value Grade', detail: 'Cosmetic dents and surface rust are normal; the structure is sound and the roof does not leak.' },
+      { label: 'Best Value Grade', detail: 'Appearance varies by unit and some show cosmetic dents or surface rust; the structure is sound and the roof does not leak.' },
       { label: 'Solid Floor', detail: 'Marine-grade plywood subfloor on steel cross-members, load-checked.' },
     ],
   },
@@ -32,13 +32,13 @@ const CONDITION: Record<ConditionKey, { label: string; grade: string; features: 
     grade: 'Cargo-Worthy',
     features: [
       { label: 'Cargo-Worthy Certified', detail: 'Passed a structural survey, so it can be shipped by sea or rail if you ever need to.' },
-      { label: 'Higher Grade Than WWT', detail: 'Straighter panels and better door gear than standard used boxes.' },
+      { label: 'Higher Grade Than WWT', detail: 'The survey covers the frame, floor and door gear. Paint and cosmetic wear still vary by unit.' },
       { label: 'Solid Floor and Seals', detail: 'Inspected floor and gaskets keep contents dry.' },
     ],
   },
   mod: {
     label: 'Modified, Built to Order',
-    grade: 'One-Trip Modified',
+    grade: 'Modified, Built to Order',
     features: [
       { label: 'Fabricated in Our US Shops', detail: 'Every cutout is boxed in structural steel tubing and seam-welded.' },
       { label: 'Insulated and Finished', detail: 'Closed-cell spray foam and interior finishes, depending on the model.' },
@@ -70,6 +70,10 @@ interface ProductInput {
   descOverride?: string;
   aboutHeading?: string;
   h1?: string;
+  /** Replaces the condition's default features when they do not fit the build. */
+  features?: { label: string; detail: string }[];
+  /** Per-unit spec figures, e.g. tare and payload from the door panel in the product photo. */
+  spec?: Partial<ContainerSpecRow>;
 }
 
 function build(p: ProductInput): ProductPageData {
@@ -82,6 +86,16 @@ function build(p: ProductInput): ProductPageData {
   const metaDescription =
     fill(p.descOverride) ??
     `Buy a ${p.name} from ${priceText}. ${cond.label} steel container, delivered in the US. Sales only. Get a delivered quote.`;
+  const baseSpec = specRow(p.name, cond.grade, p.size, p.price);
+  // A converted unit's interior and weight are not the bare container's, so show the footprint instead.
+  const modSpec: Partial<ContainerSpecRow> =
+    p.cond === 'mod'
+      ? {
+          intDimensions: `${baseSpec.extDimensions.split(' × ').slice(0, 2).join(' × ')} footprint`,
+          tareWeight: 'Varies by build',
+          maxPayload: 'Varies by build',
+        }
+      : {};
   return {
     slug: p.slug,
     path: `/products/${p.slug}/`,
@@ -103,9 +117,9 @@ function build(p: ProductInput): ProductPageData {
     summary: p.summary,
     aboutHeading: p.aboutHeading,
     description: p.description,
-    features: cond.features,
+    features: p.features ?? cond.features,
     bestFor: p.bestFor,
-    spec: specRow(p.name, cond.grade, p.size, p.price),
+    spec: { ...baseSpec, ...modSpec, ...p.spec },
     relatedProducts: p.related,
     faqs: [
       p.faq,
@@ -126,6 +140,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/10ft-shipping-containers-for-sale/',
     name: '10ft One-Trip Shipping Container',
     size: '10', cond: 'new', price: 2450,
+    spec: { tareWeight: '2,490 lbs', maxPayload: '19,910 lbs' },
     kw: '10 foot container for sale', vol: '320', kd: '0',
     support: ['10 ft container for sale'],
     image: I.photo10Standard, imageAlt: 'New blue 10ft one-trip steel shipping container on a paved container yard',
@@ -167,6 +182,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/20ft-shipping-containers-for-sale/',
     name: '20ft Used Shipping Container',
     size: '20', cond: 'wwt', price: 1595,
+    spec: { tareWeight: '4,920 lbs' },
     kw: 'second hand 20ft container', vol: '390', kd: '0',
     support: ['second hand 20 foot containers for sale'],
     image: I.photo20Used, imageAlt: 'Used blue 20ft steel shipping container with weathered paint on a container yard',
@@ -189,6 +205,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/20ft-shipping-containers-for-sale/',
     name: '20ft Cargo-Worthy Shipping Container',
     size: '20', cond: 'cw', price: 1795,
+    spec: { tareWeight: '4,810 lbs', maxPayload: '62,390 lbs' },
     kw: 'cargo worthy shipping container', vol: '260', kd: '0',
     image: I.photo20CargoWorthy, imageAlt: 'Blue 20ft cargo-worthy steel shipping container with a cargo-worthy label on its doors',
     summary: 'A used 20ft cargo worthy shipping container, surveyed for shipping by sea or rail and for long-term storage.',
@@ -208,6 +225,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/20ft-shipping-containers-for-sale/',
     name: '20ft One-Trip Shipping Container',
     size: '20', cond: 'new', price: 2795,
+    spec: { tareWeight: '4,630 lbs', maxPayload: '62,570 lbs' },
     kw: '20 shipping container for sale', vol: '390', kd: '2',
     support: ['20ft shipping container for sale near me'],
     image: I.photo20Standard, imageAlt: 'New blue 20ft one-trip steel shipping container on a paved container yard',
@@ -291,7 +309,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     name: '40ft Cargo-Worthy Shipping Container',
     size: '40', cond: 'cw', price: 1895,
     kw: '40 containers for sale', vol: '320', kd: '1',
-    image: I.photo40Used, imageAlt: 'Blue 40ft steel shipping container in cargo-worthy used condition on a container yard',
+    image: I.photo40Used, imageAlt: 'Weathered blue 40ft used steel shipping container with surface rust on a container yard',
     summary: 'Cargo-worthy 40 containers for sale: a surveyed 40ft unit suitable for storage or shipment.',
     titleOverride: '40 Containers for Sale | Cargo-Worthy 40ft From {price}',
     descOverride: '40 containers for sale in cargo-worthy grade: a surveyed 40ft steel unit from {price} for storage or shipment. Delivered across the US. Sales only.',
@@ -299,7 +317,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     h1: '40 Containers for Sale: 40ft Cargo-Worthy Shipping Container',
     description: [
       'A cargo-worthy 40ft container is a step above wind and watertight. It passed a structural survey and is suitable for transport as well as storage.',
-      'It is a good mid-price option when you want a straighter, better-condition box without paying one-trip prices.',
+      'It is a good mid-price option when you want a surveyed box without paying one-trip prices.',
     ],
     bestFor: ['Storage with a resale plan', 'Shipping goods', 'Quality-conscious buyers'],
     related: ['40ft-used-shipping-container', '40ft-one-trip-shipping-container', '40ft-storage-container'],
@@ -354,9 +372,9 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     size: '53hc', cond: 'wwt', price: 6900,
     kw: '53 ft container for sale', vol: '170', kd: '0',
     image: I.photo53HighCube, imageAlt: 'Navy 53ft high cube steel shipping container with a 53 HC label on a container yard',
-    summary: 'The longest standard box we sell: a 53 ft container for sale with 3,800 cubic feet of secure steel space.',
+    summary: 'The longest standard box we sell: a 53 ft container for sale with 3,544 cubic feet of secure steel space.',
     titleOverride: '53 ft Container for Sale | High Cube From $6,900',
-    descOverride: '53 ft container for sale from $6,900: a used wind and watertight high cube with 3,800 cu ft of secure space. Delivered across the US. Sales only.',
+    descOverride: '53 ft container for sale from $6,900: a used wind and watertight high cube with 3,544 cu ft of secure space. Delivered across the US. Sales only.',
     aboutHeading: 'About this 53 ft container for sale',
     h1: '53 ft Container for Sale: 53ft High Cube Shipping Container',
     description: [
@@ -391,6 +409,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/storage-containers-for-sale/',
     name: '20ft Storage Container',
     size: '20', cond: 'wwt', price: 1595,
+    spec: { tareWeight: '4,810 lbs', maxPayload: '62,390 lbs' },
     kw: 'metal storage containers for sale', vol: '320', kd: '0',
     support: ['steel storage containers for sale'],
     image: I.photo20Storage, imageAlt: 'Grey 20ft steel storage container with lockable cargo doors',
@@ -432,7 +451,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     name: '20ft Container Office',
     size: '20', cond: 'mod', price: 11400,
     kw: 'shipping container office for sale', vol: '590', kd: '0',
-    image: I.modifiedWorkshop, imageAlt: 'Insulated 20ft shipping container office with windows and steel door',
+    image: I.modifiedWorkshop, imageAlt: 'Dark steel container building with a roll-up door, clerestory windows and a glass entry door',
     summary: 'A finished 20ft shipping container office for sale, insulated, with HVAC, power and lighting.',
     titleOverride: 'Shipping Container Office for Sale | 20ft From $11,400',
     descOverride: 'Shipping container office for sale from $11,400: a 20ft unit, insulated, wired and fitted with HVAC and lighting. Delivered in the US. Sales only.',
@@ -452,7 +471,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     name: '20ft Roll-Up Door Workshop',
     size: '20', cond: 'mod', price: 13200,
     kw: 'workshop shipping container garage', vol: '210', kd: '0',
-    image: I.modifiedWorkshop, imageAlt: 'Charcoal 20ft container workshop with roll-up door',
+    image: I.modifiedWorkshop, imageAlt: 'Charcoal steel container workshop with an open roll-up door and clerestory windows',
     summary: 'A 20ft workshop shipping container garage with an 8ft roll-up door, power and work lighting.',
     titleOverride: 'Workshop Shipping Container Garage | 20ft From $13,200',
     descOverride: 'A workshop shipping container garage from $13,200: 20ft, with an 8ft roll-up door, power and work lighting. Delivered across the US. Sales only.',
@@ -471,8 +490,13 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/shipping-container-garages/',
     name: '40ft High Cube Garage Container',
     size: '40hc', cond: 'mod', price: 14900,
+    features: [
+      { label: 'Fabricated in Our US Shops', detail: 'Every cutout is boxed in structural steel tubing and seam-welded.' },
+      { label: 'Roll-Up Door and Man Door', detail: 'A framed roll-up door for vehicles plus a lockable steel man door.' },
+      { label: 'Delivered Ready to Place', detail: 'Arrives on a flatbed and sets onto piers, blocks or a slab.' },
+    ],
     kw: 'prefab garage', vol: '9900', kd: '1',
-    image: I.container40HcUsed, imageAlt: '40ft high cube container fitted with a roll-up garage door',
+    image: I.container40HcUsed, imageAlt: 'Used navy high cube steel container with standard cargo doors on a container yard',
     summary: 'A prefab garage built from a 40ft high cube container, with a roll-up door for vehicles and workshop use.',
     titleOverride: 'Prefab Garage | 40ft High Cube Container From $14,900',
     descOverride: 'A prefab garage built from a 40ft high cube container, from $14,900. Roll-up door for vehicles and workshop use. Delivered in the US. Sales only.',
@@ -491,9 +515,14 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/shipping-container-sheds/',
     name: '20ft Container Shed',
     size: '20', cond: 'mod', price: 6350,
+    features: [
+      { label: 'Fabricated in Our US Shops', detail: 'Every cutout is boxed in structural steel tubing and seam-welded.' },
+      { label: 'Vented for Airflow', detail: 'Roof and wall vents help reduce condensation inside.' },
+      { label: 'Delivered Ready to Place', detail: 'Arrives on a flatbed and sets onto piers, blocks or a slab.' },
+    ],
     kw: 'metal storage shed', vol: '6600', kd: '1',
     support: [],
-    image: I.heroYard, imageAlt: '20ft steel container shed with steel man door',
+    image: I.heroYard, imageAlt: 'Rows of steel shipping containers on a container yard at sunset',
     summary: 'A durable metal storage shed made from a 20ft steel container, with a man door, vents and shelving options.',
     titleOverride: 'Metal Storage Shed | 20ft Container Shed From $6,350',
     descOverride: 'A metal storage shed built from a 20ft steel container, from $6,350. Man door, vents and shelving options. Delivered across the US. Sales only.',
@@ -512,8 +541,13 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/shipping-container-sheds/',
     name: '10ft Container Shed',
     size: '10', cond: 'mod', price: 4950,
+    features: [
+      { label: 'Fabricated in Our US Shops', detail: 'Every cutout is boxed in structural steel tubing and seam-welded.' },
+      { label: 'Vented for Airflow', detail: 'Roof vents help reduce condensation inside.' },
+      { label: 'Delivered Ready to Place', detail: 'Arrives on a flatbed and sets onto piers, blocks or a slab.' },
+    ],
     kw: 'small metal shed', vol: '1900', kd: '0',
-    image: I.heroYard, imageAlt: '10ft steel container shed with man door',
+    image: I.heroYard, imageAlt: 'Rows of steel shipping containers on a container yard at sunset',
     summary: 'A compact small metal shed made from a 10ft steel container, for small yards and urban lots.',
     titleOverride: 'Small Metal Shed | 10ft Container Shed From $4,950',
     descOverride: 'A small metal shed built from a 10ft steel container, from $4,950. Lockable and weatherproof for small yards. Delivered in the US. Sales only.',
@@ -573,6 +607,11 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/shipping-container-pools/',
     name: '20ft Container Plunge Pool',
     size: '20', cond: 'mod', price: 24500,
+    features: [
+      { label: 'Fabricated in Our US Shops', detail: 'Every cutout is boxed in structural steel tubing and seam-welded.' },
+      { label: 'Pool-Grade Lining', detail: 'The container is reinforced and sealed with a pool-grade lining.' },
+      { label: 'Delivered Ready to Place', detail: 'Arrives on a flatbed and sets onto piers, blocks or a slab.' },
+    ],
     kw: 'above ground shipping container pool', vol: '210', kd: '6',
     support: [],
     image: I.photoPool, imageAlt: 'Shipping container pool set into a backyard patio with steps and lounge chairs',
@@ -594,6 +633,11 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
     categoryPath: '/shipping-container-pools/',
     name: '40ft Container Swim Pool',
     size: '40', cond: 'mod', price: 36500,
+    features: [
+      { label: 'Fabricated in Our US Shops', detail: 'Every cutout is boxed in structural steel tubing and seam-welded.' },
+      { label: 'Above Ground or In-Ground', detail: 'Set it above ground with a deck, or recess it into the ground for a flush finish.' },
+      { label: 'Delivered Ready to Place', detail: 'Arrives on a flatbed and sets onto piers, blocks or a slab.' },
+    ],
     kw: 'inground shipping container pool', vol: '260', kd: '2',
     support: ['in-ground shipping container pool'],
     image: I.photo40Pool, imageAlt: '40ft shipping container pool with a glass side panel, lit at dusk beside a backyard deck',

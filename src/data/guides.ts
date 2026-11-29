@@ -42,11 +42,11 @@ export const GUIDE_PAGES: GuidePageData[] = [
       caption: 'US ISO Shipping Container Dimension & Weight Reference',
       headers: ['Container Size', 'Exterior (L × W × H)', 'Interior (L × W × H)', 'Door Opening (W × H)', 'Tare Weight', 'Typical From Price'],
       rows: [
-        ['10ft Standard', `10'0" × 8'0" × 8'6"`, `9'3" × 7'8" × 7'10"`, `7'8" × 7'5"`, '2,890 lbs', '$2,450'],
+        ['10ft Standard', `10'0" × 8'0" × 8'6"`, `9'3" × 7'8" × 7'10"`, `7'8" × 7'5"`, '2,870 lbs', '$2,450'],
         ['20ft Standard', `20'0" × 8'0" × 8'6"`, `19'4" × 7'8" × 7'10"`, `7'8" × 7'5"`, '4,916 lbs', '$1,850'],
         ['20ft High Cube', `20'0" × 8'0" × 9'6"`, `19'4" × 7'8" × 8'10"`, `7'8" × 8'5"`, '5,180 lbs', '$3,890'],
-        ['40ft Standard', `40'0" × 8'0" × 8'6"`, `39'5" × 7'8" × 7'10"`, `7'8" × 7'5"`, '8,267 lbs', '$2,650'],
-        ['40ft High Cube', `40'0" × 8'0" × 9'6"`, `39'5" × 7'8" × 8'10"`, `7'8" × 8'5"`, '8,775 lbs', '$2,890'],
+        ['40ft Standard', `40'0" × 8'0" × 8'6"`, `39'5" × 7'8" × 7'10"`, `7'8" × 7'5"`, '8,160 lbs', '$2,650'],
+        ['40ft High Cube', `40'0" × 8'0" × 9'6"`, `39'5" × 7'8" × 8'10"`, `7'8" × 8'5"`, '8,600 lbs', '$2,890'],
       ],
     },
     relatedCategories: [

@@ -38,8 +38,8 @@ export function LocationView({ location }: LocationViewProps) {
       intDimensions: `19'4" × 7'8" × 7'10"`,
       doorOpening: `7'8" × 7'5"`,
       cubicVolume: '1,172 cu ft',
-      tareWeight: '4,850 lbs',
-      maxPayload: '62,350 lbs',
+      tareWeight: '4,630 lbs',
+      maxPayload: '62,570 lbs',
       priceFrom: location.priceFrom20ftNew,
     },
     {
@@ -49,8 +49,8 @@ export function LocationView({ location }: LocationViewProps) {
       intDimensions: `39'5" × 7'8" × 7'10"`,
       doorOpening: `7'8" × 7'5"`,
       cubicVolume: '2,390 cu ft',
-      tareWeight: '8,267 lbs',
-      maxPayload: '58,930 lbs',
+      tareWeight: '8,160 lbs',
+      maxPayload: '63,490 lbs',
       priceFrom: location.priceFrom40ftUsed,
     },
     {
@@ -60,8 +60,8 @@ export function LocationView({ location }: LocationViewProps) {
       intDimensions: `39'5" × 7'8" × 8'10"`,
       doorOpening: `7'8" × 8'5"`,
       cubicVolume: '2,700 cu ft',
-      tareWeight: '8,640 lbs',
-      maxPayload: '58,560 lbs',
+      tareWeight: '8,600 lbs',
+      maxPayload: '63,050 lbs',
       priceFrom: location.priceFrom40ftHcNew,
     },
   ];
