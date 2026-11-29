@@ -584,7 +584,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     highlights: [
       { label: '8\'10" Interior Ceiling', detail: 'Essential headroom for insulated container homes, offices, and tall racking.' },
       { label: '2,700 Cubic Feet', detail: 'Provides 310 cubic feet more volume than a standard 8\'6" 40ft container.' },
-      { label: 'Used & One-Trip Stock', detail: 'Available as one-trip new from $2,700 or WWT used from $2,890.' },
+      { label: 'Used & One-Trip Stock', detail: 'Available as WWT used from $1,895 or one-trip new from $2,700.' },
     ],
     specs: [
       {
