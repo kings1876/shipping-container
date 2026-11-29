@@ -138,7 +138,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       {
         question: 'How much does a shipping container pool cost?',
         answer:
-          'A finished 20ft container pool starts around $24,500 above ground and $28,900 in-ground, before site work, decking and equipment. A 40ft swim pool starts around $36,500. A site survey gives a firm price.',
+          'Our container pools start at $6,450 for a 20ft portable pool. Finished 20ft plunge pools with glass panels run about $23,000 to $24,500, and 40ft pools range from $9,995 to $36,500. Site work, decking and equipment are extra, and a site survey gives a firm price.',
       },
       {
         question: 'Do I need a permit for a container pool?',
@@ -211,7 +211,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       {
         question: 'How much does a shipping container office cost?',
         answer:
-          'A finished insulated 20ft office starts around $11,400 delivered quote pending. A 40ft split office starts around $21,900. Extras such as restrooms and data cabling are quoted separately.',
+          'Our office containers start at $1,993 for a 10ft self-assembly site office. Fitted 20ft offices run from about $2,997 to $11,400, depending on insulation, glazing and air conditioning. Delivery and extras such as restrooms and data cabling are quoted separately.',
       },
       {
         question: 'Can I use a container office on a jobsite?',
@@ -441,7 +441,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       {
         question: 'How much does a tiny house container home cost?',
         answer:
-          'Finished 20ft tiny container homes start around $42,900. A 40ft model starts around $68,500. Land, foundation and utility connections are extra.',
+          'Our tiny container homes start at $34,999 for a 1 bedroom tiny home with a rooftop deck, and a finished 20ft tiny container home is $42,900. Land, foundation and utility connections are extra.',
       },
     ],
   },
