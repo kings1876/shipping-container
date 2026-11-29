@@ -8,8 +8,8 @@
 - Keyword rules (standing, until the owner says otherwise): US monthly volume 110 or more, KD under 25, transactional or commercial intent, sales only. Research lives in `keyword-research.md` / `.csv`.
 - SEO limits: title <= 60 chars, meta description <= 155 chars, one primary keyword per page.
 - Business model: sales only (no rental). Market: USA.
-- GitHub: https://github.com/kings1876/shipping-container (main). Vercel project: `shipping-container`, connected to the repo, prod alias https://shipping-container.vercel.app
-- Set `NEXT_PUBLIC_SITE_URL` in Vercel when the real domain is connected.
+- GitHub: https://github.com/kings1876/shipping-container (main). Vercel project: `shipping-container`, connected to the repo, production domain https://steelridgecontainer.org (DNS on Cloudflare, DNS-only A/CNAME records to Vercel; www 308-redirects to the apex). Old alias https://shipping-container.vercel.app still serves
+- `NEXT_PUBLIC_SITE_URL` is set to https://steelridgecontainer.org in Vercel (Production). Canonicals, sitemap and JSON-LD come from it.
 - OpenSEO project: "Shipping Containers USA" (id 8de1e89b-e355-4154-870a-18bfe717a276), US market.
 - Verify changes with `npm run lint` and `npm run build` before pushing.
 - Catalog import: `src/data/catalogProducts.ts` holds 87 products imported from the supplier catalog (Atlas Container Supply), with our own descriptions and photos in `public/images/atlas-*.webp`. Prices are the supplier's listed prices, to be confirmed. All 87 have their own researched primary keyword (four research rounds) and are indexable; the 3 with no qualifying keyword were deleted 2026-11-28. A new catalog product without a keyword gets `noindex` and stays out of the sitemap until a qualifying keyword (volume >= 110, KD < 25) is found. Product galleries come from `gallery` (`public/images/atlas-g-<id>-<n>.webp`).
