@@ -1,6 +1,7 @@
 import { CategoryPageData } from '../types/seo';
 import { SITE_IMAGES } from './images';
 import { EXTRA_CATEGORY_PAGES } from './categoriesExtra';
+import { PRODUCT_PAGES } from './products';
 
 export const HOME_SEO = {
   path: '/',
@@ -23,7 +24,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     h1: 'Shipping Containers for Sale',
     title: 'Shipping Containers for Sale | Steelridge Direct USA', // 52 chars
     metaDescription:
-      'Browse new one-trip, used WWT, 10ft, 20ft, 40ft, and High Cube ISO shipping containers for sale nationwide. Direct depot pricing from $1,850.', // 141 chars
+      'Browse new one-trip, used WWT, 10ft, 20ft, 40ft, and High Cube ISO shipping containers for sale nationwide. Direct depot pricing from {from}.', // length varies with the listed price
     primaryKeyword: 'shipping containers for sale',
     keywordVolume: '40,500',
     keywordKd: '31',
@@ -33,13 +34,13 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Rows of new and used Corten steel shipping containers stocked at a US supply depot',
     kicker: 'National Inventory Hub',
     summary:
-      'Shipping containers for sale at direct depot prices, from $1,850. Direct-sale ISO 1496-1 Corten steel shipping containers stocked across 19 US regional yards. Every unit is inspected for structural integrity, intact door gaskets, and weather-tight flooring prior to dispatch.',
+      'Shipping containers for sale at direct depot prices, from {from}. Direct-sale ISO 1496-1 Corten steel shipping containers stocked across 19 US regional yards. Every unit is inspected for structural integrity, intact door gaskets, and weather-tight flooring prior to dispatch.',
     overviewParagraphs: [
       'Steelridge Containers sells new one-trip and inspected used ISO steel containers directly to commercial contractors, farms, municipalities, and residential landowners across all 48 contiguous states. We operate strictly as a container sales and custom fabrication supplier—we do not offer short-term rentals or equipment leasing.',
       'All standard dry-van containers are engineered from 14-gauge Corten A weathering steel with 1-1/8 inch marine-grade hardwood or bamboo subflooring over heavy structural cross-members. Select by length, height, door configuration, or condition grade below.',
     ],
     highlights: [
-      { label: 'Sales-Only Direct Pricing', detail: 'Buy outright with transparent depot pricing from $1,850 and zero rental markups.' },
+      { label: 'Sales-Only Direct Pricing', detail: 'Buy outright with transparent depot pricing from {from} and zero rental markups.' },
       { label: 'Multi-Point WWT Inspection', detail: 'Every used unit passes a dark-room light test, door seal check, and floor load audit.' },
       { label: 'Tilt-Bed & Flatbed Dispatch', detail: 'Delivered directly to your gravel pad, concrete slab, or jobsite in 2–6 business days.' },
     ],
@@ -343,9 +344,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: '20ft Containers',
     h1: 'Used & New 20ft Shipping Containers for Sale',
-    title: 'Used 20 Foot Shipping Containers for Sale | From $1,850', // 55 chars
+    title: 'Used 20 Foot Shipping Containers for Sale | From {from}', // length varies with the listed price
     metaDescription:
-      'Shop used 20 foot shipping containers and new one-trip 20ft steel boxes from $1,850. Fits a single parking stall with 1,172 cu ft dry storage.', // 142 chars
+      'Shop used 20 foot shipping containers and new one-trip 20ft steel boxes from {from}. Fits a single parking stall with 1,172 cu ft dry storage.', // length varies with the listed price
     primaryKeyword: 'used 20 foot shipping containers',
     keywordVolume: '3,600',
     keywordKd: '0',
@@ -358,7 +359,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Blue 20ft steel shipping container on a paved container yard',
     kicker: '20-Foot Standard & High Cube',
     summary:
-      'Used 20 foot shipping containers and new one-trip 20ft units, from $1,850. Our most requested footprint across residential lots, farms, and construction sites. A 20ft shipping container fits comfortably inside a standard driveway or single parking space while holding the contents of a 2–3 bedroom home.',
+      'Used 20 foot shipping containers and new one-trip 20ft units, from {from}. Our most requested footprint across residential lots, farms, and construction sites. A 20ft shipping container fits comfortably inside a standard driveway or single parking space while holding the contents of a 2–3 bedroom home.',
     overviewParagraphs: [
       'Whether you are looking for an economical used 20 foot shipping container for tool and ATV storage or a one-trip 20ft unit for an off-grid cabin build, the 20-foot standard module offers unmatched maneuverability. Tilt-bed trucks require roughly 60 feet of straight clearance to slide a 20ft unit off safely.',
       'Standard 20ft containers measure 8\'6" tall, while 20ft High Cube models add a full vertical foot (9\'6") for tall racking, HVAC clearance, or workshop conversions.',
@@ -444,9 +445,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: '40ft Containers',
     h1: 'Used & New 40ft Shipping Containers for Sale',
-    title: 'Used 40 Foot Shipping Containers for Sale | From $2,650', // 55 chars
+    title: 'Used 40 Foot Shipping Containers for Sale | From {from}', // length varies with the listed price
     metaDescription:
-      'Used 40 foot shipping containers for sale from $2,650, plus new 40ft units. 320 sq ft of lockable Corten steel, delivered by flatbed or tilt-bed.', // 145 chars
+      'Used 40 foot shipping containers for sale from {from}, plus new 40ft units. 320 sq ft of lockable Corten steel, delivered by flatbed or tilt-bed.', // length varies with the listed price
     primaryKeyword: 'used 40 foot shipping containers for sale',
     keywordVolume: '320',
     keywordKd: '0',
@@ -458,7 +459,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Blue 40ft steel shipping container on a paved container yard',
     kicker: '40-Foot Standard Height (8\'6")',
     summary:
-      'Used 40 foot shipping containers for sale from $2,650, plus new one-trip 40ft units. Maximize your storage dollar per square foot. A 40ft standard shipping container provides 320 square feet of secure floor space—twice the capacity of a 20ft unit for roughly 35–40% more investment.',
+      'Used 40 foot shipping containers for sale from {from}, plus new one-trip 40ft units. Maximize your storage dollar per square foot. A 40ft standard shipping container provides 320 square feet of secure floor space—twice the capacity of a 20ft unit for roughly 35–40% more investment.',
     overviewParagraphs: [
       'Used 40 foot shipping containers are the backbone of commercial inventory warehousing, agricultural feed storage, and long-span structural container builds. Every unit features 14-gauge corrugated Corten steel walls and heavy-duty double cargo doors on the end frame.',
       'Because 40ft containers require a longer rollback trailer, our dispatch coordinators verify driveway turning radii and 100-foot straight drop clearance prior to scheduling delivery.',
@@ -533,7 +534,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: '40ft High Cube',
     h1: '40ft High Cube Shipping Containers for Sale',
-    title: '40ft High Cube Shipping Container for Sale | From $2,890', // 56 chars
+    title: '40ft High Cube Shipping Container for Sale | From {from}', // length varies with the listed price
     metaDescription:
       '40ft high cube shipping container for sale in used WWT and new one-trip grades. 9ft 6in tall for racking, equipment and container homes.', // 136 chars
     primaryKeyword: '40ft high cube shipping container for sale',
@@ -620,7 +621,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: '10ft Small Containers',
     h1: '10ft & Small Shipping Containers for Sale',
-    title: 'Small & 10ft Shipping Containers for Sale | From $2,450', // 55 chars
+    title: 'Small & 10ft Shipping Containers for Sale | From {from}', // length varies with the listed price
     metaDescription:
       'Buy compact 10ft and 8x10 small shipping containers for sale. Heavy Corten steel security for tight urban lots, tool cribs, and pump houses.', // 140 chars
     primaryKeyword: 'small shipping containers for sale',
@@ -1023,9 +1024,9 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Container Homes for Sale',
     h1: 'Shipping Container Homes for Sale',
-    title: 'Shipping Container Homes for Sale | Turnkey From $48,500', // 56 chars
+    title: 'Shipping Container Homes for Sale | Turnkey From {from}', // length varies with the listed price
     metaDescription:
-      'Shop turnkey shipping container homes for sale from $48,500. Studio ADUs, 1-bedroom cabins, and multi-module family homes delivered US-wide.', // 140 chars
+      'Shop turnkey shipping container homes for sale from {from}. Studio ADUs, 1-bedroom cabins, and multi-module family homes delivered US-wide.', // length varies with the listed price
     primaryKeyword: 'shipping container homes for sale',
     keywordVolume: '8,100',
     keywordKd: '14',
@@ -1041,7 +1042,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Two-story black shipping container home for sale on a wooded lot with a shade sail and deck',
     kicker: 'Turnkey Residential Modules',
     summary:
-      'Shipping container homes for sale, turnkey from $48,500. Code-engineered residential shipping container homes built in our climate-controlled US facility from brand-new 20ft and 40ft High Cube Corten modules. Delivered 95% complete and ready for foundation anchoring and utility tie-in.',
+      'Shipping container homes for sale, turnkey from {from}. Code-engineered residential shipping container homes built in our climate-controlled US facility from brand-new 20ft and 40ft High Cube Corten modules. Delivered 95% complete and ready for foundation anchoring and utility tie-in.',
     overviewParagraphs: [
       'Every Steelridge container home is built on virgin one-trip High Cube steel modules—never retired chemical or unknown-cargo used boxes. Walls are framed with galvanized steel studs, insulated with closed-cell spray foam, and finished with low-E dual-pane tempered glass, quartz counters, and high-efficiency mini-split HVAC.',
       'We supply stamped structural and MEP plan sets for local county building permit review prior to fabrication.',
@@ -1550,7 +1551,43 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
   },
 ];
 
-export const CATEGORY_PAGES: CategoryPageData[] = [...BASE_CATEGORY_PAGES, ...EXTRA_CATEGORY_PAGES];
+const RAW_CATEGORY_PAGES: CategoryPageData[] = [...BASE_CATEGORY_PAGES, ...EXTRA_CATEGORY_PAGES];
+
+const GROUP_BY_PATH = Object.fromEntries(RAW_CATEGORY_PAGES.map((c) => [c.path, c.group]));
+
+/** Products that set a category's "from" price: hubs cover every category in their group. */
+function priceProducts(category: CategoryPageData) {
+  if (category.isHub) return PRODUCT_PAGES.filter((p) => GROUP_BY_PATH[p.categoryPath] === category.group);
+  if (category.featuredProducts) {
+    return category.featuredProducts
+      .map((slug) => PRODUCT_PAGES.find((p) => p.slug === slug))
+      .filter((p): p is NonNullable<typeof p> => Boolean(p));
+  }
+  return PRODUCT_PAGES.filter((p) => p.categoryPath === category.path);
+}
+
+/**
+ * The "from" price is the cheapest listed product, so it always matches the cards on the page.
+ * Categories with no products keep their written priceFrom. "{from}" in copy is filled with it.
+ */
+function withListedPrice(category: CategoryPageData): CategoryPageData {
+  const products = priceProducts(category);
+  const priceFrom = products.length
+    ? Math.min(...products.map((p) => p.priceFrom))
+    : category.priceFrom;
+  const label = priceFrom === null ? '' : `$${priceFrom.toLocaleString('en-US')}`;
+  const fill = (text: string) => text.split('{from}').join(label);
+  return {
+    ...category,
+    priceFrom,
+    title: fill(category.title),
+    metaDescription: fill(category.metaDescription),
+    summary: fill(category.summary),
+    highlights: category.highlights.map((h) => ({ ...h, detail: fill(h.detail) })),
+  };
+}
+
+export const CATEGORY_PAGES: CategoryPageData[] = RAW_CATEGORY_PAGES.map(withListedPrice);
 
 export const CATEGORY_BY_PATH: Record<string, CategoryPageData> = Object.fromEntries(
   CATEGORY_PAGES.map((c) => [c.path, c]),

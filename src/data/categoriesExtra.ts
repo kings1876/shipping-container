@@ -10,9 +10,9 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'core',
     navLabel: 'Storage Containers',
     h1: 'Storage Containers for Sale',
-    title: 'Steel Storage Containers for Sale | From $1,950', // 47 chars
+    title: 'Steel Storage Containers for Sale | From {from}', // length varies with the listed price
     metaDescription:
-      'Storage containers for sale in 10ft, 20ft and 40ft steel from $1,950. Lockable, weatherproof and delivered across the USA. Sales only.', // 134 chars
+      'Storage containers for sale in 10ft, 20ft and 40ft steel from {from}. Lockable, weatherproof and delivered across the USA. Sales only.', // length varies with the listed price
     primaryKeyword: 'storage containers for sale',
     keywordVolume: '14,800',
     keywordKd: '12',
@@ -85,7 +85,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     h1: 'Shipping Container Pools for Sale',
     title: 'Shipping Container Pools | Plunge & Swim Pools', // 46 chars
     metaDescription:
-      'Buy a shipping container pool built from a 20ft or 40ft steel container. Above-ground and in-ground models with decks and windows, from $24,500.', // 144 chars
+      'Buy a shipping container pool built from a 20ft or 40ft steel container. Above-ground and in-ground models with decks and windows, from {from}.', // length varies with the listed price
     primaryKeyword: 'shipping container pool',
     keywordVolume: '12,100',
     keywordKd: '4',
@@ -152,9 +152,9 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Container Offices',
     h1: 'Shipping Container Offices for Sale',
-    title: 'Shipping Container Offices for Sale | From $11,400', // 50 chars
+    title: 'Shipping Container Offices for Sale | From {from}', // length varies with the listed price
     metaDescription:
-      'Buy a shipping container office, insulated and wired with HVAC, windows and a steel man door. 10ft, 20ft and 40ft units from $11,400. Delivered in the US.', // 154 chars
+      'Buy a shipping container office, insulated and wired with HVAC, windows and a steel man door. 10ft, 20ft and 40ft units from {from}. Delivered in the US.', // length varies with the listed price
     primaryKeyword: 'shipping container office',
     keywordVolume: '2,400',
     keywordKd: '0',
@@ -175,7 +175,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Yellow steel container converted into an office with windows, set among trees',
     kicker: 'Turnkey Container Offices',
     summary:
-      'Shipping container offices for sale from $11,400. Insulated, wired and climate-controlled office containers for jobsites, farms, schools and small businesses. Delivered ready to plug in.',
+      'Shipping container offices for sale from {from}. Insulated, wired and climate-controlled office containers for jobsites, farms, schools and small businesses. Delivered ready to plug in.',
     overviewParagraphs: [
       'A container office gives you a secure, weather-tight workspace without a building permit for new construction in many areas. Each unit is built from a one-trip steel container with framed window and door cutouts, closed-cell spray foam, interior wall finishes, LED lighting and a mini-split heat and cool system.',
       'Choose a single-room 20ft office, a 40ft split office with a reception area, or a 10ft site cabin. We can add restroom, kitchenette and data wiring packages on request.',
@@ -277,9 +277,9 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Container Garages',
     h1: 'Shipping Container Garages for Sale',
-    title: 'Shipping Container Garages for Sale | From $9,800', // 49 chars
+    title: 'Shipping Container Garages for Sale | From {from}', // length varies with the listed price
     metaDescription:
-      'Buy a shipping container garage with an 8ft roll-up door, steel man door and lighting. 20ft and 40ft garage containers from $9,800, delivered in the US.', // 152 chars
+      'Buy a shipping container garage with an 8ft roll-up door, steel man door and lighting. 20ft and 40ft garage containers from {from}, delivered in the US.', // length varies with the listed price
     primaryKeyword: 'shipping container garage',
     keywordVolume: '2,900',
     keywordKd: '0',
@@ -293,7 +293,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Weathered steel shipping container with double doors on a gravel pad',
     kicker: 'Container Garages',
     summary:
-      'Shipping container garages for sale from $9,800. A steel garage for cars, bikes, boats and tools. Choose a 20ft single-car garage or a 40ft double-depth garage with a roll-up door.',
+      'Shipping container garages for sale from {from}. A steel garage for cars, bikes, boats and tools. Choose a 20ft single-car garage or a 40ft double-depth garage with a roll-up door.',
     overviewParagraphs: [
       'A container garage is a cost-effective alternative to a stick-built garage. Each unit is a used or one-trip ISO container with a framed roll-up door cut into the end or side, plus a lockable steel man door if you want one.',
       'High cube 40ft containers give extra headroom for lifts, shelving and taller vehicles. Insulation, lighting and electrical are optional extras.',
@@ -333,9 +333,9 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Container Cabins',
     h1: 'Shipping Container Cabins for Sale',
-    title: 'Shipping Container Cabins for Sale | From $34,900', // 49 chars
+    title: 'Shipping Container Cabins for Sale | From {from}', // length varies with the listed price
     metaDescription:
-      'Buy a shipping container cabin built from a 20ft or 40ft steel container. Insulated, wired and finished inside. Off-grid options, from $34,900.', // 143 chars
+      'Buy a shipping container cabin built from a 20ft or 40ft steel container. Insulated, wired and finished inside. Off-grid options, from {from}.', // length varies with the listed price
     primaryKeyword: 'shipping container cabin',
     keywordVolume: '1,300',
     keywordKd: '13',
@@ -349,7 +349,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Modern black metal cabin with a glass front and wooden deck among forest trees',
     kicker: 'Container Cabins',
     summary:
-      'Shipping container cabins for sale from $34,900. A finished one-room or two-room cabin built from a steel container for hunting land, weekend retreats and guest quarters. Off-grid packages are available.',
+      'Shipping container cabins for sale from {from}. A finished one-room or two-room cabin built from a steel container for hunting land, weekend retreats and guest quarters. Off-grid packages are available.',
     overviewParagraphs: [
       'Container cabins are insulated, framed and finished inside with durable wall and floor finishes. Windows and doors are boxed in structural steel, so the cabin stays stiff and weather-tight.',
       'Most buyers choose a 20ft cabin with a sleeping area, small kitchen and bath. A 40ft cabin gives a separate bedroom and living area. Add a solar, battery and water package for an off-grid site.',
@@ -390,9 +390,9 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     group: 'modified',
     navLabel: 'Tiny House Containers',
     h1: 'Tiny House Container Homes for Sale',
-    title: 'Tiny House Container Homes for Sale | From $42,900', // 50 chars
+    title: 'Tiny House Container Homes for Sale | From {from}', // length varies with the listed price
     metaDescription:
-      'Buy a tiny house container home built from a 20ft or 40ft steel container, finished inside with kitchen and bath. Prices from $42,900, delivered in the US.', // 155 chars
+      'Buy a tiny house container home built from a 20ft or 40ft steel container, finished inside with kitchen and bath. Prices from {from}, delivered in the US.', // length varies with the listed price
     primaryKeyword: 'tiny house container',
     keywordVolume: '1,900',
     keywordKd: '18',
