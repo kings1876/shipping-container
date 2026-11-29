@@ -75,7 +75,7 @@ export function HomeView() {
                 {HOME_SEO.h1}
               </h1>
               <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
-                Buy inspected used Wind & Watertight, brand-new one-trip ISO steel containers, custom modified workshops, and turnkey shipping container homes delivered directly from 19 US regional yards.
+                Our shipping container store sells inspected used Wind & Watertight and brand-new one-trip ISO steel containers, custom modified workshops, and turnkey shipping container homes, delivered directly from 19 US regional yards.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -90,7 +90,7 @@ export function HomeView() {
                   to="/shipping-containers-for-sale/"
                   className="inline-flex items-center justify-center px-5 py-3 text-sm font-medium text-slate-200 hover:text-white border border-slate-700 hover:border-slate-500 rounded-md transition-colors whitespace-nowrap shrink-0"
                 >
-                  Browse Full Catalog
+                  Shipping Containers for Sale
                 </AppLink>
               </div>
             </div>
@@ -136,7 +136,7 @@ export function HomeView() {
             <div>
               <p className="text-xs font-medium text-slate-500 mb-1.5">Outright Purchase Inventory</p>
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
-                New, Used & Modified Containers
+                Shop the Shipping Container Store
               </h2>
             </div>
 
@@ -217,7 +217,7 @@ export function HomeView() {
           <div className="lg:col-span-7">
             <p className="text-xs font-medium text-slate-500 mb-1.5">Regional Yard Network</p>
             <h2 className="text-2xl font-bold text-slate-900 tracking-tight mb-3">
-              Shipping Containers for Sale Near You
+              Find a Container Yard Near You
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed mb-6">
               Select your state or metro yard below for local depot inventory, tilt-bed delivery lead times, municipal permit summaries, and regional starting prices.

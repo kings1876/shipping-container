@@ -4,13 +4,13 @@ import { EXTRA_CATEGORY_PAGES } from './categoriesExtra';
 
 export const HOME_SEO = {
   path: '/',
-  h1: 'Shipping Containers for Sale',
-  title: 'Shipping Containers for Sale USA | Steelridge Containers', // 56 chars
+  h1: 'Shipping Container Store: New, Used & Modified Containers',
+  title: 'Shipping Container Store USA | Steelridge Containers', // 52 chars
   metaDescription:
-    'Buy new one-trip, used cargo-worthy, and modified shipping containers or container homes across the USA with direct tilt-bed delivery.', // 134 chars
-  primaryKeyword: 'shipping container',
-  keywordVolume: '60,500',
-  keywordKd: '37',
+    'Steelridge is a US shipping container store selling new one-trip, used and modified containers and container homes, delivered by tilt-bed truck.', // 144 chars
+  primaryKeyword: 'shipping container store',
+  keywordVolume: '2,400',
+  keywordKd: '21',
   supportingKeywords: [],
 };
 

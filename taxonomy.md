@@ -14,7 +14,7 @@ Per-keyword record: `keyword-research.csv`, synced to the page data on 2026-11-2
 - Do NOT build pages for: rental/hire, container tracking, port/terminal, stock terms (navigational/irrelevant).
 
 ## 1. Homepage
-/ | Home | Shipping Containers for Sale | shipping containers for sale (40,500 / 31) | shipping container (60,500 / 37), buy shipping containers, new and used shipping containers, shipping containers for sale near me (8,100 / 35)
+/ | Home | Shipping Container Store: New, Used & Modified Containers | shipping container store (2,400 / 21) | none (the previous supports failed the rules). Retargeted 2026-11-29 so the home page no longer competes with the /shipping-containers-for-sale/ hub, which keeps "shipping containers for sale". Home links to the hub with that anchor.
 
 ## 2. Core category pages (money pages)
 /shipping-containers-for-sale/ | Hub | Shipping Containers for Sale | shipping containers for sale (40,500 / 31) | (same as homepage – homepage targets "shipping container"/brand; hub owns the for-sale term. Home primary becomes: shipping container (60,500 / 37))
