@@ -1,7 +1,7 @@
 export const SITE_IMAGES = {
   heroYard: '/images/hero_container_yard_1795717722294.jpg',
   container20New: '/images/product_20ft_new_1795717723181.jpg',
-  container40HcUsed: '/images/product_40ft_hc_used_1795717724711.jpg',
+  container40HcUsed: '/images/photo-40ft-high-cube-used-shipping-container.webp',
   modifiedWorkshop: '/images/product_modified_office_1795717724763.jpg',
   heroContainerHome: '/images/hero_container_home_1795717724313.jpg',
   deliveryTiltBed: '/images/delivery_tilt_bed_1795717725517.jpg',
@@ -50,6 +50,8 @@ export const SITE_IMAGES = {
   prodShed10: '/images/prod-10ft-shed-container.webp',
   prodCabin20: '/images/prod-20ft-cabin-container.webp',
   prodCabin20Inside: '/images/prod-20ft-cabin-container-2.webp',
+  prodCargoWorthy20: '/images/prod-20ft-cargo-worthy-container.webp',
+  heroMetalStorage: '/images/hero-metal-storage-buildings.webp',
   photoPool: '/images/photo-shipping-container-pool.webp',
   photo40Pool: '/images/photo-40ft-container-pool.webp',
   photo40PoolSide: '/images/photo-40ft-container-swimming-pool.webp',
