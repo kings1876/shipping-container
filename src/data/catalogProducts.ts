@@ -505,8 +505,6 @@ const ROWS: CatalogRow[] = [
     "typeLabel": "container cabin",
     "image": "/images/atlas-custom-20ft-cozy-cabin-container-house.webp",
     "gallery": [
-      "/images/atlas-g-1338-1.webp",
-      "/images/atlas-g-1338-2.webp",
       "/images/atlas-g-1338-3.webp",
       "/images/atlas-g-1338-4.webp"
     ],
@@ -1584,8 +1582,6 @@ const ROWS: CatalogRow[] = [
     "typeLabel": "container building",
     "image": "/images/atlas-20ft-shipping-container-mobile-office.webp",
     "gallery": [
-      "/images/atlas-g-888-1.webp",
-      "/images/atlas-g-888-2.webp",
       "/images/atlas-g-888-3.webp",
       "/images/atlas-g-888-4.webp"
     ],
@@ -2135,7 +2131,6 @@ const ROWS: CatalogRow[] = [
     "typeLabel": "shipping container",
     "image": "/images/atlas-10-hc-used-container-with-rollup-door.webp",
     "gallery": [
-      "/images/atlas-g-914-1.webp",
       "/images/atlas-g-914-2.webp",
       "/images/atlas-g-914-3.webp",
       "/images/atlas-g-914-4.webp"
@@ -3094,9 +3089,7 @@ const ROWS: CatalogRow[] = [
     "typeLabel": "shipping container",
     "image": "/images/atlas-40ft-storage-container-with-roll-up-side-doors.webp",
     "gallery": [
-      "/images/atlas-g-771-1.webp",
-      "/images/atlas-g-771-2.webp",
-      "/images/atlas-g-771-3.webp"
+      "/images/atlas-g-771-2.webp"
     ],
     "features": [
       {
