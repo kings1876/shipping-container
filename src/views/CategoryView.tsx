@@ -15,6 +15,20 @@ interface CategoryViewProps {
   category: CategoryPageData;
 }
 
+/** A hub shows 8 products from its own group, taking one per category in turn so every category is represented. */
+function hubProducts(group: CategoryPageData['group']) {
+  const byCategory = CATEGORY_PAGES.filter((c) => c.group === group && !c.isHub)
+    .map((c) => PRODUCT_PAGES.filter((p) => p.categoryPath === c.path))
+    .filter((list) => list.length > 0);
+  const picked: typeof PRODUCT_PAGES = [];
+  for (let i = 0; picked.length < 8 && byCategory.some((list) => i < list.length); i++) {
+    for (const list of byCategory) {
+      if (i < list.length && picked.length < 8) picked.push(list[i]);
+    }
+  }
+  return picked;
+}
+
 export function CategoryView({ category }: CategoryViewProps) {
   const breadcrumbs =
     category.group === 'core'
@@ -48,7 +62,7 @@ export function CategoryView({ category }: CategoryViewProps) {
     .filter((g): g is NonNullable<typeof g> => Boolean(g));
 
   const categoryProducts = category.isHub
-    ? PRODUCT_PAGES.slice(0, 8)
+    ? hubProducts(category.group)
     : category.featuredProducts
       ? category.featuredProducts
           .map((slug) => PRODUCT_PAGES.find((p) => p.slug === slug))
