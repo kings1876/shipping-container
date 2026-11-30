@@ -48,7 +48,6 @@ const ROWS: CatalogRow[] = [
     "typeLabel": "container home",
     "image": "/images/atlas-luxury-3-bedroom-prefabricated-modular-container-home-villa.webp",
     "gallery": [
-      "/images/atlas-g-1432-1.webp",
       "/images/atlas-g-1432-2.webp",
       "/images/atlas-g-1432-3.webp",
       "/images/atlas-g-1432-4.webp"
@@ -99,7 +98,6 @@ const ROWS: CatalogRow[] = [
     "typeLabel": "container home",
     "image": "/images/atlas-luxury-1bhk-duplex-container-home-with-spacious-outdoor-deck.webp",
     "gallery": [
-      "/images/atlas-g-1426-1.webp",
       "/images/atlas-g-1426-2.webp",
       "/images/atlas-g-1426-3.webp",
       "/images/atlas-g-1426-4.webp"
@@ -153,8 +151,7 @@ const ROWS: CatalogRow[] = [
     "gallery": [
       "/images/atlas-g-1419-1.webp",
       "/images/atlas-g-1419-2.webp",
-      "/images/atlas-g-1419-3.webp",
-      "/images/atlas-g-1419-4.webp"
+      "/images/atlas-g-1419-3.webp"
     ],
     "features": [
       {
@@ -300,7 +297,6 @@ const ROWS: CatalogRow[] = [
     "typeLabel": "container home",
     "image": "/images/atlas-luxury-40ft-prefab-container-house-with-easy-folding-sandwic.webp",
     "gallery": [
-      "/images/atlas-g-1396-1.webp",
       "/images/atlas-g-1396-2.webp",
       "/images/atlas-g-1396-3.webp",
       "/images/atlas-g-1396-4.webp"
@@ -914,7 +910,6 @@ const ROWS: CatalogRow[] = [
     "image": "/images/atlas-2-story-shipping-container-home-with-rooftop-deck.webp",
     "gallery": [
       "/images/atlas-g-155-1.webp",
-      "/images/atlas-g-155-2.webp",
       "/images/atlas-g-155-3.webp"
     ],
     "features": [
