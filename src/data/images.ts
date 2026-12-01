@@ -1,10 +1,10 @@
 export const SITE_IMAGES = {
-  heroYard: '/images/hero_container_yard_1795717722294.jpg',
+  heroYard: '/images/hero-container-yard.webp',
   container20New: '/images/product_20ft_new_1795717723181.jpg',
   container40HcUsed: '/images/photo-40ft-high-cube-used-shipping-container.webp',
-  modifiedWorkshop: '/images/product_modified_office_1795717724763.jpg',
+  modifiedWorkshop: '/images/photo-modified-workshop.webp',
   heroContainerHome: '/images/hero_container_home_1795717724313.jpg',
-  deliveryTiltBed: '/images/delivery_tilt_bed_1795717725517.jpg',
+  deliveryTiltBed: '/images/delivery-tilt-bed.webp',
   catStorage: '/images/cat-storage-containers.webp',
   catPool: '/images/cat-container-pools.webp',
   catOffice: '/images/cat-container-offices.webp',

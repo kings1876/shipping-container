@@ -54,13 +54,6 @@ export function HomeView({ productCount }: { productCount: number }) {
         description={HOME_SEO.metaDescription}
         path="/"
         breadcrumbs={[{ label: 'Home', path: '/' }]}
-        productSchema={{
-          name: 'Steelridge Shipping Container Store: New, Used & Modified Containers',
-          description: HOME_SEO.metaDescription,
-          lowPrice: 1850,
-          highPrice: 179500,
-          image: SITE_IMAGES.heroYard,
-        }}
         organization={{
           description:
             'Steelridge Containers is a US shipping container store selling new one-trip, used and modified shipping containers and container homes outright (no rentals), with tilt-bed delivery across the lower 48 states.',
@@ -114,6 +107,7 @@ export function HomeView({ productCount }: { productCount: number }) {
                   src={SITE_IMAGES.heroYard}
                   alt="Rows of new one-trip and used steel containers for sale at a shipping container store yard"
                   className="w-full h-full object-cover"
+                  priority
                   fallbackTitle="Steelridge Regional Container Supply Yard"
                 />
               </div>

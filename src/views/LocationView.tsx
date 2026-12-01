@@ -73,13 +73,6 @@ export function LocationView({ location }: LocationViewProps) {
         description={location.metaDescription}
         path={location.path}
         breadcrumbs={breadcrumbs}
-        productSchema={{
-          name: location.h1,
-          description: location.metaDescription,
-          lowPrice: location.priceFrom20ftUsed,
-          highPrice: location.priceFrom40ftHcNew,
-          image: SITE_IMAGES.deliveryTiltBed,
-        }}
         faqs={location.faqs}
       />
 
@@ -126,6 +119,7 @@ export function LocationView({ location }: LocationViewProps) {
                   src={SITE_IMAGES.deliveryTiltBed}
                   alt={`Tilt-bed delivery of a 40ft steel shipping container serving ${location.placeName}`}
                   className="w-full h-full object-cover"
+                  priority
                   fallbackTitle={`${location.placeName} Container Dispatch`}
                 />
               </div>

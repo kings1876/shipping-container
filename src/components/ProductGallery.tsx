@@ -21,6 +21,7 @@ export function ProductGallery({ images, fallbackTitle }: ProductGalleryProps) {
           alt={current.alt}
           className="w-full h-full object-cover"
           fallbackTitle={fallbackTitle}
+          priority
         />
       </div>
       {images.length > 1 && (

@@ -4483,7 +4483,7 @@ function toProduct(r: CatalogRow): ProductPageData {
     priceFrom: r.price,
     image: r.image,
     gallery: r.gallery,
-    imageAlt: `Photo of the ${r.shortName}`,
+    imageAlt: `${r.shortName}, ${r.condition.toLowerCase()} ${r.typeLabel} for sale`,
     summary: r.summary,
     description: r.description,
     features: r.features,

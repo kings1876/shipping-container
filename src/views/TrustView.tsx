@@ -76,11 +76,34 @@ export function TrustView({ page }: TrustViewProps) {
   const [contactSent, setContactSent] = useState(false);
   const [contactEmail, setContactEmail] = useState('');
   const [contactMsg, setContactMsg] = useState('');
+  const [contactSending, setContactSending] = useState(false);
+  const [contactError, setContactError] = useState(false);
+  const [contactHoneypot, setContactHoneypot] = useState('');
 
-  const handleContactSubmit = (e: React.FormEvent) => {
+  const handleContactSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!contactEmail.includes('@') || !contactMsg.trim()) return;
-    setContactSent(true);
+    if (contactSending || !contactEmail.includes('@') || !contactMsg.trim()) return;
+    setContactSending(true);
+    setContactError(false);
+    try {
+      const res = await fetch('/api/lead/', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          kind: 'contact',
+          ref: `MSG-${Math.floor(100000 + Math.random() * 900000)}`,
+          email: contactEmail,
+          message: contactMsg,
+          website: contactHoneypot,
+        }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      setContactSent(true);
+    } catch {
+      setContactError(true);
+    } finally {
+      setContactSending(false);
+    }
   };
 
   return (
@@ -234,7 +257,7 @@ export function TrustView({ page }: TrustViewProps) {
                   <div>
                     <h2 className="text-lg font-bold text-slate-900">Message Sent to Dispatch</h2>
                     <p className="text-sm text-slate-600 mt-1">
-                      Our regional sales desk will reply to {contactEmail} within 2 business hours.
+                      Our sales desk will reply to {contactEmail}.
                     </p>
                   </div>
                 </div>
@@ -267,11 +290,28 @@ export function TrustView({ page }: TrustViewProps) {
                       className="w-full p-3 text-sm border border-slate-300 rounded-md"
                     />
                   </div>
+                  <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+                    <label htmlFor="c-website">Leave this field empty</label>
+                    <input
+                      id="c-website"
+                      type="text"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={contactHoneypot}
+                      onChange={(e) => setContactHoneypot(e.target.value)}
+                    />
+                  </div>
+                  {contactError && (
+                    <p role="alert" className="text-sm text-red-700">
+                      We could not send your message just now. Please try again in a moment, or reach us with the phone number or email in the page footer.
+                    </p>
+                  )}
                   <button
                     type="submit"
-                    className="px-5 py-2.5 text-sm font-semibold text-white bg-orange-700 hover:bg-orange-800 rounded-md cursor-pointer"
+                    disabled={contactSending}
+                    className="px-5 py-2.5 text-sm font-semibold text-white bg-orange-700 hover:bg-orange-800 disabled:opacity-60 disabled:cursor-wait rounded-md cursor-pointer"
                   >
-                    Send Inquiry
+                    {contactSending ? 'Sending…' : 'Send Inquiry'}
                   </button>
                 </form>
               )}

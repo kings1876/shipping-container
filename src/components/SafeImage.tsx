@@ -8,9 +8,11 @@ interface SafeImageProps {
   alt: string;
   className?: string;
   fallbackTitle?: string;
+  /** The above-the-fold image of a page: loads immediately at high priority instead of lazily. */
+  priority?: boolean;
 }
 
-export function SafeImage({ src, alt, className = '', fallbackTitle }: SafeImageProps) {
+export function SafeImage({ src, alt, className = '', fallbackTitle, priority = false }: SafeImageProps) {
   const [failed, setFailed] = useState(false);
 
   if (failed) {
@@ -31,7 +33,9 @@ export function SafeImage({ src, alt, className = '', fallbackTitle }: SafeImage
       src={src}
       alt={alt}
       referrerPolicy="no-referrer"
-      loading="lazy"
+      loading={priority ? 'eager' : 'lazy'}
+      fetchPriority={priority ? 'high' : undefined}
+      decoding="async"
       onError={() => setFailed(true)}
       className={className}
     />

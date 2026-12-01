@@ -19,6 +19,8 @@ interface SeoHeadProps {
   productSchema?: ProductOfferSchemaInput;
   articleHeadline?: string;
   faqs?: FaqItem[];
+  /** For category/hub pages: a listing of products, not a single Product (Google only wants Product markup on a product's own page). */
+  collection?: { name: string; description: string; products: { name: string; path: string }[] };
   /** Extra Organization fields, used on the home page. */
   organization?: {
     description: string;
@@ -35,6 +37,7 @@ export function SeoHead({
   productSchema,
   articleHeadline,
   faqs,
+  collection,
   organization,
 }: SeoHeadProps) {
   const origin = SITE_URL;
@@ -86,12 +89,31 @@ export function SeoHead({
       offers: {
         '@type': productSchema.highPrice ? 'AggregateOffer' : 'Offer',
         priceCurrency: 'USD',
-        lowPrice: productSchema.lowPrice,
+        lowPrice: productSchema.highPrice ? productSchema.lowPrice : undefined,
         price: productSchema.highPrice ? undefined : productSchema.lowPrice,
         highPrice: productSchema.highPrice,
         availability: 'https://schema.org/InStock',
         url: canonicalUrl,
         seller: { '@type': 'Organization', name: SITE_NAME },
+      },
+    });
+  }
+
+  if (collection && collection.products.length > 0) {
+    graph.push({
+      '@type': 'CollectionPage',
+      name: collection.name,
+      description: clampDescription(collection.description),
+      url: canonicalUrl,
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: collection.products.length,
+        itemListElement: collection.products.map((p, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: p.name,
+          url: `${origin}${p.path}`,
+        })),
       },
     });
   }

@@ -58,6 +58,8 @@ export function QuoteForm() {
   const [notes, setNotes] = useState('');
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [submittedRef, setSubmittedRef] = useState<string | null>(null);
+  const [sending, setSending] = useState(false);
+  const [honeypot, setHoneypot] = useState('');
 
   useEffect(() => {
     try {
@@ -86,8 +88,9 @@ export function QuoteForm() {
 
   const estimatedSubtotal = currentModelObj.basePrice * quantity + estimatedFreight;
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (sending) return;
     setErrorMsg(null);
 
     if (!fullName.trim()) {
@@ -96,7 +99,7 @@ export function QuoteForm() {
     }
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email.trim())) {
-      setErrorMsg('Please enter a valid email address so we can send your itemized PDF quote.');
+      setErrorMsg('Please enter a valid email address so we can reply with your quote.');
       return;
     }
     const digits = phone.replace(/\D/g, '');
@@ -110,7 +113,35 @@ export function QuoteForm() {
     }
 
     const refCode = `SR-${Math.floor(100000 + Math.random() * 900000)}`;
-    setSubmittedRef(refCode);
+    setSending(true);
+    try {
+      const res = await fetch('/api/lead/', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          kind: 'quote',
+          ref: refCode,
+          name: fullName,
+          email,
+          phone,
+          zip: zipCode,
+          model: currentModelObj.label,
+          quantity,
+          delivery: deliveryMethod,
+          estimate: `$${estimatedSubtotal.toLocaleString()}`,
+          notes,
+          website: honeypot,
+        }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      setSubmittedRef(refCode);
+    } catch {
+      setErrorMsg(
+        'We could not send your request just now. Please try again in a moment, or reach us with the phone number or email in the page footer.',
+      );
+    } finally {
+      setSending(false);
+    }
   };
 
   if (submittedRef) {
@@ -121,11 +152,11 @@ export function QuoteForm() {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Quote Request Received · {submittedRef}</h2>
             <p className="text-sm text-slate-600 mt-1">
-              Assigned to {matchedDepot.depotName} ({matchedDepot.depotCity}). A regional sales specialist will confirm exact unit serial photos and freight for ZIP {zipCode} within 2 business hours.
+              Thank you, {fullName.split(' ')[0] || 'your request'} is in. A sales specialist will confirm the exact unit and the delivery cost for ZIP {zipCode} by email or phone.
             </p>
           </div>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-slate-200 pt-5 mt-5 text-sm">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-slate-200 pt-5 mt-5 text-sm">
           <div>
             <div className="text-xs text-slate-500">Selected Unit</div>
             <div className="font-medium text-slate-900 mt-0.5">{quantity} × {currentModelObj.label}</div>
@@ -135,10 +166,6 @@ export function QuoteForm() {
             <div className="font-mono font-semibold tabular-nums text-slate-900 mt-0.5">
               from ${estimatedSubtotal.toLocaleString()}
             </div>
-          </div>
-          <div>
-            <div className="text-xs text-slate-500">Lead Time</div>
-            <div className="font-medium text-slate-900 mt-0.5">{matchedDepot.deliveryDays}</div>
           </div>
         </div>
         <button
@@ -296,11 +323,24 @@ export function QuoteForm() {
           />
         </div>
 
+        <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+          <label htmlFor="quote-website">Leave this field empty</label>
+          <input
+            id="quote-website"
+            type="text"
+            tabIndex={-1}
+            autoComplete="off"
+            value={honeypot}
+            onChange={(e) => setHoneypot(e.target.value)}
+          />
+        </div>
+
         <button
           type="submit"
-          className="w-full sm:w-auto px-6 py-3 text-sm font-semibold text-white bg-orange-700 hover:bg-orange-800 rounded-md transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-orange-700"
+          disabled={sending}
+          className="w-full sm:w-auto px-6 py-3 text-sm font-semibold text-white bg-orange-700 hover:bg-orange-800 disabled:opacity-60 disabled:cursor-wait rounded-md transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-orange-700"
         >
-          Lock Delivered Quote
+          {sending ? 'Sending…' : 'Request Delivered Quote'}
         </button>
       </div>
 

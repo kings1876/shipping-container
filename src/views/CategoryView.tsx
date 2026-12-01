@@ -80,16 +80,11 @@ export function CategoryView({ category }: CategoryViewProps) {
         description={category.metaDescription}
         path={category.path}
         breadcrumbs={breadcrumbs}
-        productSchema={
-          category.priceFrom
-            ? {
-                name: category.h1,
-                description: category.metaDescription,
-                lowPrice: category.priceFrom,
-                image: category.image,
-              }
-            : undefined
-        }
+        collection={{
+          name: category.h1,
+          description: category.metaDescription,
+          products: categoryProducts.map((p) => ({ name: p.name, path: p.path })),
+        }}
         faqs={category.faqs}
       />
 
@@ -139,6 +134,7 @@ export function CategoryView({ category }: CategoryViewProps) {
                   src={category.image}
                   alt={category.imageAlt}
                   className="w-full h-full object-cover"
+                  priority
                   fallbackTitle={category.h1}
                 />
               </div>
