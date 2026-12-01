@@ -1,15 +1,14 @@
-import Image from 'next/image';
-
-/** Steelridge logo (supplied by the owner): public/logo.webp. The artwork has a white background, so on dark surfaces it sits on a white tile. */
+/** Steelridge logo (supplied by the owner): public/logo.webp, with a 400px copy (logo-400.webp) for the header and footer. The artwork has a white background, so on dark surfaces it sits on a white tile. */
 export function Logo({ tone = 'light' }: { tone?: 'light' | 'dark' }) {
   const img = (
-    <Image
-      src="/logo.webp"
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src="/logo-400.webp"
       alt="Steelridge Container"
-      width={640}
-      height={193}
-      loading="eager"
-      sizes="(min-width: 640px) 200px, 160px"
+      width={400}
+      height={121}
+      fetchPriority="low"
+      decoding="async"
       className="h-11 w-auto sm:h-12"
     />
   );

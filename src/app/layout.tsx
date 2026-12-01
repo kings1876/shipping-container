@@ -5,8 +5,8 @@ import { Header } from '../components/Header';
 import { SITE_NAME, SITE_URL } from '../lib/site';
 import './globals.css';
 
-const archivo = Archivo({ subsets: ['latin'], weight: ['600', '700'], variable: '--font-archivo', display: 'swap' });
-const publicSans = Public_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-public-sans', display: 'swap' });
+const archivo = Archivo({ subsets: ['latin'], weight: ['600', '700'], variable: '--font-archivo', display: 'swap', preload: false });
+const publicSans = Public_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-public-sans', display: 'swap', preload: false });
 const jetbrains = JetBrains_Mono({ subsets: ['latin'], weight: ['500', '600'], variable: '--font-jetbrains', display: 'swap', preload: false });
 
 export const metadata: Metadata = {

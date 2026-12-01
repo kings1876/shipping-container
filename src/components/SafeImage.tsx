@@ -37,7 +37,7 @@ export function SafeImage({ src, alt, className = '', fallbackTitle, priority = 
     <img
       src={src}
       srcSet={srcSet}
-      sizes={srcSet ? sizes || (priority ? '(min-width: 1024px) 640px, 100vw' : '(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw') : undefined}
+      sizes={srcSet ? sizes || (priority ? '(min-width: 1024px) 640px, 88vw' : '(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw') : undefined}
       alt={alt}
       referrerPolicy="no-referrer"
       loading={priority ? 'eager' : 'lazy'}
