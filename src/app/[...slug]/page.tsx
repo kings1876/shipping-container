@@ -5,6 +5,7 @@ import { SITE_IMAGES } from '../../data/images';
 import { clampDescription, clampTitle } from '../../lib/site';
 import { CategoryView } from '../../views/CategoryView';
 import { GuideView } from '../../views/GuideView';
+import { GuidesHubView } from '../../views/GuidesHubView';
 import { LocationView } from '../../views/LocationView';
 import { ProductView } from '../../views/ProductView';
 import { ProductsIndexView } from '../../views/ProductsIndexView';
@@ -31,12 +32,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ? page.data.image
       : page.kind === 'location'
         ? SITE_IMAGES.deliveryTiltBed
-        : SITE_IMAGES.heroYard;
+        : page.kind === 'guide'
+          ? page.data.heroImage.src
+          : SITE_IMAGES.heroYard;
   return {
     title: { absolute: title },
     description,
     alternates: { canonical: path },
-    ...(page.kind === 'product' && page.data.noindex ? { robots: { index: false, follow: true } } : {}),
+    ...((page.kind === 'product' && page.data.noindex) || page.kind === 'guides-hub'
+      ? { robots: { index: false, follow: true } }
+      : {}),
     openGraph: { title, description, url: path, images: [image] },
     twitter: { card: 'summary_large_image', title, description, images: [image] },
   };
@@ -60,5 +65,7 @@ export default async function Page({ params }: Props) {
       return <ProductView product={page.data} />;
     case 'products-index':
       return <ProductsIndexView />;
+    case 'guides-hub':
+      return <GuidesHubView />;
   }
 }

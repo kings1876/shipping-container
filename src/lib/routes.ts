@@ -18,13 +18,22 @@ export const PRODUCTS_INDEX_SEO = {
     'Browse every container we sell: 10ft to 53ft steel containers, storage units, offices, workshops, cabins and pools. Starting prices listed. Sales only.',
 };
 
+/** The guides index is a navigation page with no qualifying keyword (all candidates are under 110 searches), so it stays noindex and out of the sitemap. */
+export const GUIDES_HUB_SEO = {
+  path: '/guides/',
+  title: 'Shipping Container Guides | Steelridge Containers',
+  metaDescription:
+    'Guides on shipping container sizes, prices, grades, delivery, permits and container homes. Free delivered quotes from Steelridge. Sales only.',
+};
+
 export type ResolvedPage =
   | { kind: 'category'; data: CategoryPageData }
   | { kind: 'location'; data: LocationPageData }
   | { kind: 'guide'; data: GuidePageData }
   | { kind: 'trust'; data: TrustPageData }
   | { kind: 'product'; data: ProductPageData }
-  | { kind: 'products-index'; data: { title: string; metaDescription: string } };
+  | { kind: 'products-index'; data: { title: string; metaDescription: string } }
+  | { kind: 'guides-hub'; data: { title: string; metaDescription: string } };
 
 export function slugToPath(slug: string[]): string {
   return `/${slug.join('/').toLowerCase()}/`;
@@ -39,6 +48,8 @@ export function resolvePage(path: string): ResolvedPage | null {
     const location = LOCATION_BY_SLUG[slug];
     if (location) return { kind: 'location', data: location };
   }
+
+  if (path === GUIDES_HUB_SEO.path) return { kind: 'guides-hub', data: GUIDES_HUB_SEO };
 
   if (path.startsWith('/guides/')) {
     const guide = GUIDE_BY_SLUG[path.replace('/guides/', '').replace(/\/$/, '')];
@@ -64,6 +75,7 @@ export function allPaths(): string[] {
   return [
     ...CATEGORY_PAGES.map((p) => p.path),
     ...LOCATION_PAGES.map((p) => p.path),
+    GUIDES_HUB_SEO.path,
     ...GUIDE_PAGES.map((p) => p.path),
     ...TRUST_PAGES.map((p) => p.path),
     PRODUCTS_INDEX_SEO.path,

@@ -70,19 +70,20 @@ Phase 1 priority:
 Rule: each location page needs genuinely unique content (local delivery times, local regulations/permits, local depot info). No thin duplicated pages.
 
 ## 5. Informational guides / blog (/guides/)
-/guides/shipping-container-sizes/ | shipping container sizes (5,400 / 0) | shipping container sizes dimensions (8,100 / 9), shipping sea container sizes (8,100 / 27), shipping container standard sizes (1,600 / 12), shipping container dim (8,100 / 15), high cube shipping container sizes (590 / 0), shipping container sizes prices (390 / 26)
-/guides/shipping-container-cost/ | shipping container cost (3,600 / 28) | how much do used shipping containers cost (390 / 6), shipping containers for sale cost (210 / 16)
-/guides/how-much-do-shipping-container-homes-cost/ | how much are shipping container homes (480 / 7) | how much does shipping container homes cost (390 / 4), price shipping container homes (1,300 / 1), affordable shipping container homes (880 / 1)
-/guides/shipping-container-home-plans/ | building plans for shipping container homes (3,600 / 0) | blueprints for shipping container homes (3,600 / 0), 4 bedroom shipping container homes plans (210 / 0)
-/guides/how-to-build-a-shipping-container-home/ | how to build shipping container homes (390 / 0) | shipping container homes build (1,900 / 23), construction (880 / 23), do it yourself (880), turning shipping containers into homes (390 / 7)
-/guides/shipping-container-home-foundations/ | foundations for shipping container homes (140) | footings for shipping container homes (140)
-/guides/shipping-container-home-ideas/ | shipping container homes ideas (480 / 16) | cool, modern (320 / 15), contemporary (320 / 13), luxury (590 / 9), interior (320 / 2), two story (720 / 0), underground (260 / 0), off grid (170 / 0)
-/guides/pros-and-cons-of-shipping-container-homes/ | pros and cons of shipping container homes (140 / 0)
-/guides/buying-a-used-shipping-container-checklist/ | where to buy used shipping containers (170 / 28) | inspection checklist, cargo-worthy vs wind-and-watertight grades
-/guides/one-trip-vs-used-shipping-containers/ | (supporting, long-tail)
-/guides/shipping-container-delivery-and-site-prep/ | transactional support: delivery, tilt-bed, ground prep, permits
-/guides/shipping-container-permits-by-state/ | permit/zoning regulations (check volumes before building)
-/guides/shipping-container-grades-explained/ | new vs one-trip vs cargo-worthy vs wind-and-watertight (WWT) vs as-is
+Updated 2026-12-01. Each guide has exactly one main keyword and two supporting keywords (US volume 110+, KD under 25), unique across the whole site. Prices in the copy are read live from the product data. /guides/ is a navigation hub with no qualifying keyword, so it is noindex and out of the sitemap.
+/guides/shipping-container-sizes/ | shipping container sizes (5,400 / 0) | shipping container dimensions (8,100 / 11), standard shipping container sizes (1,600 / 12)
+/guides/shipping-container-cost/ | shipping container price (1,900 / 2) | how much do used shipping containers cost (390 / 6), price 20 foot shipping container (390 / 0)  [replaced "shipping container cost", KD 28]
+/guides/how-much-do-shipping-container-homes-cost/ | how much are shipping container homes (480 / 7) | shipping container home price (1,300 / 1), how much does a shipping container home cost (390 / 4)
+/guides/shipping-container-home-plans/ | building plans for shipping container homes (3,600 / 0) | shipping container home blueprints (3,600 / 0), 4 bedroom shipping container home plans (210 / 0)
+/guides/how-to-build-a-shipping-container-home/ | how to build shipping container homes (390 / 0) | diy shipping container home (880 / 12), shipping container home construction (880 / 21)
+/guides/shipping-container-home-foundations/ | foundations for shipping container homes (140 / 5) | shipping container foundation (480 / 0), shipping container house foundation (140 / 0)
+/guides/shipping-container-home-ideas/ | shipping container homes ideas (480 / 16) | modern shipping container homes (320 / 15), shipping container homes interior (320 / 2)
+/guides/pros-and-cons-of-shipping-container-homes/ | pros and cons of shipping container homes (140 / 0) | container as a house (14,800 / 14), affordable shipping container homes (880 / 1)  [note: close in wording to the product keyword "container house", different intent]
+/guides/buying-a-used-shipping-container-checklist/ | buy a used shipping container (6,600 / 14) | how to buy a shipping container (480 / 21), used sea container (210 / 4)  [replaced "where to buy used shipping containers", KD 28]
+/guides/one-trip-vs-used-shipping-containers/ | one trip vs used shipping containers (320 / 4) | one trip containers (140 / 0), new shipping containers (1,000 / 17)
+/guides/shipping-container-delivery-and-site-prep/ | shipping container delivery and site prep (260 / 6) | shipping container delivery (480 / 2), how to level a shipping container (140 / 5)
+/guides/shipping-container-permits-by-state/ | shipping container permits by state (480 / 14) | permit for shipping container home (320 / 0), shipping container permit (110 / 0)
+/guides/shipping-container-grades-explained/ | shipping container grades explained (390 / 8) | csc plate (140 / 6), iso container (1,600 / 13)
 
 ## 6. Trust & conversion pages
 /get-a-quote/ | Quote form (noindex not needed; internal link target)

@@ -14,7 +14,7 @@ const NAV_LINKS = [
   { label: 'Container Homes', path: '/shipping-container-homes-for-sale/' },
   { label: 'Catalog', path: '/products/' },
   { label: 'Locations', path: '/shipping-containers-for-sale/texas/' },
-  { label: 'Guides', path: '/guides/shipping-container-sizes/' },
+  { label: 'Guides', path: '/guides/' },
 ];
 
 export function Header() {
@@ -37,7 +37,7 @@ export function Header() {
           {NAV_LINKS.map((link) => {
             const active =
               currentPath === link.path ||
-              (link.path === '/guides/shipping-container-sizes/' && currentPath.startsWith('/guides/'));
+              (link.path === '/guides/' && currentPath.startsWith('/guides/'));
             return (
               <AppLink
                 key={link.path}

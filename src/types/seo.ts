@@ -92,16 +92,28 @@ export interface LocationPageData {
   faqs: FaqItem[];
 }
 
-export interface GuideSection {
-  heading: string;
-  paragraphs: string[];
-  bulletPoints?: string[];
+export interface GuideImage {
+  src: string;
+  alt: string;
+  caption?: string;
+  /** Photographer credit for licensed stock photos (shown under the image). */
+  credit?: string;
 }
 
 export interface GuideComparisonTable {
   caption: string;
   headers: string[];
   rows: string[][];
+}
+
+export interface GuideSection {
+  heading: string;
+  paragraphs: string[];
+  bulletPoints?: string[];
+  image?: GuideImage;
+  table?: GuideComparisonTable;
+  /** Put a "get a free quote" call-to-action right after this section. */
+  quoteAfter?: boolean;
 }
 
 export interface GuidePageData {
@@ -114,12 +126,19 @@ export interface GuidePageData {
   metaDescription: string; // <= 155 chars
   primaryKeyword: string;
   keywordMetrics: string;
+  /** Exactly two supporting keywords, each with US volume >= 110 and KD < 25. */
   supportingKeywords: string[];
-  readTime: string;
+  /** ISO dates (YYYY-MM-DD). */
+  publishedDate: string;
   updatedDate: string;
   summary: string;
+  heroImage: GuideImage;
+  keyTakeaways: string[];
   sections: GuideSection[];
-  comparisonTable?: GuideComparisonTable;
+  /** Product slugs shown as "order these" cards, and the unit preselected in the quote form. */
+  featuredProducts: string[];
+  leadModel: string;
+  faqs: FaqItem[];
   relatedCategories: string[];
   relatedGuides: string[];
 }

@@ -18,6 +18,8 @@ interface SeoHeadProps {
   breadcrumbs: BreadcrumbItem[];
   productSchema?: ProductOfferSchemaInput;
   articleHeadline?: string;
+  /** Extra Article fields for blog guides: dates, image and length. */
+  article?: { image: string; datePublished: string; dateModified: string; wordCount: number };
   faqs?: FaqItem[];
   /** For category/hub pages: a listing of products, not a single Product (Google only wants Product markup on a product's own page). */
   collection?: { name: string; description: string; products: { name: string; path: string }[] };
@@ -36,6 +38,7 @@ export function SeoHead({
   breadcrumbs,
   productSchema,
   articleHeadline,
+  article,
   faqs,
   collection,
   organization,
@@ -124,9 +127,18 @@ export function SeoHead({
       '@type': 'Article',
       headline: articleHeadline,
       description: safeDesc,
-      author: { '@type': 'Organization', name: `${SITE_NAME} Engineering Team` },
-      publisher: { '@type': 'Organization', name: SITE_NAME },
-      mainEntityOfPage: canonicalUrl,
+      author: { '@type': 'Organization', name: `${SITE_NAME} Editorial Team`, url: origin },
+      publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: `${origin}/logo.png` } },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+      ...(article
+        ? {
+            image: [`${origin}${article.image}`],
+            datePublished: article.datePublished,
+            dateModified: article.dateModified,
+            wordCount: article.wordCount,
+            inLanguage: 'en-US',
+          }
+        : {}),
     });
   }
 

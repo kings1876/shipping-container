@@ -7,6 +7,7 @@ import { SpecTable } from '../components/SpecTable';
 import { TrustpilotSection } from '../components/TrustpilotSection';
 import { CATEGORY_BY_PATH, CATEGORY_PAGES } from '../data/categories';
 import { GUIDE_PAGES } from '../data/guides';
+import { guideReadMinutes } from '../lib/guideStats';
 import { PRODUCT_PAGES } from '../data/products';
 import { ProductCard } from '../components/ProductCard';
 import { CategoryPageData } from '../types/seo';
@@ -266,7 +267,7 @@ export function CategoryView({ category }: CategoryViewProps) {
                     className="flex items-center justify-between py-2 border-b border-slate-100 last:border-b-0 text-sm text-slate-700 hover:text-orange-700"
                   >
                     <span className="font-medium">{guide.navLabel}</span>
-                    <span className="text-xs text-slate-500">{guide.readTime}</span>
+                    <span className="text-xs text-slate-500">{guideReadMinutes(guide)} min read</span>
                   </AppLink>
                 ))}
               </div>

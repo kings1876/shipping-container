@@ -9,6 +9,7 @@ import { SpecTable } from '../components/SpecTable';
 import { TrustpilotSection } from '../components/TrustpilotSection';
 import { CATEGORY_PAGES, HOME_SEO } from '../data/categories';
 import { GUIDE_PAGES } from '../data/guides';
+import { guideReadMinutes } from '../lib/guideStats';
 import { SITE_IMAGES } from '../data/images';
 import { LOCATION_PAGES } from '../data/locations';
 
@@ -268,7 +269,7 @@ export function HomeView({ productCount }: { productCount: number }) {
                     <div className="text-sm font-medium text-slate-900 group-hover:text-orange-700">
                       {guide.navLabel}
                     </div>
-                    <div className="text-xs text-slate-500">{guide.readTime}</div>
+                    <div className="text-xs text-slate-500">{guideReadMinutes(guide)} min read</div>
                   </div>
                   <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-orange-700 shrink-0" aria-hidden="true" />
                 </AppLink>
