@@ -2758,7 +2758,8 @@ const ROWS: CatalogRow[] = [
     "related": [
       "40ft-refrigerated-shipping-container",
       "10ft-refrigerated-shipping-container",
-      "20ft-refrigerated-container-unit-b"
+      "20ft-refrigerated-container-unit-b",
+      "20ft-refrigerated-container-unit-a"
     ],
     "kw": "20ft reefer container",
     "vol": "260",
@@ -3210,7 +3211,8 @@ const ROWS: CatalogRow[] = [
     "related": [
       "20ft-refrigerated-container",
       "10ft-refrigerated-shipping-container",
-      "20ft-refrigerated-container-unit-b"
+      "20ft-refrigerated-container-unit-b",
+      "20ft-refrigerated-container-unit-a"
     ],
     "kw": "reefer container for sale",
     "vol": "260",
@@ -3564,7 +3566,8 @@ const ROWS: CatalogRow[] = [
     "related": [
       "20ft-refrigerated-container",
       "40ft-refrigerated-shipping-container",
-      "20ft-refrigerated-container-unit-b"
+      "20ft-refrigerated-container-unit-b",
+      "20ft-refrigerated-container-unit-a"
     ],
     "kw": "cold storage container",
     "vol": "260",
@@ -3666,7 +3669,9 @@ const ROWS: CatalogRow[] = [
     "related": [
       "blue-guard-booth-with-ac-and-heating",
       "light-gray-guard-booth-with-ac",
-      "bw-guard-shack-with-ac-and-heating"
+      "bw-guard-shack-with-ac-and-heating",
+      "security-guard-shack-with-ac-and-heating",
+      "stainless-steel-guard-shack-with-ac"
     ],
     "kw": "guard shack for sale",
     "vol": "320",
@@ -3718,7 +3723,9 @@ const ROWS: CatalogRow[] = [
     "related": [
       "gray-guard-shack-with-ac",
       "light-gray-guard-booth-with-ac",
-      "bw-guard-shack-with-ac-and-heating"
+      "bw-guard-shack-with-ac-and-heating",
+      "security-guard-shack-with-ac-and-heating",
+      "stainless-steel-guard-shack-with-ac"
     ],
     "kw": "guard booth for sale",
     "vol": "320",
@@ -3770,7 +3777,9 @@ const ROWS: CatalogRow[] = [
     "related": [
       "gray-guard-shack-with-ac",
       "blue-guard-booth-with-ac-and-heating",
-      "bw-guard-shack-with-ac-and-heating"
+      "bw-guard-shack-with-ac-and-heating",
+      "security-guard-shack-with-ac-and-heating",
+      "stainless-steel-guard-shack-with-ac"
     ],
     "kw": "portable guard shack",
     "vol": "390",
@@ -3822,7 +3831,9 @@ const ROWS: CatalogRow[] = [
     "related": [
       "gray-guard-shack-with-ac",
       "blue-guard-booth-with-ac-and-heating",
-      "light-gray-guard-booth-with-ac"
+      "light-gray-guard-booth-with-ac",
+      "security-guard-shack-with-ac-and-heating",
+      "stainless-steel-guard-shack-with-ac"
     ],
     "kw": "prefab guard house",
     "vol": "210",
@@ -4388,7 +4399,8 @@ const ROWS: CatalogRow[] = [
     "related": [
       "20ft-refrigerated-container",
       "40ft-refrigerated-shipping-container",
-      "10ft-refrigerated-shipping-container"
+      "10ft-refrigerated-shipping-container",
+      "20ft-refrigerated-container-unit-a"
     ],
     "kw": "portable walk in cooler",
     "vol": "880",

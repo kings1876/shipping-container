@@ -341,7 +341,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
       'It is the preferred shell for garages, workshops and container homes.',
     ],
     bestFor: ['Garages and workshops', 'Container homes', 'High-volume storage'],
-    related: ['40ft-high-cube-one-trip-shipping-container', '40ft-used-shipping-container', '40ft-storage-container'],
+    related: ['40ft-high-cube-one-trip-shipping-container', '40ft-used-shipping-container', '40ft-storage-container', '53ft-high-cube-shipping-container'],
     faq: { question: 'How tall is a 40ft high cube?', answer: 'The exterior height is 9ft 6in and the interior height is about 8ft 10in.' },
   }),
   build({
@@ -362,7 +362,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
       'The taller interior leaves space for insulation and a standard ceiling while still giving comfortable headroom.',
     ],
     bestFor: ['Container homes', 'Premium garages and offices', 'Retail pop-ups'],
-    related: ['40ft-high-cube-used-shipping-container', '40ft-one-trip-shipping-container', '20ft-high-cube-shipping-container'],
+    related: ['40ft-high-cube-used-shipping-container', '40ft-one-trip-shipping-container', '20ft-high-cube-shipping-container', '53ft-high-cube-shipping-container'],
     faq: { question: 'Is a high cube worth the extra cost?', answer: 'If you plan to insulate or build out the interior, yes. The extra height gives you usable headroom after finishes are added.' },
   }),
   build({
@@ -442,7 +442,7 @@ const BASE_PRODUCT_PAGES: ProductPageData[] = [
       'Choose the high cube version if you need more height for racking or tall loads.',
     ],
     bestFor: ['Vehicles and boats', 'Machinery', 'Bulk inventory'],
-    related: ['40ft-used-shipping-container', '20ft-storage-container', '40ft-high-cube-used-shipping-container'],
+    related: ['40ft-used-shipping-container', '20ft-storage-container', '40ft-high-cube-used-shipping-container', '53ft-high-cube-shipping-container'],
     faq: { question: 'Can I store a vehicle in a 40ft container?', answer: 'Yes. A standard car or pickup fits easily. Use a ramp if the container floor is above ground level.' },
   }),
   build({
