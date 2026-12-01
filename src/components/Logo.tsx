@@ -8,7 +8,7 @@ export function Logo({ tone = 'light' }: { tone?: 'light' | 'dark' }) {
       alt="Steelridge Container"
       width={640}
       height={193}
-      priority
+      loading="eager"
       sizes="(min-width: 640px) 200px, 160px"
       className="h-11 w-auto sm:h-12"
     />
