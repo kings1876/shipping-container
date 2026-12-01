@@ -1,5 +1,7 @@
-import nodemailer from 'nodemailer';
+import { randomBytes } from 'node:crypto';
 import { SITE_NAME } from '../../../lib/site';
+import { SALES_EMAIL, emailShell, esc, mailConfig, sendMail } from '../../../lib/mail';
+import { saveLead } from '../../../lib/leadStore';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -7,15 +9,7 @@ export const dynamic = 'force-dynamic';
 type Json = Record<string, unknown>;
 
 const str = (v: unknown, max: number) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
-const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const reply = (body: Json, status: number) => Response.json(body, { status, headers: { 'cache-control': 'no-store' } });
-
-/** Mail settings come from environment variables; without them the route reports "not configured" instead of pretending to send. */
-function mailConfig() {
-  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM, LEAD_EMAIL } = process.env;
-  if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !LEAD_EMAIL) return null;
-  return { host: SMTP_HOST, port: Number(SMTP_PORT) || 465, user: SMTP_USER, pass: SMTP_PASS, from: SMTP_FROM || SMTP_USER, to: LEAD_EMAIL };
-}
 
 export async function POST(request: Request) {
   let data: Json;
@@ -32,7 +26,7 @@ export async function POST(request: Request) {
   const name = str(data.name, 120);
   const email = str(data.email, 160);
   const phone = str(data.phone, 40);
-  const ref = str(data.ref, 20);
+  const ref = str(data.ref, 20) || `SC-${randomBytes(3).toString('hex').toUpperCase()}`;
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return reply({ error: 'invalid-email' }, 400);
 
@@ -58,32 +52,53 @@ export async function POST(request: Request) {
     subject = `Website inquiry ${ref}`;
   }
 
-  const cfg = mailConfig();
-  if (!cfg) return reply({ error: 'not-configured' }, 503);
+  const shown = fields.filter(([, v]) => v);
 
-  const text = fields.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n');
-  const html = `<table cellpadding="6" style="font-family:Arial,sans-serif;font-size:14px;color:#111">${fields
-    .filter(([, v]) => v)
+  // Save for the reply portal first (best effort: a missing database never blocks the email).
+  const stored = await saveLead({
+    id: ref,
+    kind,
+    name,
+    email,
+    phone,
+    fields: shown,
+    status: 'new',
+    createdAt: new Date().toISOString(),
+    replies: [],
+  });
+
+  const cfg = mailConfig();
+  if (!cfg) return stored ? reply({ ok: true }, 200) : reply({ error: 'not-configured' }, 503);
+
+  const text = shown.map(([k, v]) => `${k}: ${v}`).join('\n');
+  const html = `<table cellpadding="6" style="font-family:Arial,sans-serif;font-size:14px;color:#111">${shown
     .map(([k, v]) => `<tr><td style="color:#555;vertical-align:top"><b>${esc(k)}</b></td><td>${esc(v).replace(/\n/g, '<br>')}</td></tr>`)
     .join('')}</table>`;
 
   try {
-    const transport = nodemailer.createTransport({
-      host: cfg.host,
-      port: cfg.port,
-      secure: cfg.port === 465,
-      auth: { user: cfg.user, pass: cfg.pass },
-    });
-    await transport.sendMail({
-      from: `${SITE_NAME} website <${cfg.from}>`,
-      to: cfg.to,
-      replyTo: email,
-      subject,
-      text,
-      html,
+    await sendMail({ to: cfg.to, replyTo: email, subject, text, html });
+  } catch {
+    return stored ? reply({ ok: true }, 200) : reply({ error: 'send-failed' }, 502);
+  }
+
+  // Receipt for the customer, from the sales address. Failure here never fails the request.
+  try {
+    const hi = name ? `Hi ${esc(name.split(' ')[0])},` : 'Hi,';
+    const what = kind === 'quote' ? 'quote request' : 'message';
+    await sendMail({
+      to: email,
+      replyTo: SALES_EMAIL,
+      subject: `We received your ${what} (${ref})`,
+      text: `${name ? `Hi ${name.split(' ')[0]},` : 'Hi,'}\n\nThanks for contacting ${SITE_NAME}. We received your ${what} (ref ${ref}) and a member of our sales team will reply from ${SALES_EMAIL}, usually within one business day.\n\n${text}`,
+      html: emailShell(
+        'We received your request',
+        `<p>${hi}</p><p>Thanks for contacting ${esc(SITE_NAME)}. We received your ${what} (ref <b>${esc(ref)}</b>) and a member of our sales team will reply from ${esc(SALES_EMAIL)}, usually within one business day.</p><p style="color:#475569;font-size:13px">A copy of what you sent:</p><table cellpadding="4" style="font-size:13px;color:#334155">${shown
+          .map(([k, v]) => `<tr><td style="vertical-align:top"><b>${esc(k)}</b></td><td>${esc(v).replace(/\n/g, '<br>')}</td></tr>`)
+          .join('')}</table>`,
+      ),
     });
   } catch {
-    return reply({ error: 'send-failed' }, 502);
+    /* receipt is a courtesy */
   }
   return reply({ ok: true }, 200);
 }

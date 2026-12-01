@@ -23,7 +23,7 @@ export function Footer() {
             </p>
             <div className="text-xs text-slate-400 space-y-1 font-mono tabular-nums">
               <div>(800) 555-0194</div>
-              <div>sales@steelridgecontainers.com</div>
+              <div>sales@steelridgecontainer.org</div>
             </div>
           </div>
 
