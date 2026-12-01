@@ -2,6 +2,7 @@ import { AppLink } from '../components/AppLink';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SeoHead } from '../components/SeoHead';
 import { GUIDE_PAGES } from '../data/guides';
+import { imageSrcSet } from '../lib/imageSet';
 import { GUIDES_HUB_SEO } from '../lib/routes';
 
 const GROUPS: { id: 'sizing-pricing' | 'buying-delivery' | 'container-homes'; title: string; blurb: string }[] = [
@@ -38,7 +39,7 @@ export function GuidesHubView() {
 
       <div className="bg-slate-50 py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
-          {GROUPS.map((group) => {
+          {GROUPS.map((group, groupIndex) => {
             const guides = GUIDE_PAGES.filter((g) => g.category === group.id);
             return (
               <section key={group.id} aria-labelledby={`g-${group.id}`} className="space-y-5">
@@ -49,7 +50,9 @@ export function GuidesHubView() {
                   <p className="text-sm text-slate-600 mt-1">{group.blurb}</p>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                  {guides.map((g) => (
+                  {guides.map((g, i) => {
+                    const first = groupIndex === 0 && i === 0;
+                    return (
                     <AppLink
                       key={g.path}
                       to={g.path}
@@ -57,10 +60,13 @@ export function GuidesHubView() {
                     >
                       <img
                         src={g.heroImage.src}
+                        srcSet={imageSrcSet(g.heroImage.src, 1600)}
+                        sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
                         alt={g.heroImage.alt}
                         width={1600}
                         height={900}
-                        loading="lazy"
+                        loading={first ? 'eager' : 'lazy'}
+                        fetchPriority={first ? 'high' : undefined}
                         decoding="async"
                         className="w-full h-auto aspect-video object-cover bg-slate-100"
                       />
@@ -70,7 +76,8 @@ export function GuidesHubView() {
                         <span className="text-xs font-semibold text-orange-700 pt-1">Read the guide →</span>
                       </div>
                     </AppLink>
-                  ))}
+                    );
+                  })}
                 </div>
               </section>
             );
