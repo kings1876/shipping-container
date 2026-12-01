@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { Package } from 'lucide-react';
+import { imageSrcSet } from '../lib/imageSet';
 
 interface SafeImageProps {
   src: string;
@@ -10,10 +11,14 @@ interface SafeImageProps {
   fallbackTitle?: string;
   /** The above-the-fold image of a page: loads immediately at high priority instead of lazily. */
   priority?: boolean;
+  /** Display width hint for the browser; defaults suit the hero (priority) and the card grids. */
+  sizes?: string;
 }
 
-export function SafeImage({ src, alt, className = '', fallbackTitle, priority = false }: SafeImageProps) {
+export function SafeImage({ src, alt, className = '', fallbackTitle, priority = false, sizes }: SafeImageProps) {
   const [failed, setFailed] = useState(false);
+  const [plainSrc, setPlainSrc] = useState(false);
+  const srcSet = plainSrc ? undefined : imageSrcSet(src, 1376);
 
   if (failed) {
     return (
@@ -31,12 +36,14 @@ export function SafeImage({ src, alt, className = '', fallbackTitle, priority = 
   return (
     <img
       src={src}
+      srcSet={srcSet}
+      sizes={srcSet ? sizes || (priority ? '(min-width: 1024px) 640px, 100vw' : '(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw') : undefined}
       alt={alt}
       referrerPolicy="no-referrer"
       loading={priority ? 'eager' : 'lazy'}
       fetchPriority={priority ? 'high' : undefined}
       decoding="async"
-      onError={() => setFailed(true)}
+      onError={() => (srcSet ? setPlainSrc(true) : setFailed(true))}
       className={className}
     />
   );

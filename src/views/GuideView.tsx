@@ -10,6 +10,7 @@ import { GUIDE_PAGES } from '../data/guides';
 import { PRODUCT_BY_SLUG } from '../data/products';
 import { guideReadMinutes, guideWordCount } from '../lib/guideStats';
 import { GuideComparisonTable, GuideImage, GuidePageData } from '../types/seo';
+import { imageSrcSet } from '../lib/imageSet';
 
 interface GuideViewProps {
   guide: GuidePageData;
@@ -49,6 +50,8 @@ function Figure({ image, priority = false }: { image: GuideImage; priority?: boo
     <figure className="space-y-2">
       <img
         src={image.src}
+        srcSet={imageSrcSet(image.src, 1600)}
+        sizes="(min-width: 1024px) 760px, 100vw"
         alt={image.alt}
         width={1600}
         height={900}
@@ -289,6 +292,8 @@ export function GuideView({ guide }: GuideViewProps) {
                       >
                         <img
                           src={g.heroImage.src}
+                          srcSet={imageSrcSet(g.heroImage.src, 1600)}
+                          sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw"
                           alt={g.heroImage.alt}
                           width={1600}
                           height={900}
