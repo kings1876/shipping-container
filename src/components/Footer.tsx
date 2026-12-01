@@ -3,6 +3,7 @@ import { GUIDE_PAGES } from '../data/guides';
 import { LOCATION_PAGES } from '../data/locations';
 import { TRUST_PAGES } from '../data/trustPages';
 import { AppLink } from './AppLink';
+import { Logo } from './Logo';
 
 export function Footer() {
   const coreCategories = CATEGORY_PAGES.filter((c) => c.group === 'core');
@@ -14,8 +15,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
           {/* Brand Summary */}
           <div className="lg:col-span-1 space-y-4">
-            <AppLink to="/" className="text-lg font-bold text-white tracking-tight block">
-              Steelridge Containers
+            <AppLink to="/" className="block w-fit" aria-label="Steelridge Containers home">
+              <Logo tone="dark" />
             </AppLink>
             <p className="text-sm text-slate-400 leading-relaxed">
               Direct US sales of new one-trip, used Wind & Watertight, modified steel containers, and engineered container homes. Sales only—no rentals.

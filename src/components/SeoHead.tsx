@@ -49,6 +49,7 @@ export function SeoHead({
       '@type': 'Organization',
       name: SITE_NAME,
       url: origin,
+      logo: `${origin}/logo.png`,
       telephone: '+1-800-555-0194',
       areaServed: 'US',
       ...(organization

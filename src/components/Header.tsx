@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
 import { AppLink } from './AppLink';
+import { Logo } from './Logo';
 
 
 const NAV_LINKS = [
@@ -28,7 +29,7 @@ export function Header() {
           to="/"
           className="text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-700 rounded"
         >
-          Steelridge Containers
+          <Logo />
         </AppLink>
 
         {/* Zone 2: 5 concise single-line nav links */}
