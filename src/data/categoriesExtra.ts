@@ -901,7 +901,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     supportingKeywords: ['portable storage buildings', 'galvanized steel storage container', 'new storage container for sale'],
     priceFrom: 1261,
     image: SITE_IMAGES.heroMetalStorage,
-    imageAlt: 'Steel storage units with orange roll-up doors under a clear blue sky',
+    imageAlt: 'Row of grey steel storage units with roll-up shutter doors on a gravel pad',
     kicker: 'Portable Steel Buildings',
     summary:
       'Our metal storage buildings are portable steel containers that arrive in one piece, with no kit to bolt together and no slab to pour. Sizes run from 10ft to 40ft, sold outright from $1,261.',
