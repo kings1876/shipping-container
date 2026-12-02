@@ -51,7 +51,7 @@ function Figure({ image, priority = false }: { image: GuideImage; priority?: boo
       <img
         src={image.src}
         srcSet={imageSrcSet(image.src, 1600)}
-        sizes="(min-width: 1024px) 760px, 100vw"
+        sizes="(min-width: 1024px) 760px, calc(100vw - 5rem)"
         alt={image.alt}
         width={1600}
         height={900}
