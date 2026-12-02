@@ -92,7 +92,7 @@ export function LocationView({ location }: LocationViewProps) {
                 <span className="text-2xl font-bold font-mono tabular-nums text-orange-700">
                   from ${location.priceFrom20ftUsed.toLocaleString()}
                 </span>
-                <span className="text-xs text-slate-500">Local yard pricing · {location.deliveryDays}</span>
+                <span className="text-xs text-slate-500">Houston yard pricing · {location.deliveryDays}</span>
               </div>
               <p className="mt-4 text-base text-slate-600 leading-relaxed">{location.localSummary}</p>
 
@@ -155,7 +155,7 @@ export function LocationView({ location }: LocationViewProps) {
             </div>
           </div>
 
-          <SpecTable specs={localSpecs} caption={`${location.placeName} Yard Inventory & Starting Prices`} />
+          <SpecTable specs={localSpecs} caption={`${location.placeName} Containers Yard Inventory & Starting Prices Starting Prices`} />
 
           {/* Local Stock Highlights & Corridors */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
