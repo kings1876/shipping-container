@@ -59,7 +59,7 @@ export function Footer() {
 
           {/* US Locations */}
           <div>
-            <h2 className="text-sm font-semibold text-white mb-4">US Depot Locations</h2>
+            <h2 className="text-sm font-semibold text-white mb-4">Delivery Locations</h2>
             <ul className="grid grid-cols-2 gap-x-3 gap-y-2 text-xs">
               {LOCATION_PAGES.map((loc) => (
                 <li key={loc.slug}>

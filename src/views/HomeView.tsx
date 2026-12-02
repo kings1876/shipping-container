@@ -84,7 +84,7 @@ export function HomeView({ productCount }: { productCount: number }) {
                 {HOME_SEO.h1}
               </h1>
               <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
-                Our shipping container store sells inspected used Wind & Watertight and brand-new one-trip ISO steel containers, custom modified workshops, and turnkey shipping container homes, delivered directly from 19 US regional yards.
+                Our shipping container store sells inspected used Wind & Watertight and brand-new one-trip ISO steel containers, custom modified workshops, and turnkey shipping container homes, shipped directly from our Houston, TX yard.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -122,8 +122,8 @@ export function HomeView({ productCount }: { productCount: number }) {
               <dd className="text-xl font-bold font-mono tabular-nums text-white mt-1">from $48,500</dd>
             </div>
             <div>
-              <dt className="text-xs text-slate-400">Regional US Supply Depots</dt>
-              <dd className="text-xl font-bold font-mono tabular-nums text-white mt-1">19 Metro Hubs</dd>
+              <dt className="text-xs text-slate-400">Shipping From</dt>
+              <dd className="text-xl font-bold font-mono tabular-nums text-white mt-1">Houston, TX</dd>
             </div>
             <div>
               <dt className="text-xs text-slate-400">Standard Tilt-Bed Dispatch</dt>
@@ -157,17 +157,17 @@ export function HomeView({ productCount }: { productCount: number }) {
       {/* Section 3: Verified Trustpilot Container Home Buyer Reviews */}
       <TrustpilotSection />
 
-      {/* Section 4: US Depots & Engineering Guides */}
+      {/* Section 4: Delivery Areas & Engineering Guides */}
       <section className="py-16 bg-slate-50 border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
-          {/* 19 US Locations */}
+          {/* Delivery locations */}
           <div className="lg:col-span-7">
-            <p className="text-xs font-medium text-slate-500 mb-1.5">Regional Yard Network</p>
+            <p className="text-xs font-medium text-slate-500 mb-1.5">Delivery Areas</p>
             <h2 className="text-2xl font-bold text-slate-900 tracking-tight mb-3">
-              Find a Container Yard Near You
+              Find Container Delivery Near You
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed mb-6">
-              Select your state or metro yard below for local depot inventory, tilt-bed delivery lead times, municipal permit summaries, and regional starting prices.
+              Select your state or metro below for tilt-bed delivery lead times from our Houston yard, municipal permit summaries, and regional starting prices.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {LOCATION_PAGES.map((loc) => (

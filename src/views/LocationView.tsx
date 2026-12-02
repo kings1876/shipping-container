@@ -83,7 +83,7 @@ export function LocationView({ location }: LocationViewProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-center">
               <p className="text-xs font-medium text-slate-500 mb-2">
-                {location.depotName} · {location.depotCity}
+                Ships from {location.depotCity} to {location.placeName}
               </p>
               <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight leading-tight">
                 {location.h1}
@@ -124,17 +124,17 @@ export function LocationView({ location }: LocationViewProps) {
 
       <section className="py-12 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          {/* Depot Details, Permits & Climate */}
+          {/* Shipping Details, Permits & Climate */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <div className="bg-white border border-slate-200 rounded-lg p-6 space-y-3">
               <div className="flex items-center gap-2 text-sm font-bold text-slate-900">
                 <MapPin className="w-4 h-4 text-orange-700 shrink-0" aria-hidden="true" />
-                <span>Regional Supply Yard</span>
+                <span>Ships From Houston, TX</span>
               </div>
               <p className="text-sm font-semibold text-slate-900">{location.depotName}</p>
               <p className="text-xs font-mono text-slate-600">{location.depotAddress}</p>
               <p className="text-xs text-slate-600">
-                Tilt-bed dispatch radius: <span className="font-mono tabular-nums font-medium">{location.serviceRadiusMiles} miles</span> · {location.deliveryDays}
+                Delivery to {location.placeName}: {location.deliveryDays}
               </p>
             </div>
 
@@ -175,7 +175,7 @@ export function LocationView({ location }: LocationViewProps) {
 
             <div className="bg-white border border-slate-200 rounded-lg p-6">
               <h2 className="text-lg font-bold text-slate-900 mb-3">
-                Cities & Corridors Served from {location.depotCity}
+                Cities & Corridors We Deliver To Near {location.placeName}
               </h2>
               <p className="text-sm text-slate-600 mb-4">
                 Direct flatbed and rollback delivery routes run daily across surrounding communities:
@@ -207,9 +207,9 @@ export function LocationView({ location }: LocationViewProps) {
             </div>
           </div>
 
-          {/* All 19 US Depots Switcher */}
+          {/* All Delivery Locations */}
           <div className="bg-white border border-slate-200 rounded-lg p-6">
-            <h2 className="text-base font-bold text-slate-900 mb-4">All US Steelridge Depot Locations</h2>
+            <h2 className="text-base font-bold text-slate-900 mb-4">All Steelridge Delivery Locations</h2>
             <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-2.5 text-xs">
               {LOCATION_PAGES.map((loc) => (
                 <AppLink

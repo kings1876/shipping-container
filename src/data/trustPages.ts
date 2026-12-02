@@ -20,7 +20,7 @@ export const TRUST_PAGES: TrustPageData[] = [
     title: 'Shipping Container Delivery & Tilt-Bed Offload | Steelridge', // 59 chars
     metaDescription:
       'Learn how our hydraulic tilt-bed trucks and crane partners deliver 10ft, 20ft, and 40ft containers safely across all 48 contiguous states.', // 138 chars
-    kicker: 'Direct Depot Dispatch',
+    kicker: 'Direct Dispatch from Houston',
     summary:
       'From 20ft rollback drops onto residential driveways to scheduled 45-ton crane sets for multi-module container homes, our logistics team coordinates every mile from yard to pad.',
     sections: [
@@ -72,17 +72,17 @@ export const TRUST_PAGES: TrustPageData[] = [
     path: '/about/',
     navLabel: 'About Us',
     h1: 'About Steelridge Containers',
-    title: 'About Steelridge Containers | US Depot & Fab Network', // 55 chars
+    title: 'About Steelridge Containers | Houston Yard & Fab Shop', // 55 chars
     metaDescription:
-      'Steelridge Containers supplies inspected new one-trip, used WWT, modified workshops, and turnkey container homes across 19 US regional yards.', // 140 chars
-    kicker: '19 US Regional Yards · Direct Sales',
+      'Steelridge Containers supplies inspected new one-trip, used WWT, modified workshops, and turnkey container homes from our Houston, TX yard to all lower 48 states.', // 140 chars
+    kicker: 'Houston, TX Yard · Direct Sales',
     summary:
       'Founded to bring transparent direct pricing and honest structural inspections to the American steel container market—operating strictly as an outright sales and fabrication supplier.',
     sections: [
       {
         heading: 'Built on Yard-Level Inspection Discipline',
         paragraphs: [
-          'Too many online container brokers list phantom inventory they have never walked. Steelridge dispatches from 19 audited US intermodal yards and operates dedicated structural welding bays for modified workshops and residential container builds.',
+          'Too many online container brokers list phantom inventory they have never walked. Steelridge ships from its own yard in Houston, TX and operates dedicated structural welding bays for modified workshops and residential container builds.',
         ],
       },
       {
@@ -99,10 +99,10 @@ export const TRUST_PAGES: TrustPageData[] = [
     h1: 'Contact Steelridge Sales & Dispatch',
     title: 'Contact Steelridge Containers | US Sales & Dispatch', // 53 chars
     metaDescription:
-      'Reach our US container sales specialists and regional dispatch desk for inventory checks, site clearance questions, and custom build quotes.', // 139 chars
+      'Reach our US container sales specialists and dispatch desk for inventory checks, site clearance questions, and custom build quotes.', // 139 chars
     kicker: 'US Sales & Logistics Support',
     summary:
-      'Speak directly with a regional yard specialist regarding local depot stock, driveway access measurements, or architectural home blueprints.',
+      'Speak directly with a sales specialist regarding current stock, driveway access measurements, or architectural home blueprints.',
     sections: [
       {
         heading: 'National Sales & Fabrication Headquarters',

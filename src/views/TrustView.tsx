@@ -26,7 +26,7 @@ const GENERAL_FAQS: (FaqItem & { topic: 'buying' | 'delivery' | 'homes' })[] = [
     topic: 'buying',
     question: 'What is the cheapest shipping container size for sale?',
     answer:
-      'Used 20ft Wind & Watertight containers start at $1,850 at Gulf and West Coast port depots. Used 40ft units start at $2,650 and offer twice the floor space.',
+      'Used 20ft Wind & Watertight containers start at $1,850 at our Houston yard. Used 40ft units start at $2,650 and offer twice the floor space.',
   },
   {
     topic: 'delivery',

@@ -39,7 +39,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
     highlights: [
       { label: 'Lockable Steel Security', detail: 'Corten steel walls and lockbox-ready door gear stop casual theft far better than a shed.' },
       { label: 'Weatherproof Grade', detail: 'Every used unit is light-tested and door-sealed so rain and snow stay outside.' },
-      { label: 'Fast Delivery', detail: 'Tilt-bed delivery to your pad in 2 to 6 business days from our regional yards.' },
+      { label: 'Fast Delivery', detail: 'Tilt-bed delivery to your pad in 2 to 6 business days from our Houston yard.' },
     ],
     specs: [
       specRow('10ft Storage Container (Used WWT)', 'Wind & Watertight', '10', 1950),

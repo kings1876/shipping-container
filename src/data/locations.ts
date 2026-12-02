@@ -9,11 +9,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Texas',
     title: 'Shipping Containers for Sale in Texas | From $1,850', // 51 chars
     metaDescription:
-      'Shipping containers for sale in Texas from $1,850, delivered from our Houston, Dallas & San Antonio yards in 2–4 business days statewide.', // 137 chars
+      'Shipping containers for sale in Texas from $1,850, shipped from Houston, TX in 2–4 business days statewide.', // 137 chars
     primaryKeyword: 'shipping containers for sale in texas',
     keywordMetrics: '170 / KD 16',
-    depotName: 'Steelridge Texas Regional Network',
-    depotCity: 'Houston, Dallas & San Antonio Yards',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–4 business days statewide',
     serviceRadiusMiles: 250,
@@ -28,7 +28,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     localSummary:
       'With major Gulf Coast container inflows and central rail intermodal yards, Texas offers some of the lowest delivered steel container prices in the nation.',
     localInventoryNotes: [
-      'Deep stock of 20ft and 40ft WWT used units pulled directly from Gulf depots',
+      'Deep stock of 20ft and 40ft WWT used units sourced through Gulf Coast ports',
       'High-volume one-trip 40ft High Cube inventory for ranch barns and container homes',
       'Custom Texas welding shop available for roll-up doors, turbine vents, and insulation',
     ],
@@ -37,7 +37,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'How much does container delivery cost across Texas?',
         answer:
-          'Local tilt-bed drops within 50 miles of Houston, Dallas, or San Antonio start around $325–$450, with flat per-mile freight to Austin, Midland, or Lubbock.',
+          'Local tilt-bed drops within 50 miles of Houston start around $325–$450, with flat per-mile freight to Dallas, San Antonio, Austin, Midland, or Lubbock.',
       },
     ],
   },
@@ -49,10 +49,10 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Houston, TX',
     title: 'Shipping Containers for Sale Houston TX | From $1,850', // 53 chars
     metaDescription:
-      'Shipping containers for sale in Houston, TX from $1,850, delivered from our Houston, TX yard in 1–3 business days across Greater Houston.', // 137 chars
+      'Shipping containers for sale in Houston, TX from $1,850, shipped from Houston, TX in 1–3 business days across Greater Houston.', // 137 chars
     primaryKeyword: 'shipping containers for sale houston tx',
     keywordMetrics: '390 / KD 0 · $7.47 CPC',
-    depotName: 'Steelridge East Houston Yard',
+    depotName: 'Steelridge Houston Yard',
     depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '1–3 business days across Greater Houston',
@@ -66,16 +66,16 @@ export const LOCATION_PAGES: LocationPageData[] = [
     climateAndSiteNote:
       'Gulf humidity and coastal storm surge make marine-grade EPDM door seals and elevated 6-inch concrete sleepers essential to prevent underside corrosion.',
     localSummary:
-      'Proximity to the Ship Channel keeps Houston depot pricing among the lowest in the country, with zero long-haul rail markups on 20ft and 40ft inventory.',
+      'Proximity to the Ship Channel keeps Houston pricing among the lowest in the country, with zero long-haul rail markups on 20ft and 40ft inventory.',
     localInventoryNotes: [
       'Same-week tilt-bed delivery to Katy, Pasadena, Baytown, Conroe, and Sugar Land',
       'Marine-grade rust-inhibiting undercoating upgrades available for coastal Galveston buyers',
-      'Full stock of 40ft High Cube and open-side commercial units ready for yard pickup or delivery',
+      'Full stock of 40ft High Cube and open-side commercial units ready for pickup or delivery',
     ],
     nearbyCorridors: ['Katy', 'Pasadena', 'The Woodlands', 'Galveston', 'Baytown', 'Beaumont'],
     faqs: [
       {
-        question: 'Can I pick up a container directly from the Houston depot?',
+        question: 'Can I pick up a container directly from our Houston facility?',
         answer:
           'Yes. Commercial buyers with a properly rated flatbed trailer and twist-locks can schedule a scheduled yard lift at our Houston, TX facility, 1734 Elmview Drive.',
       },
@@ -89,11 +89,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Dallas, TX',
     title: 'Shipping Containers for Sale Dallas TX | From $1,950', // 52 chars
     metaDescription:
-      'Shipping containers for sale in Dallas, TX from $1,950, delivered from our Hutchins / Dallas, TX yard in 2–3 business days across DFW Metroplex.', // 144 chars
+      'Shipping containers for sale in Dallas, TX from $1,950, shipped from Houston, TX in 2–3 business days across DFW Metroplex.', // 144 chars
     primaryKeyword: 'shipping containers for sale dallas tx',
     keywordMetrics: '140 / KD 10',
-    depotName: 'Steelridge DFW Intermodal Depot',
-    depotCity: 'Hutchins / Dallas, TX',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–3 business days across DFW Metroplex',
     serviceRadiusMiles: 160,
@@ -106,7 +106,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     climateAndSiteNote:
       'North Texas blackland clay swells and shrinks rapidly between summer droughts and spring storms. Set containers on 8-inch gravel beds or poured concrete piers.',
     localSummary:
-      'Our South Dallas intermodal hub near I-20 and I-45 supplies commercial contractors, industrial parks, and East Texas ranches across the entire DFW metroplex.',
+      'We ship from our Houston facility to commercial contractors, industrial parks, and East Texas ranches across the entire DFW metroplex.',
     localInventoryNotes: [
       'Fast dispatch along I-20, I-30, I-35E, and I-35W corridors',
       'Jobsite Conex boxes stocked with pre-welded puck lockboxes for DFW commercial builds',
@@ -117,7 +117,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'Do you deliver to Fort Worth and rural North Texas counties?',
         answer:
-          'Yes, our Hutchins yard dispatches daily across Tarrant, Collin, Denton, Ellis, Parker, and Kaufman counties.',
+          'Yes, we ship from Houston to Tarrant, Collin, Denton, Ellis, Parker, and Kaufman counties.',
       },
     ],
   },
@@ -129,11 +129,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in San Antonio, TX',
     title: 'Shipping Containers for Sale San Antonio TX | Steelridge', // 56 chars
     metaDescription:
-      'Shipping containers for sale in San Antonio, TX from $1,980, delivered from our San Antonio, TX yard in 2–3 business days across Bexar & Hill Country.', // 150 chars
+      'Shipping containers for sale in San Antonio, TX from $1,980, shipped from Houston, TX in 2–3 business days across Bexar & Hill Country.', // 150 chars
     primaryKeyword: 'shipping containers for sale san antonio tx',
     keywordMetrics: '140 / KD 8',
-    depotName: 'Steelridge Alamo Depot',
-    depotCity: 'San Antonio, TX',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–3 business days across Bexar & Hill Country',
     serviceRadiusMiles: 175,
@@ -169,11 +169,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Los Angeles, CA',
     title: 'Shipping Containers for Sale Los Angeles CA | Steelridge', // 56 chars
     metaDescription:
-      'Shipping containers for sale in Los Angeles, CA from $1,890, delivered from our Carson / Los Angeles, CA yard in 1–3 business days across SoCal.', // 144 chars
+      'Shipping containers for sale in Los Angeles, CA from $1,890, shipped from Houston, TX in 1–3 business days across SoCal.', // 144 chars
     primaryKeyword: 'shipping containers for sale los angeles ca',
     keywordMetrics: '170 / KD 14 · $9.59 CPC',
-    depotName: 'Steelridge South Bay / Carson Yard',
-    depotCity: 'Carson / Los Angeles, CA',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '1–3 business days across SoCal',
     serviceRadiusMiles: 150,
@@ -186,7 +186,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     climateAndSiteNote:
       'Southern California seismic zones require welded anchor plates bolted to reinforced concrete footings for occupied structures and tall stacked units.',
     localSummary:
-      'Located minutes from the San Pedro Bay corridor, our Carson depot carries unmatched one-trip and used steel container availability at West Coast benchmark pricing.',
+      'Shipped from our Houston facility, one-trip and used steel containers reach Southern California buyers at competitive delivered pricing.',
     localInventoryNotes: [
       'Title-24 compliant insulation and seismic engineering packages for California ADUs',
       'Direct delivery into the Inland Empire, Ventura, Orange County, and High Desert',
@@ -209,11 +209,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Phoenix, AZ',
     title: 'Shipping Containers for Sale Phoenix AZ | From $2,150', // 53 chars
     metaDescription:
-      'Shipping containers for sale in Phoenix, AZ from $2,150, delivered from our Tolleson / Phoenix, AZ yard in 2–3 business days across Valley of the Sun.', // 150 chars
+      'Shipping containers for sale in Phoenix, AZ from $2,150, shipped from Houston, TX in 2–3 business days across Valley of the Sun.', // 150 chars
     primaryKeyword: 'shipping containers for sale phoenix az',
     keywordMetrics: '140 / KD 11 · $8.50 CPC',
-    depotName: 'Steelridge West Phoenix Depot',
-    depotCity: 'Tolleson / Phoenix, AZ',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–3 business days across Valley of the Sun',
     serviceRadiusMiles: 180,
@@ -249,11 +249,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Chicago, IL',
     title: 'Shipping Containers for Sale Chicago IL | From $1,990', // 53 chars
     metaDescription:
-      'Shipping containers for sale in Chicago, IL from $1,990, delivered from our Joliet / Chicago, IL yard in 2–4 business days across Chicagoland.', // 142 chars
+      'Shipping containers for sale in Chicago, IL from $1,990, shipped from Houston, TX in 2–4 business days across Chicagoland.', // 142 chars
     primaryKeyword: 'shipping containers for sale chicago il',
     keywordMetrics: '140 / KD 12',
-    depotName: 'Steelridge Chicagoland Rail Yard',
-    depotCity: 'Joliet / Chicago, IL',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–4 business days across Chicagoland',
     serviceRadiusMiles: 150,
@@ -266,7 +266,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     climateAndSiteNote:
       'Freeze-thaw frost heave in northern Illinois lifts shallow blocks; rest containers on compacted 3/4" crushed stone above standing snowmelt.',
     localSummary:
-      'As the nation’s largest inland rail interchange, our Chicago-Joliet depot receives fresh ocean-freight containers daily at sharp Midwest prices.',
+      'Chicago is the nation’s largest inland rail interchange, and we ship new and used containers from our Houston facility to Chicagoland and across the Midwest.',
     localInventoryNotes: [
       'Compact 10ft and 20ft boxes suitable for narrow commercial bays and side yards',
       'Heavy-duty snow-load structural specs for modified jobsite offices',
@@ -287,13 +287,13 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'New York',
     stateCode: 'NY',
     h1: 'Shipping Containers for Sale in New York',
-    title: 'Shipping Containers for Sale New York | NJ/NY Depot', // 51 chars
+    title: 'Shipping Containers for Sale New York | Ships to NY & NJ', // 51 chars
     metaDescription:
       'Shipping containers for sale in New York from $1,990. New and used 20ft and 40ft units, delivered in 2–4 business days across NY Metro & Upstate.', // 145 chars
     primaryKeyword: 'shipping containers for sale new york',
     keywordMetrics: '140 / KD 15',
-    depotName: 'Steelridge NY-NJ Metro Yard',
-    depotCity: 'Elizabeth / Staten Island Corridor',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–4 business days across NY Metro & Upstate',
     serviceRadiusMiles: 180,
@@ -306,7 +306,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     climateAndSiteNote:
       'Upstate snow loads (40–60 psf) and Hudson Valley frost depth (42–48 inches) require deep concrete sonotube piers for residential container builds.',
     localSummary:
-      'Supplying NYC commercial contractors, Long Island marinas, and Upstate acreage owners from our NY-NJ metro depot.',
+      'Supplying NYC commercial contractors, Long Island marinas, and Upstate acreage owners shipped from our Houston facility.',
     localInventoryNotes: [
       'Clean one-trip 10ft & 20ft units for Brooklyn/Queens commercial yards and film production',
       'Insulated 40ft High Cube shells for Catskills and Adirondacks cabin projects',
@@ -329,11 +329,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Tampa, FL',
     title: 'Shipping Containers for Sale Tampa FL | Hurricane-Rated', // 55 chars
     metaDescription:
-      'Shipping containers for sale in Tampa, FL from $2,050. New and used units from our Tampa, FL yard, delivered in 2–3 business days across Tampa Bay & I-4.', // 153 chars
+      'Shipping containers for sale in Tampa, FL from $2,050. New and used units shipped from Houston, TX in 2–3 business days across Tampa Bay & I-4.', // 153 chars
     primaryKeyword: 'shipping containers for sale tampa fl',
     keywordMetrics: '110 / KD 0 · $12.50 CPC',
-    depotName: 'Steelridge Tampa Bay Yard',
-    depotCity: 'Tampa, FL',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–3 business days across Tampa Bay & I-4',
     serviceRadiusMiles: 160,
@@ -369,11 +369,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Kansas City, MO',
     title: 'Shipping Containers for Sale Kansas City MO | From $2,090', // 57 chars
     metaDescription:
-      'Shipping containers for sale in Kansas City, MO from $2,090, delivered from our Kansas City, MO yard in 2–4 business days across MO & KS.', // 137 chars
+      'Shipping containers for sale in Kansas City, MO from $2,090, shipped from Houston, TX in 2–4 business days across MO & KS.', // 137 chars
     primaryKeyword: 'shipping containers for sale kansas city mo',
     keywordMetrics: '140 / KD 0',
-    depotName: 'Steelridge Heartland Intermodal Yard',
-    depotCity: 'Kansas City, MO',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–4 business days across MO & KS',
     serviceRadiusMiles: 175,
@@ -397,7 +397,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'Do you deliver into both Missouri and Kansas from Kansas City?',
         answer:
-          'Yes, our Front Street depot covers a 175-mile radius including Overland Park, Olathe, Lawrence, Topeka, and Columbia.',
+          'Yes, we deliver across a 175-mile radius including Overland Park, Olathe, Lawrence, Topeka, and Columbia.',
       },
     ],
   },
@@ -409,11 +409,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Tulsa, OK',
     title: 'Shipping Containers for Sale Tulsa OK | Steelridge Direct', // 57 chars
     metaDescription:
-      'Shipping containers for sale in Tulsa, OK from $2,150. New and used units from our Tulsa, OK yard, delivered in 2–3 business days across NE Oklahoma.', // 149 chars
+      'Shipping containers for sale in Tulsa, OK from $2,150. New and used units shipped from Houston, TX in 2–3 business days across NE Oklahoma.', // 149 chars
     primaryKeyword: 'shipping containers for sale tulsa ok',
     keywordMetrics: '140 / KD 0',
-    depotName: 'Steelridge Green Country Yard',
-    depotCity: 'Tulsa, OK',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–3 business days across NE Oklahoma',
     serviceRadiusMiles: 150,
@@ -437,7 +437,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'Are your Tulsa used containers waterproof for heavy spring storms?',
         answer:
-          'Every WWT used unit undergoes a dark-room seal inspection and roof test before leaving our Mingo Road yard.',
+          'Every WWT used unit undergoes a dark-room seal inspection and roof test before leaving our Houston facility.',
       },
     ],
   },
@@ -449,11 +449,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Oklahoma City, OK',
     title: 'Shipping Containers for Sale Oklahoma City OK | From $2,150', // 59 chars
     metaDescription:
-      'Shipping containers for sale in Oklahoma City, OK from $2,150, delivered from our Oklahoma City, OK yard in 2–3 business days across Central OK.', // 144 chars
+      'Shipping containers for sale in Oklahoma City, OK from $2,150, shipped from Houston, TX in 2–3 business days across Central OK.', // 144 chars
     primaryKeyword: 'shipping containers for sale oklahoma city ok',
     keywordMetrics: '110 / KD 5',
-    depotName: 'Steelridge Central OK Depot',
-    depotCity: 'Oklahoma City, OK',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–3 business days across Central OK',
     serviceRadiusMiles: 160,
@@ -466,7 +466,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     climateAndSiteNote:
       'High plains wind gusts make perimeter corner anchoring advisable on exposed western Oklahoma properties.',
     localSummary:
-      'Direct sales from our S Council Rd depot near Will Rogers corridor—serving Central Oklahoma builders, agriculture, and residential acreage owners.',
+      'Direct sales shipped from our Houston facility—serving Central Oklahoma builders, agriculture, and residential acreage owners.',
     localInventoryNotes: [
       '20ft and 40ft WWT units inspected and ready for immediate tilt-bed loading',
       'Custom roll-up shop doors and spray-foam insulation available',
@@ -489,11 +489,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Albuquerque, NM',
     title: 'Shipping Containers for Sale Albuquerque NM | Steelridge', // 56 chars
     metaDescription:
-      'Shipping containers for sale in Albuquerque, NM from $2,290, delivered from our Albuquerque, NM yard in 3–5 business days across New Mexico.', // 140 chars
+      'Shipping containers for sale in Albuquerque, NM from $2,290, shipped from Houston, TX in 3–5 business days across New Mexico.', // 140 chars
     primaryKeyword: 'shipping containers for sale albuquerque nm',
     keywordMetrics: '170 / KD 6',
-    depotName: 'Steelridge Rio Grande Yard',
-    depotCity: 'Albuquerque, NM',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '3–5 business days across New Mexico',
     serviceRadiusMiles: 220,
@@ -517,7 +517,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'Do you deliver containers up to Santa Fe and Taos?',
         answer:
-          'Yes. Our Albuquerque yard dispatches weekly along I-25 and US-285 to Santa Fe, Española, and Taos.',
+          'Yes. We deliver along I-25 and US-285 to Santa Fe, Española, and Taos.',
       },
     ],
   },
@@ -529,11 +529,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Maine',
     title: 'Shipping Containers for Sale in Maine | Snow-Load Ready', // 55 chars
     metaDescription:
-      'Shipping containers for sale in Maine from $2,190, delivered from our Portland / Auburn, ME yard in 3–5 business days statewide.', // 128 chars
+      'Shipping containers for sale in Maine from $2,190, shipped from Houston, TX in 3–5 business days statewide.', // 128 chars
     primaryKeyword: 'shipping containers for sale in maine',
     keywordMetrics: '170 / KD 9',
-    depotName: 'Steelridge New England Yard',
-    depotCity: 'Portland / Auburn Corridor, ME',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '3–5 business days statewide',
     serviceRadiusMiles: 200,
@@ -567,13 +567,13 @@ export const LOCATION_PAGES: LocationPageData[] = [
     placeName: 'Minnesota',
     stateCode: 'MN',
     h1: 'Shipping Containers for Sale in Minnesota',
-    title: 'Shipping Containers for Sale Minnesota | Twin Cities Yard', // 57 chars
+    title: 'Shipping Containers for Sale Minnesota | Ships to MN', // 57 chars
     metaDescription:
-      'Shipping containers for sale in Minnesota from $2,150, delivered from our Minneapolis / St. Paul, MN yard in 2–4 business days across MN.', // 137 chars
+      'Shipping containers for sale in Minnesota from $2,150, shipped from Houston, TX in 2–4 business days across MN.', // 137 chars
     primaryKeyword: 'shipping containers for sale minnesota',
     keywordMetrics: '110 / KD 11',
-    depotName: 'Steelridge Twin Cities Depot',
-    depotCity: 'Minneapolis / St. Paul, MN',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–4 business days across MN',
     serviceRadiusMiles: 200,
@@ -609,11 +609,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Portland, OR',
     title: 'Shipping Containers for Sale Portland OR | From $2,050', // 54 chars
     metaDescription:
-      'Shipping containers for sale in Portland, OR from $2,050. New and used units from our Portland, OR yard, delivered in 2–4 business days across OR & SW WA.', // 154 chars
+      'Shipping containers for sale in Portland, OR from $2,050. New and used units shipped from Houston, TX in 2–4 business days across OR & SW WA.', // 154 chars
     primaryKeyword: 'shipping containers for sale portland or',
     keywordMetrics: '110 / KD 10',
-    depotName: 'Steelridge Columbia River Yard',
-    depotCity: 'Portland, OR',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–4 business days across OR & SW WA',
     serviceRadiusMiles: 160,
@@ -649,11 +649,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Las Vegas, NV',
     title: 'Shipping Containers for Sale Las Vegas NV | From $2,190', // 55 chars
     metaDescription:
-      'Shipping containers for sale in Las Vegas, NV from $2,190, delivered from our North Las Vegas, NV yard in 2–3 business days across Clark County.', // 144 chars
+      'Shipping containers for sale in Las Vegas, NV from $2,190, shipped from Houston, TX in 2–3 business days across Clark County.', // 144 chars
     primaryKeyword: 'shipping containers for sale las vegas nv',
     keywordMetrics: '110 / KD 4',
-    depotName: 'Steelridge Mojave Depot',
-    depotCity: 'North Las Vegas, NV',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '2–3 business days across Clark County',
     serviceRadiusMiles: 180,
@@ -677,7 +677,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'Can you deliver to off-grid parcels in Pahrump or Sandy Valley?',
         answer:
-          'Yes. Our North Las Vegas trucks deliver weekly across Nye County and rural Clark County desert roads.',
+          'Yes. We deliver across Nye County and rural Clark County desert roads.',
       },
     ],
   },
@@ -689,11 +689,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Seattle, WA',
     title: 'Shipping Containers for Sale Seattle WA | From $1,950', // 53 chars
     metaDescription:
-      'Shipping containers for sale in Seattle, WA from $1,950, delivered from our Tacoma / Seattle, WA yard in 1–3 business days across Puget Sound.', // 142 chars
+      'Shipping containers for sale in Seattle, WA from $1,950, shipped from Houston, TX in 1–3 business days across Puget Sound.', // 142 chars
     primaryKeyword: 'shipping containers for sale seattle wa',
     keywordMetrics: '110 / KD 10',
-    depotName: 'Steelridge Puget Sound Yard',
-    depotCity: 'Tacoma / Seattle, WA',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '1–3 business days across Puget Sound',
     serviceRadiusMiles: 150,
@@ -717,7 +717,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'Can you deliver a container onto Bainbridge Island or Kitsap Peninsula?',
         answer:
-          'Yes, our Tacoma dispatchers deliver via the Tacoma Narrows Bridge to Bremerton, Silverdale, and Bainbridge Island.',
+          'Yes, we deliver via the Tacoma Narrows Bridge to Bremerton, Silverdale, and Bainbridge Island.',
       },
     ],
   },
@@ -729,11 +729,11 @@ export const LOCATION_PAGES: LocationPageData[] = [
     h1: 'Shipping Containers for Sale in Charleston, SC',
     title: 'Shipping Containers for Sale Charleston SC | From $1,890', // 56 chars
     metaDescription:
-      'Shipping containers for sale in Charleston, SC from $1,890, delivered from our North Charleston, SC yard in 1–3 business days across Lowcountry.', // 144 chars
+      'Shipping containers for sale in Charleston, SC from $1,890, shipped from Houston, TX in 1–3 business days across Lowcountry.', // 144 chars
     primaryKeyword: 'shipping containers for sale charleston sc',
     keywordMetrics: '110 / KD 6',
-    depotName: 'Steelridge Lowcountry Port Yard',
-    depotCity: 'North Charleston, SC',
+    depotName: 'Steelridge Houston Yard',
+    depotCity: 'Houston, TX',
     depotAddress: '1734 Elmview Drive, Houston, TX 77080',
     deliveryDays: '1–3 business days across Lowcountry',
     serviceRadiusMiles: 175,
@@ -746,7 +746,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     climateAndSiteNote:
       'Coastal salt mist and hurricane winds make elevated concrete piers, corner tie-downs, and one-trip zinc-primer coats ideal for Lowcountry properties.',
     localSummary:
-      'Direct North Charleston port-corridor stock delivering sharply priced used and one-trip containers across South Carolina and Coastal Georgia.',
+      'Used and one-trip containers shipped from our Houston facility across South Carolina and Coastal Georgia.',
     localInventoryNotes: [
       'Port-direct pricing from North Charleston with zero inland drayage markups',
       'Coastal hurricane wind-rated anchor hardware stocked',
@@ -757,7 +757,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'Do you deliver from Charleston to Columbia or Savannah?',
         answer:
-          'Yes. Our North Charleston yard dispatches daily up I-26 to Columbia and south down I-95 to Beaufort and Savannah.',
+          'Yes. We deliver up I-26 to Columbia and south down I-95 to Beaufort and Savannah.',
       },
     ],
   },

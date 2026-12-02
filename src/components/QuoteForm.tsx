@@ -375,7 +375,7 @@ export function QuoteForm() {
 
           <div className="border-t border-slate-800 pt-4 text-xs text-slate-300 space-y-1.5">
             <div>
-              <strong className="text-white">Nearest Matched Yard:</strong> {matchedDepot.depotName} ({matchedDepot.depotCity})
+              <strong className="text-white">Ships From:</strong> {matchedDepot.depotCity}
             </div>
             <div>
               <strong className="text-white">Typical Delivery Window:</strong> {matchedDepot.deliveryDays}

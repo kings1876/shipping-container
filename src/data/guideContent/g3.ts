@@ -213,7 +213,7 @@ export const GUIDES_GROUP_3: GuidePageData[] = [
         heading: `Finding a seller close to your site`,
         paragraphs: [
           `Many buyers start by looking for a seller nearby, and it is a sensible habit, because the distance between the container and your site is a large part of the delivery price. A nearby depot means a shorter haul, but the closest listing is not always the cheapest once delivery is added.`,
-          `Compare delivered prices from two or three sellers for your ZIP code. We deliver across the lower 48 states from regional yards, and our [location pages](/shipping-containers-for-sale/texas/) show how delivery works in each area. Use the [quote page](/get-a-quote/) to see a delivered price for your address.`,
+          `Compare delivered prices from two or three sellers for your ZIP code. We deliver across the lower 48 states from our Houston yard, and our [location pages](/shipping-containers-for-sale/texas/) show how delivery works in each area. Use the [quote page](/get-a-quote/) to see a delivered price for your address.`,
         ],
       },
       {

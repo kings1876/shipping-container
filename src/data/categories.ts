@@ -34,7 +34,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     imageAlt: 'Rows of new and used Corten steel shipping containers stocked at a US supply depot',
     kicker: 'National Inventory Hub',
     summary:
-      'Shipping containers for sale at direct depot prices, from {from}. Direct-sale ISO 1496-1 Corten steel shipping containers stocked across 19 US regional yards. Every unit is inspected for structural integrity, intact door gaskets, and weather-tight flooring prior to dispatch.',
+      'Shipping containers for sale at direct depot prices, from {from}. Direct-sale ISO 1496-1 Corten steel shipping containers shipped from our Houston, TX yard to all lower 48 states. Every unit is inspected for structural integrity, intact door gaskets, and weather-tight flooring prior to dispatch.',
     overviewParagraphs: [
       'Steelridge Containers sells new one-trip and inspected used ISO steel containers directly to commercial contractors, farms, municipalities, and residential landowners across all 48 contiguous states. We operate strictly as a container sales and custom fabrication supplier—we do not offer short-term rentals or equipment leasing.',
       'All standard dry-van containers are engineered from 14-gauge Corten A weathering steel with 1-1/8 inch marine-grade hardwood or bamboo subflooring over heavy structural cross-members. Select by length, height, door configuration, or condition grade below.',
@@ -127,7 +127,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       {
         question: 'How fast can you deliver after purchase?',
         answer:
-          'Standard tilt-bed deliveries from our 19 regional US depots typically arrive within 2 to 6 business days depending on distance and site access.',
+          'Standard tilt-bed deliveries from our Houston yard typically arrive within 2 to 6 business days depending on distance and site access.',
       },
     ],
   },
@@ -248,7 +248,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       {
         question: 'Can I inspect or choose my used container before delivery?',
         answer:
-          'Yes. Upon quote confirmation, our depot coordinator can provide yard inspection photos or schedule a depot walkthrough at your nearest Steelridge facility.',
+          'Yes. Upon quote confirmation, our sales team can send yard inspection photos or schedule a walkthrough at our Houston, TX facility.',
       },
     ],
   },
@@ -273,7 +273,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     summary:
       'Factory-new one-trip ISO shipping containers manufactured for a single inbound cargo voyage to the US. Supplied in neutral beige, light gray, or charcoal with integrated lockboxes and easy-open door handles.',
     overviewParagraphs: [
-      'One-trip shipping containers are the cleanest units available in the North American market. Built overseas to ISO specifications and shipped across the Pacific with a single dry commercial load, they arrive at our US depots virtually free of dents, rust, or floor wear.',
+      'One-trip shipping containers are the cleanest units available in the North American market. Built overseas to ISO specifications and shipped across the Pacific with a single dry commercial load, they arrive at our Houston yard virtually free of dents, rust, or floor wear.',
       'Unlike older used containers, one-trip units include factory-welded steel security lockboxes, high-mounted ergonomic door handles, additional side vents to reduce condensation, and forklift pockets on 20ft models.',
     ],
     highlights: [
@@ -397,7 +397,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     highlights: [
       { label: 'Compact 160 sq ft Footprint', detail: 'Fits easily on residential driveways, urban infill lots, and tight job sites.' },
       { label: 'Integrated Forklift Pockets', detail: 'Built-in bottom pockets allow easy on-site repositioning when empty.' },
-      { label: '2–4 Day Tilt-Bed Dispatch', detail: 'Stocked deeply across every regional depot for immediate delivery.' },
+      { label: '2–4 Day Tilt-Bed Dispatch', detail: 'Stocked deeply at our Houston yard for immediate delivery.' },
     ],
     specs: [
       {
