@@ -2,7 +2,7 @@ import { ArrowRight, Check, Clock } from 'lucide-react';
 import { Fragment, type ReactNode } from 'react';
 import { AppLink } from '../components/AppLink';
 import { Breadcrumbs } from '../components/Breadcrumbs';
-import { GuideLeadForm } from '../components/GuideLeadForm';
+import { LazyGuideLeadForm } from '../components/LazyGuideLeadForm';
 import { ProductCard } from '../components/ProductCard';
 import { SeoHead } from '../components/SeoHead';
 import { CATEGORY_BY_PATH } from '../data/categories';
@@ -275,7 +275,7 @@ export function GuideView({ guide }: GuideViewProps) {
                 <p className="text-sm text-slate-300 mt-1 mb-5">
                   Tell us what you need and where it is going. A sales specialist replies with the full delivered price.
                 </p>
-                <GuideLeadForm source={guide.slug} defaultUnit={guide.leadModel} variant="wide" idPrefix="gd-end" />
+                <LazyGuideLeadForm source={guide.slug} defaultUnit={guide.leadModel} variant="wide" idPrefix="gd-end" />
               </div>
 
               {relatedGuides.length > 0 && (
@@ -317,7 +317,7 @@ export function GuideView({ guide }: GuideViewProps) {
                 <div className="bg-white border-2 border-orange-700 rounded-lg p-6">
                   <h2 className="text-base font-bold text-slate-900">Get a free delivered quote</h2>
                   <p className="text-xs text-slate-600 mt-1 mb-4">Reply from a sales specialist, no obligation.</p>
-                  <GuideLeadForm source={guide.slug} defaultUnit={guide.leadModel} idPrefix="gd-side" />
+                  <LazyGuideLeadForm source={guide.slug} defaultUnit={guide.leadModel} idPrefix="gd-side" />
                 </div>
 
                 <div className="bg-white border border-slate-200 rounded-lg p-6">

@@ -1,15 +1,18 @@
 import type { Metadata } from 'next';
+import dynamic from 'next/dynamic';
 import { notFound } from 'next/navigation';
 import { allPaths, resolvePage, slugToPath } from '../../lib/routes';
 import { SITE_IMAGES } from '../../data/images';
 import { clampDescription, clampTitle } from '../../lib/site';
 import { CategoryView } from '../../views/CategoryView';
-import { GuideView } from '../../views/GuideView';
 import { GuidesHubView } from '../../views/GuidesHubView';
 import { LocationView } from '../../views/LocationView';
-import { ProductView } from '../../views/ProductView';
 import { ProductsIndexView } from '../../views/ProductsIndexView';
-import { TrustView } from '../../views/TrustView';
+
+// These views embed client components (forms, gallery). Loading them lazily keeps each form's script off the pages that don't render it.
+const GuideView = dynamic(() => import('../../views/GuideView').then((m) => m.GuideView));
+const ProductView = dynamic(() => import('../../views/ProductView').then((m) => m.ProductView));
+const TrustView = dynamic(() => import('../../views/TrustView').then((m) => m.TrustView));
 
 export const dynamicParams = false;
 
