@@ -1,5 +1,6 @@
 import { ArrowRight, Check, Clock } from 'lucide-react';
 import { Fragment, type ReactNode } from 'react';
+import { preload } from 'react-dom';
 import { AppLink } from '../components/AppLink';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { LazyGuideLeadForm } from '../components/LazyGuideLeadForm';
@@ -45,13 +46,23 @@ function renderInline(text: string): ReactNode {
 
 const plain = (text: string) => text.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '');
 
+const FIGURE_SIZES = '(min-width: 1024px) 760px, calc(100vw - 5rem)';
+
 function Figure({ image, priority = false }: { image: GuideImage; priority?: boolean }) {
+  if (priority) {
+    preload(image.src, {
+      as: 'image',
+      imageSrcSet: imageSrcSet(image.src, 1600),
+      imageSizes: FIGURE_SIZES,
+      fetchPriority: 'high',
+    });
+  }
   return (
     <figure className="space-y-2">
       <img
         src={image.src}
         srcSet={imageSrcSet(image.src, 1600)}
-        sizes="(min-width: 1024px) 760px, calc(100vw - 5rem)"
+        sizes={FIGURE_SIZES}
         alt={image.alt}
         width={1600}
         height={900}
