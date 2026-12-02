@@ -77,7 +77,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'Can I pick up a container directly from the Houston depot?',
         answer:
-          'Yes. Commercial buyers with a properly rated flatbed trailer and twist-locks can schedule a scheduled yard lift at our Wallisville Road facility.',
+          'Yes. Commercial buyers with a properly rated flatbed trailer and twist-locks can schedule a scheduled yard lift at our Manchester, NH facility, 65 Caron St.',
       },
     ],
   },
