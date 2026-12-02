@@ -1,7 +1,7 @@
 import { ArrowRight, Check, Truck } from 'lucide-react';
 import { AppLink } from '../components/AppLink';
 import { Breadcrumbs } from '../components/Breadcrumbs';
-import { SafeImage } from '../components/SafeImage';
+import { HeroImage } from '../components/HeroImage';
 import { SeoHead } from '../components/SeoHead';
 import { SpecTable } from '../components/SpecTable';
 import { TrustpilotSection } from '../components/TrustpilotSection';
@@ -129,15 +129,9 @@ export function CategoryView({ category }: CategoryViewProps) {
               </div>
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="hidden lg:block lg:col-span-6">
               <div className="h-full min-h-[260px] sm:min-h-[340px] rounded-lg overflow-hidden border border-slate-200 bg-slate-100">
-                <SafeImage
-                  src={category.image}
-                  alt={category.imageAlt}
-                  className="w-full h-full object-cover"
-                  priority
-                  fallbackTitle={category.h1}
-                />
+                <HeroImage src={category.image} alt={category.imageAlt} className="w-full h-full object-cover" />
               </div>
             </div>
           </div>

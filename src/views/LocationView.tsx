@@ -1,7 +1,7 @@
 import { ArrowRight, MapPin, ShieldCheck, Truck } from 'lucide-react';
 import { AppLink } from '../components/AppLink';
 import { Breadcrumbs } from '../components/Breadcrumbs';
-import { SafeImage } from '../components/SafeImage';
+import { HeroImage } from '../components/HeroImage';
 import { SeoHead } from '../components/SeoHead';
 import { SpecTable } from '../components/SpecTable';
 import { SITE_IMAGES } from '../data/images';
@@ -113,15 +113,9 @@ export function LocationView({ location }: LocationViewProps) {
               </div>
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="hidden lg:block lg:col-span-6">
               <div className="h-full min-h-[260px] sm:min-h-[340px] rounded-lg overflow-hidden border border-slate-200 bg-slate-100">
-                <SafeImage
-                  src={SITE_IMAGES.deliveryTiltBed}
-                  alt={`Tilt-bed delivery of a 40ft steel shipping container serving ${location.placeName}`}
-                  className="w-full h-full object-cover"
-                  priority
-                  fallbackTitle={`${location.placeName} Container Dispatch`}
-                />
+                <HeroImage src={SITE_IMAGES.deliveryTiltBed} alt={`Tilt-bed delivery of a 40ft steel shipping container serving ${location.placeName}`} className="w-full h-full object-cover" />
               </div>
             </div>
           </div>

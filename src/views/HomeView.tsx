@@ -1,7 +1,7 @@
 import { ArrowRight, MapPin } from 'lucide-react';
 import { AppLink } from '../components/AppLink';
 import { HomeFeatured, type FeaturedCard, type FilterTab } from '../components/HomeFeatured';
-import { SafeImage } from '../components/SafeImage';
+import { HeroImage } from '../components/HeroImage';
 import { SeoHead } from '../components/SeoHead';
 import { SpecTable } from '../components/SpecTable';
 import { TrustpilotSection } from '../components/TrustpilotSection';
@@ -104,15 +104,9 @@ export function HomeView({ productCount }: { productCount: number }) {
               </div>
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="hidden lg:block lg:col-span-6">
               <div className="h-full min-h-[280px] sm:min-h-[360px] rounded-lg overflow-hidden border border-slate-800 bg-slate-900">
-                <SafeImage
-                  src={SITE_IMAGES.heroYard}
-                  alt="Rows of new one-trip and used steel containers for sale at a shipping container store yard"
-                  className="w-full h-full object-cover"
-                  priority
-                  fallbackTitle="Steelridge Regional Container Supply Yard"
-                />
+                <HeroImage src={SITE_IMAGES.heroYard} alt="Rows of new one-trip and used steel containers for sale at a shipping container store yard" className="w-full h-full object-cover" />
               </div>
             </div>
           </div>

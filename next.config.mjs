@@ -2,8 +2,6 @@
 const nextConfig = {
   trailingSlash: true,
   reactStrictMode: true,
-  // Inline the (small) stylesheet so first paint does not wait on a CSS round trip.
-  experimental: { inlineCss: true },
   async headers() {
     return [
       {
