@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Archivo, JetBrains_Mono, Public_Sans } from 'next/font/google';
 import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
+import { TopBar } from '../components/TopBar';
 import { SITE_NAME, SITE_URL } from '../lib/site';
 import './globals.css';
 
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to main content
         </a>
         <div className="min-h-screen flex flex-col">
+          <TopBar />
           <Header />
           <main id="main" className="flex-1">{children}</main>
           <Footer />

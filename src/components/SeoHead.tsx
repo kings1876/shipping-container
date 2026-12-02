@@ -53,7 +53,15 @@ export function SeoHead({
       name: SITE_NAME,
       url: origin,
       logo: `${origin}/logo.png`,
-      telephone: '+1-800-555-0194',
+      telephone: '+1-240-943-0823',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: '65 Caron St',
+        addressLocality: 'Manchester',
+        addressRegion: 'NH',
+        postalCode: '03103',
+        addressCountry: 'US',
+      },
       areaServed: 'US',
       ...(organization
         ? {

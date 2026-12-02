@@ -107,7 +107,7 @@ export const TRUST_PAGES: TrustPageData[] = [
       {
         heading: 'National Sales & Fabrication Headquarters',
         paragraphs: [
-          'Sales Desk Hours: Monday–Friday 7:00 AM – 6:00 PM CST · Saturday 8:00 AM – 1:00 PM CST. Direct Dispatch Line: (800) 555-0194 · Email: sales@steelridgecontainer.org.',
+          'Sales Desk Hours: Monday–Friday 7:00 AM – 6:00 PM CST · Saturday 8:00 AM – 1:00 PM CST. Direct Dispatch Line: (240) 943-0823 · Address: 65 Caron St, Manchester, NH 03103 · Email: sales@steelridgecontainer.org.',
         ],
       },
     ],

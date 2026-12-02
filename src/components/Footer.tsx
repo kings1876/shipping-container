@@ -2,6 +2,7 @@ import { CATEGORY_PAGES } from '../data/categories';
 import { GUIDE_PAGES } from '../data/guides';
 import { LOCATION_PAGES } from '../data/locations';
 import { TRUST_PAGES } from '../data/trustPages';
+import { CONTACT, CONTACT_ADDRESS } from '../lib/contact';
 import { AppLink } from './AppLink';
 import { Logo } from './Logo';
 
@@ -22,8 +23,9 @@ export function Footer() {
               Direct US sales of new one-trip, used Wind & Watertight, modified steel containers, and engineered container homes. Sales only—no rentals.
             </p>
             <div className="text-xs text-slate-400 space-y-1 font-mono tabular-nums">
-              <div>(800) 555-0194</div>
-              <div>sales@steelridgecontainer.org</div>
+              <div>{CONTACT.phone}</div>
+              <div>{CONTACT.email}</div>
+              <div>{CONTACT_ADDRESS}</div>
             </div>
           </div>
 
