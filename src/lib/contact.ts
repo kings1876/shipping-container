@@ -2,10 +2,10 @@ export const CONTACT = {
   phone: '(240) 943-0823',
   phoneE164: '+12409430823',
   email: 'sales@steelridgecontainer.org',
-  street: '65 Caron St',
-  city: 'Manchester',
-  region: 'NH',
-  postalCode: '03103',
+  street: '1734 Elmview Drive',
+  city: 'Houston',
+  region: 'TX',
+  postalCode: '77080',
   hours: 'Mon – Fri: 7:00 AM – 6:00 PM CST',
 } as const;
 
