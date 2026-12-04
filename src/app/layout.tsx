@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Archivo, JetBrains_Mono, Public_Sans } from 'next/font/google';
+import { Analytics } from '../components/Analytics';
 import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
 import { TopBar } from '../components/TopBar';
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main" className="flex-1">{children}</main>
           <Footer />
         </div>
+        <Analytics />
       </body>
     </html>
   );
