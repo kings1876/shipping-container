@@ -84,6 +84,7 @@ Updated 2026-12-01. Each guide has exactly one main keyword and two supporting k
 /guides/shipping-container-delivery-and-site-prep/ | shipping container delivery and site prep (260 / 6) | shipping container delivery (480 / 2), how to level a shipping container (140 / 5)
 /guides/shipping-container-permits-by-state/ | shipping container permits by state (480 / 14) | permit for shipping container home (320 / 0), shipping container permit (110 / 0)
 /guides/shipping-container-grades-explained/ | shipping container grades explained (390 / 8) | csc plate (140 / 6), iso container (1,600 / 13)
+/guides/20-foot-shipping-container-for-sale/ | 20 foot shipping container for sale (4,400 / 1) | 20ft shipping container for sale (4,400 / 10), 20 ft container (3,600 / 19)
 
 ## 6. Trust & conversion pages
 /get-a-quote/ | Quote form (noindex not needed; internal link target)
