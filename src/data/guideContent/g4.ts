@@ -297,6 +297,6 @@ export const GUIDES_GROUP_4: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/used-shipping-containers-for-sale/', '/new-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/one-trip-vs-used-shipping-containers/', '/guides/buying-a-used-shipping-container-checklist/'],
+    relatedGuides: ['/guides/one-trip-vs-used-shipping-containers/', '/guides/buying-a-used-shipping-container-checklist/', '/guides/20-foot-shipping-container-for-sale/'],
   },
 ];

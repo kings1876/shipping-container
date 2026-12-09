@@ -458,6 +458,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/40ft-shipping-containers-for-sale/',
     ],
     relatedGuides: [
+      '/guides/20-foot-shipping-container-for-sale/',
       '/guides/shipping-container-sizes/',
       '/guides/buying-a-used-shipping-container-checklist/',
       '/guides/shipping-container-delivery-and-site-prep/',
