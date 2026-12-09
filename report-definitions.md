@@ -6,3 +6,5 @@ Created 2026-12-01. Cadence: on demand, after any guide is written, published or
 - Columns: primary keyword, 2 supporting keywords (volume, KD from keyword-research.csv), published/updated date, word count (Article schema wordCount on the live page), images, lead elements, SEO checklist score.
 - Traffic and leads: n/a unless sourced from Search Console (clicks) or the lead inbox (quote enquiries). Never estimated.
 - Output: chat summary (three findings max) + guides-report-<date>.xlsx.
+
+Run log: 2026-12-09, new post /guides/20-foot-shipping-container-for-sale/ (primary "20 foot shipping container for sale" 4,400 / KD 1; supporting "20ft shipping container for sale" 4,400 / KD 10 and "20 ft container" 3,600 / KD 19). Workbook: guides-report-2026-12-09.xlsx (14 posts, new "New post checklist" tab, 23/23 checks). The SEO score for the new post comes from a check script run against the built page (title/meta limits, H1, keyword placement, words, schema, links, images, CTAs).
