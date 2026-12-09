@@ -14,7 +14,20 @@ export const US_STATES: Record<string, string> = {
 };
 
 export const DELIVERY_RATES: Record<string, number> = {
-  // TX: 0,
+  // Origin
+  TX: 0,
+  // Neighboring states
+  LA: 150, AR: 200, OK: 180, NM: 350,
+  // South and Southeast
+  MS: 250, AL: 280, GA: 350, FL: 400, SC: 380, NC: 420, VA: 450, WV: 500, KY: 400, TN: 300, MO: 350,
+  // Midwest
+  IA: 450, MN: 550, WI: 600, IL: 500, IN: 520, OH: 550, MI: 600, NE: 400, KS: 350, SD: 650, ND: 700,
+  // Northeast and Mid-Atlantic
+  PA: 650, NY: 750, NJ: 700, DE: 680, MD: 600,
+  // New England
+  MA: 800, RI: 820, CT: 780, NH: 850, VT: 880, ME: 900,
+  // West and Mountain (Nevada is not priced yet, so it stays quote-only)
+  CA: 1200, OR: 1100, WA: 1150, AZ: 600, UT: 800, CO: 650, ID: 900, MT: 950, WY: 850,
 };
 
 export const deliveryStates = () => Object.keys(DELIVERY_RATES).filter((c) => c in US_STATES);
