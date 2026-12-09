@@ -107,7 +107,7 @@ export const TRUST_PAGES: TrustPageData[] = [
       {
         heading: 'National Sales & Fabrication Headquarters',
         paragraphs: [
-          'Sales Desk Hours: Monday–Friday 7:00 AM – 6:00 PM CST · Saturday 8:00 AM – 1:00 PM CST. Direct Dispatch Line: (240) 943-0823 · Address: 1734 Elmview Drive, Houston, TX 77080 · Email: sales@steelridgecontainer.org.',
+          'Sales Desk Hours: Monday–Friday 7:00 AM – 6:00 PM Central Time · Saturday 8:00 AM – 1:00 PM Central Time. Direct Dispatch Line: (240) 943-0823 · Address: 1734 Elmview Drive, Houston, TX 77080 · Email: sales@steelridgecontainer.org.',
         ],
       },
     ],

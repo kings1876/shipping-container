@@ -6,7 +6,7 @@ export const CONTACT = {
   city: 'Houston',
   region: 'TX',
   postalCode: '77080',
-  hours: 'Mon – Fri: 7:00 AM – 6:00 PM CST',
+  hours: 'Mon – Fri 7:00 AM – 6:00 PM · Sat 8:00 AM – 1:00 PM CT',
 } as const;
 
 export const CONTACT_ADDRESS = `${CONTACT.street}, ${CONTACT.city}, ${CONTACT.region} ${CONTACT.postalCode}, USA`;
