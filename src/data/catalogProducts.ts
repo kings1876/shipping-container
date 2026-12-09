@@ -1,8 +1,8 @@
 import { ProductPageData } from '../types/seo';
 
 // Catalog products imported from the supplier catalog (Atlas Container Supply).
-// Descriptions are written in our own words from the listed features. Prices are the supplier's listed prices:
-// confirm before launch. Rows with a kw have their own researched primary keyword (US volume >= 110, KD < 25,
+// Descriptions are written in our own words from the listed features. Prices confirmed by the owner 2026-12-09 (previously the supplier's listed prices):
+// confirmed. Rows with a kw have their own researched primary keyword (US volume >= 110, KD < 25,
 // transactional or commercial) and are indexable; rows without one stay noindex and out of the sitemap.
 
 interface CatalogRow {

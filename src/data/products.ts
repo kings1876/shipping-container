@@ -4,7 +4,7 @@ import { SITE_IMAGES } from './images';
 import { SizeKey, specRow } from './sizes';
 
 // Product pages target a distinct keyword each (US volume >= 110, KD < 25).
-// Prices are starting-price placeholders: confirm against current supplier quotes before launch.
+// Prices confirmed by the owner 2026-12-09.
 
 type ConditionKey = 'new' | 'wwt' | 'cw' | 'mod';
 

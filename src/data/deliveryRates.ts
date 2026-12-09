@@ -26,8 +26,8 @@ export const DELIVERY_RATES: Record<string, number> = {
   PA: 650, NY: 750, NJ: 700, DE: 680, MD: 600,
   // New England
   MA: 800, RI: 820, CT: 780, NH: 850, VT: 880, ME: 900,
-  // West and Mountain (Nevada is not priced yet, so it stays quote-only)
-  CA: 1200, OR: 1100, WA: 1150, AZ: 600, UT: 800, CO: 650, ID: 900, MT: 950, WY: 850,
+  // West and Mountain
+  CA: 1200, NV: 1000, OR: 1100, WA: 1150, AZ: 600, UT: 800, CO: 650, ID: 900, MT: 950, WY: 850,
 };
 
 export const deliveryStates = () => Object.keys(DELIVERY_RATES).filter((c) => c in US_STATES);
