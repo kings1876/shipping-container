@@ -77,7 +77,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'Can I pick up a container directly from our Houston facility?',
         answer:
-          'Yes. Commercial buyers with a properly rated flatbed trailer and twist-locks can schedule a scheduled yard lift at our Houston, TX facility, 1734 Elmview Drive.',
+          'Yes. Commercial buyers with a properly rated flatbed trailer and twist-locks can schedule a yard lift at our Houston, TX facility, 1734 Elmview Drive. Visits and pickups are by appointment during sales desk hours (Mon–Fri 7 AM–6 PM, Sat 8 AM–1 PM Central).',
       },
     ],
   },
