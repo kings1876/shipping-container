@@ -103,7 +103,7 @@ function DataTable({ table }: { table: GuideComparisonTable }) {
               <tr key={idx} className="hover:bg-slate-50/70">
                 {row.map((cell, cIdx) => (
                   <td key={cIdx} className={`py-3 px-4 ${cIdx === 0 ? 'font-semibold text-slate-900' : 'text-slate-700'}`}>
-                    {cell}
+                    {renderInline(cell)}
                   </td>
                 ))}
               </tr>
