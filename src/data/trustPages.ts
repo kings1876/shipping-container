@@ -184,24 +184,62 @@ export const TRUST_PAGES: TrustPageData[] = [
   {
     path: '/shipping-returns/',
     navLabel: 'Shipping & Returns',
-    h1: 'Shipping, Inspection & Return Policy',
+    h1: 'Shipping, Returns & Warranty Policy',
     title: 'Shipping & Returns Policy | Steelridge Containers', // 50 chars
     metaDescription:
-      'Understand delivery inspection rights, our 5-year Wind & Watertight structural leak warranty, and cancellation rules prior to dispatch.', // 134 chars
+      'Delivery inspection, cancellation, return and restocking terms, refunds and warranty claims for Steelridge Containers shipping container sales.', // 143 chars
     kicker: 'Delivery Guarantee',
     summary:
-      'Every standard used and one-trip container is backed by our on-site offload inspection protocol and multi-year structural dry guarantee.',
+      'Every standard used and one-trip container is backed by our on-site offload inspection and a structural weather-tightness warranty. The terms below explain cancellations, returns, refunds and warranty claims.',
     sections: [
       {
         heading: 'On-Site Delivery Inspection & Refusal Right',
         paragraphs: [
           'You have the right to step inside and inspect your container upon arrival before signing the delivery receipt. If a unit arrives with unapproved roof leaks or structural frame damage, notify dispatch immediately for an immediate yard replacement at zero re-delivery fee.',
+          'Report any transit damage not noted on the delivery receipt within 48 hours of delivery, with photos and your order number.',
+        ],
+      },
+      {
+        heading: 'Cancellation Policy',
+        paragraphs: [],
+        bullets: [
+          'Standard containers: an order may be cancelled without penalty before dispatch. Once the tilt-bed truck is en route, a $250 cancellation fee applies.',
+          'Custom home modules (built to order): cancellation is allowed within 72 hours of final design approval. After fabrication begins, deposits are non-refundable.',
+        ],
+      },
+      {
+        heading: 'Returns & Restocking Fees',
+        paragraphs: [],
+        bullets: [
+          'Standard containers are sold as inspected. Returns for change of mind are not accepted unless pre-approved by us in writing. If approved, a 20% restocking fee applies, plus customer-paid return freight.',
+          'Modified units and container homes are non-returnable once fabrication starts. Defects are covered under the warranty below.',
+        ],
+      },
+      {
+        heading: 'Return Shipping',
+        paragraphs: [],
+        bullets: [
+          'Defective or damaged items: Steelridge Containers pays return freight.',
+          'Change-of-mind returns we have approved: the customer pays return freight. Freight for a 40ft container can exceed $1,500.',
+        ],
+      },
+      {
+        heading: 'Refunds',
+        paragraphs: [
+          'Refunds are issued within 10 business days of return approval. Refunds exclude the original delivery charge unless the error was ours.',
         ],
       },
       {
         heading: '5-Year Structural Wind & Watertight Warranty',
         paragraphs: [
           'All Wind & Watertight used containers carry a 5-year structural weather-tightness warranty against roof and wall corrosion leaks; One-Trip new units carry a 10-year structural warranty.',
+          'Modified units are also covered for structural welds, weatherproofing (roof and seals) and workmanship defects.',
+        ],
+      },
+      {
+        heading: 'How to Make a Claim',
+        paragraphs: [
+          'Email photos or video and your order number to sales@steelridgecontainer.org. Report delivery damage and workmanship defects within 30 days of delivery. Warranty claims for weather-tightness can be made at any time during the warranty term. We respond within 48 hours and will offer a repair, replacement or credit.',
         ],
       },
     ],
