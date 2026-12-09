@@ -49,7 +49,7 @@ export async function POST(request: Request) {
     ['Quantity', String(qty)],
     ['Unit price', usd(unit)],
     ['Delivery', delivery === 0 ? 'Free' : usd(delivery)],
-    ['Order total', usd(total)],
+    ['Order total (before sales tax)', usd(total)],
     ['Delivery address', `${street}, ${city}, ${state} ${zip}`],
     ['Payment', 'Awaiting payment: send payment details'],
   ];
@@ -79,10 +79,10 @@ export async function POST(request: Request) {
       to: email,
       replyTo: SALES_EMAIL,
       subject: `Your ${SITE_NAME} order ${id}`,
-      text: `Hi ${name.split(' ')[0]},\n\nThanks for your order ${id}, total ${usd(total)}. We accept ${methods}. We will email you the payment details within one business day. Your order is confirmed once payment is received, and we will then schedule delivery.\n\n${text}`,
+      text: `Hi ${name.split(' ')[0]},\n\nThanks for your order ${id}, total ${usd(total)} before sales tax. We accept ${methods}. We will email you the payment details within one business day, including any sales tax for your delivery ZIP code. Your order is confirmed once payment is received, and we will then schedule delivery.\n\n${text}`,
       html: emailShell(
         'Order received',
-        `<p>Hi ${esc(name.split(' ')[0])},</p><p>Thanks for your order <b>${esc(id)}</b>, total <b>${esc(usd(total))}</b>.</p><p>We accept ${esc(methods)}. We will email you the payment details within one business day. Your order is confirmed once payment is received, and we will then schedule delivery.</p><table cellpadding="4" style="font-size:13px;color:#334155">${rows}</table>`,
+        `<p>Hi ${esc(name.split(' ')[0])},</p><p>Thanks for your order <b>${esc(id)}</b>, total <b>${esc(usd(total))}</b> before sales tax.</p><p>We accept ${esc(methods)}. We will email you the payment details within one business day, including any sales tax for your delivery ZIP code. Your order is confirmed once payment is received, and we will then schedule delivery.</p><table cellpadding="4" style="font-size:13px;color:#334155">${rows}</table>`,
       ),
     });
   } catch {
