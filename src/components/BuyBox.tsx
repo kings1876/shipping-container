@@ -141,7 +141,7 @@ export function BuyBox({ slug, price, rates, stateNames, methods }: BuyBoxProps)
       </button>
       <p className="text-xs text-slate-500">
         Payment methods: {methods.join(', ')}. You pay after ordering: we email the payment details within one business day, and
-        delivery is scheduled once payment is received. Sales tax, if any, is confirmed by our team.
+        delivery is scheduled once payment is received. Prices exclude sales tax, which is calculated from your delivery ZIP code and added to the payment details.
       </p>
       {error && <p className="text-xs text-red-700">{error}</p>}
     </form>

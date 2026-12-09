@@ -206,6 +206,17 @@ export const TRUST_PAGES: TrustPageData[] = [
         ],
       },
       {
+        heading: 'Sales Tax Policy',
+        paragraphs: [
+          'Prices shown on the site do not include sales tax. Tax is calculated from your delivery ZIP code and added to the payment details we email you after you place your order.',
+        ],
+        bullets: [
+          'Texas residents: 6.25% state sales tax plus local district taxes (these vary by county and city) are added to your order.',
+          'Out-of-state customers: sales tax is collected based on the delivery address state rate. If you provide a valid resale certificate, you may be exempt from sales tax.',
+          'Modified homes and custom units: subject to sales tax unless exempt under specific local regulations for residential property.',
+        ],
+      },
+      {
         heading: 'Cancellation Policy',
         paragraphs: [],
         bullets: [
