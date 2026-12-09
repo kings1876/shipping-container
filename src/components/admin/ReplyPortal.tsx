@@ -26,7 +26,7 @@ function replyTemplate(l: StoredLead) {
   const first = l.name.split(' ')[0] || 'there';
   const unit = l.fields.find(([k]) => k === 'Unit')?.[1];
   const zip = l.fields.find(([k]) => k === 'Delivery ZIP')?.[1];
-  const subject = l.kind === 'quote' ? `Your quote${unit ? ` for ${unit}` : ''} (${l.id})` : `Re: your message to Steelridge Containers (${l.id})`;
+  const subject = l.kind === 'quote' ? `Your quote${unit ? ` for ${unit}` : ''} (${l.id})` : l.kind === 'order' ? `Your Steelridge Containers order (${l.id})` : `Re: your message to Steelridge Containers (${l.id})`;
   const body =
     l.kind === 'quote'
       ? `Hi ${first},\n\nThanks for your quote request${unit ? ` for the ${unit}` : ''}${zip ? ` delivered to ZIP ${zip}` : ''}.\n\nUnit price: $\nDelivery: $\nTotal: $\nAvailability: \n\nReply to this email or call us to go ahead and we will confirm the delivery date.\n\nBest regards,\nSteelridge Containers Sales`
@@ -199,7 +199,7 @@ export function ReplyPortal() {
                   <span className="font-semibold text-slate-900">{l.name || l.email}</span>
                   <span className={`rounded px-2 py-0.5 text-xs font-medium ${l.status === 'new' ? 'bg-orange-100 text-orange-900' : 'bg-green-100 text-green-900'}`}>{l.status === 'new' ? 'New' : 'Replied'}</span>
                 </div>
-                <div className="mt-1 text-xs text-slate-500">{l.kind === 'quote' ? 'Quote' : 'Message'} · {l.id} · {new Date(l.createdAt).toLocaleString()}</div>
+                <div className="mt-1 text-xs text-slate-500">{l.kind === 'quote' ? 'Quote' : l.kind === 'order' ? 'Paid order' : 'Message'} · {l.id} · {new Date(l.createdAt).toLocaleString()}</div>
                 <div className="mt-1 truncate text-sm text-slate-600">{l.fields.find(([k]) => k === 'Unit' || k === 'Message')?.[1]}</div>
               </button>
             </li>

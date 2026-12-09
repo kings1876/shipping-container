@@ -8,6 +8,8 @@ interface ProductOfferSchemaInput {
   highPrice?: number;
   image?: string;
   images?: string[];
+  sku?: string;
+  condition?: string;
 }
 
 interface SeoHeadProps {
@@ -97,6 +99,7 @@ export function SeoHead({
       name: productSchema.name,
       description: productSchema.description,
       brand: { '@type': 'Brand', name: SITE_NAME },
+      sku: productSchema.sku,
       image: productSchema.images?.length
         ? productSchema.images.map((src) => `${origin}${src}`)
         : productSchema.image
@@ -109,6 +112,7 @@ export function SeoHead({
         price: productSchema.highPrice ? undefined : productSchema.lowPrice,
         highPrice: productSchema.highPrice,
         availability: 'https://schema.org/InStock',
+        itemCondition: productSchema.condition,
         url: canonicalUrl,
         seller: { '@type': 'Organization', name: SITE_NAME },
       },

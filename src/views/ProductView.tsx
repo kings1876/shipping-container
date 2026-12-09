@@ -4,7 +4,9 @@ import { Breadcrumbs } from '../components/Breadcrumbs';
 import { ProductCard } from '../components/ProductCard';
 import { ProductGallery } from '../components/ProductGallery';
 import { SeoHead } from '../components/SeoHead';
+import { BuyBox } from '../components/BuyBox';
 import { SpecTable } from '../components/SpecTable';
+import { DELIVERY_RATES, US_STATES } from '../data/deliveryRates';
 import { CATEGORY_BY_PATH } from '../data/categories';
 import { PRODUCT_BY_SLUG } from '../data/products';
 import { ProductPageData } from '../types/seo';
@@ -32,6 +34,8 @@ export function ProductView({ product }: { product: ProductPageData }) {
           lowPrice: product.priceFrom,
           image: product.image,
           images: [product.image, ...(product.gallery ?? [])],
+          sku: product.slug,
+          condition: /used/i.test(product.condition) ? 'https://schema.org/UsedCondition' : 'https://schema.org/NewCondition',
         }}
         faqs={product.faqs}
       />
@@ -52,6 +56,9 @@ export function ProductView({ product }: { product: ProductPageData }) {
                 <span className="text-xs text-slate-500">Depot price · Outright purchase · No rental</span>
               </div>
               <p className="mt-4 text-base text-slate-600 leading-relaxed">{product.summary}</p>
+              {process.env.NEXT_PUBLIC_CHECKOUT_ENABLED === 'true' && !product.noindex && Object.keys(DELIVERY_RATES).length > 0 && (
+                <BuyBox slug={product.slug} price={product.priceFrom} rates={DELIVERY_RATES} stateNames={US_STATES} />
+              )}
               <div className="mt-7 flex flex-wrap items-center gap-4">
                 <AppLink
                   to="/get-a-quote/"

@@ -18,7 +18,7 @@ export type LeadReply = { subject: string; body: string; sentAt: string };
 
 export type StoredLead = {
   id: string;
-  kind: 'quote' | 'contact';
+  kind: 'quote' | 'contact' | 'order';
   name: string;
   email: string;
   phone: string;
