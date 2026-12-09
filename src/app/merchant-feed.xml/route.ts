@@ -5,7 +5,15 @@ export const dynamic = 'force-static';
 
 /** Feed text must not carry prices or sales calls; the price lives in g:price. */
 const clean = (t: string) =>
-  t.replace(/s*Get a quote.?/gi, '').replace(/s*from $[d,]+[.,]?/gi, '').replace(/s{2,}/g, ' ').trim();
+  t
+    .replace(/\s*(?:from|starts at|starting at|starting from|for)\s+\$[\d,]+(?:\.\d{2})?/gi, '')
+    .replace(/\s*\$[\d,]+(?:\.\d{2})?/g, '')
+    .replace(/\s*Get a (?:delivered )?quote\.?/gi, '')
+    .replace(/\s+([.,?])/g, '$1')
+    .replace(/,\s*\./g, '.')
+    .replace(/([.?!])\s*\./g, '$1')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
