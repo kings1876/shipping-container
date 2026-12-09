@@ -1,4 +1,5 @@
 import { PRODUCT_PAGES } from '../../data/products';
+import { BUILD_DAYS, isBuiltToOrder } from '../../lib/leadTime';
 import { SITE_NAME, SITE_URL } from '../../lib/site';
 
 export const dynamic = 'force-static';
@@ -36,7 +37,9 @@ export function GET() {
       .join('')}
 <g:availability>in_stock</g:availability>
 <g:price>${p.priceFrom.toFixed(2)} USD</g:price>
-<g:condition>${used ? 'used' : 'new'}</g:condition>
+<g:condition>${used ? 'used' : 'new'}</g:condition>${isBuiltToOrder(p) ? `
+<g:min_handling_time>${BUILD_DAYS.min}</g:min_handling_time>
+<g:max_handling_time>${BUILD_DAYS.max}</g:max_handling_time>` : ''}
 <g:brand>${esc(SITE_NAME)}</g:brand>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>${esc(p.categoryPath.replace(/\//g, ' ').trim())}</g:product_type>

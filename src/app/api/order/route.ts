@@ -4,6 +4,7 @@ import { SALES_EMAIL, emailShell, esc, mailConfig, sendMail } from '../../../lib
 import { saveLead } from '../../../lib/leadStore';
 import { checkoutEnabled, priceOrder } from '../../../lib/checkout';
 import { PAYMENT_METHODS } from '../../../lib/payments';
+import { buildTimeNote, isBuiltToOrder } from '../../../lib/leadTime';
 import { US_STATES } from '../../../data/deliveryRates';
 
 export const runtime = 'nodejs';
@@ -52,6 +53,7 @@ export async function POST(request: Request) {
     ['Delivery address', `${street}, ${city}, ${state} ${zip}`],
     ['Payment', 'Awaiting payment: send payment details'],
   ];
+  if (isBuiltToOrder(product)) fields.push(['Lead time', buildTimeNote]);
 
   const stored = await saveLead({ id, kind: 'order', name, email, phone, fields, status: 'new', createdAt: new Date().toISOString(), replies: [] });
   const cfg = mailConfig();
