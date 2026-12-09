@@ -13,8 +13,8 @@ export default function OrderSuccessPage() {
       <div className="max-w-2xl mx-auto px-4 sm:px-6 py-16 text-center">
         <h1 className="text-3xl font-bold text-slate-900">Thank you, your order is received</h1>
         <p className="mt-4 text-slate-600 leading-relaxed">
-          Your payment went through and a confirmation email is on its way. Our sales team will contact you to confirm
-          the delivery address and schedule your delivery.
+          A confirmation email is on its way. We will email you the payment details within one business day. Your order is
+          confirmed once payment is received, and we will then schedule delivery.
         </p>
         <p className="mt-4 text-sm text-slate-600">
           Questions? Call {CONTACT.phone} or email{' '}

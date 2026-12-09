@@ -9,6 +9,7 @@ import { SpecTable } from '../components/SpecTable';
 import { DELIVERY_RATES, US_STATES } from '../data/deliveryRates';
 import { CATEGORY_BY_PATH } from '../data/categories';
 import { PRODUCT_BY_SLUG } from '../data/products';
+import { PAYMENT_METHODS } from '../lib/payments';
 import { ProductPageData } from '../types/seo';
 
 export function ProductView({ product }: { product: ProductPageData }) {
@@ -57,7 +58,7 @@ export function ProductView({ product }: { product: ProductPageData }) {
               </div>
               <p className="mt-4 text-base text-slate-600 leading-relaxed">{product.summary}</p>
               {process.env.NEXT_PUBLIC_CHECKOUT_ENABLED === 'true' && !product.noindex && Object.keys(DELIVERY_RATES).length > 0 && (
-                <BuyBox slug={product.slug} price={product.priceFrom} rates={DELIVERY_RATES} stateNames={US_STATES} />
+                <BuyBox slug={product.slug} price={product.priceFrom} rates={DELIVERY_RATES} stateNames={US_STATES} methods={PAYMENT_METHODS} />
               )}
               <div className="mt-7 flex flex-wrap items-center gap-4">
                 <AppLink

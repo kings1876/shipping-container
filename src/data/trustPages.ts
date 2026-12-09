@@ -200,6 +200,12 @@ export const TRUST_PAGES: TrustPageData[] = [
         ],
       },
       {
+        heading: 'Payment Methods',
+        paragraphs: [
+          'We accept bank wire / ACH, Zelle and cryptocurrency. After you place an order we email you the payment details within one business day. Your order is confirmed once payment is received, and we then schedule delivery. We never ask for payment details by phone or text, and we only send them from sales@steelridgecontainer.org.',
+        ],
+      },
+      {
         heading: 'Cancellation Policy',
         paragraphs: [],
         bullets: [

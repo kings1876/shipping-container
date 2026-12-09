@@ -30,7 +30,9 @@ function replyTemplate(l: StoredLead) {
   const body =
     l.kind === 'quote'
       ? `Hi ${first},\n\nThanks for your quote request${unit ? ` for the ${unit}` : ''}${zip ? ` delivered to ZIP ${zip}` : ''}.\n\nUnit price: $\nDelivery: $\nTotal: $\nAvailability: \n\nReply to this email or call us to go ahead and we will confirm the delivery date.\n\nBest regards,\nSteelridge Containers Sales`
-      : `Hi ${first},\n\nThanks for getting in touch.\n\n\n\nBest regards,\nSteelridge Containers Sales`;
+      : l.kind === 'order'
+        ? `Hi ${first},\n\nThank you for your order ${l.id}. Please pay the order total using ONE of these methods:\n\nBank wire / ACH:\n  Bank: \n  Account name: \n  Account number: \n  Routing number: \n\nZelle: \n\nCrypto (network and wallet address): \n\nUse ${l.id} as the payment reference and reply once you have paid. We confirm your order when payment is received and then schedule delivery.\n\nBest regards,\nSteelridge Containers Sales`
+        : `Hi ${first},\n\nThanks for getting in touch.\n\n\n\nBest regards,\nSteelridge Containers Sales`;
   return { subject, body };
 }
 
