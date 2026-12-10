@@ -8,3 +8,5 @@ Created 2026-12-01. Cadence: on demand, after any guide is written, published or
 - Output: chat summary (three findings max) + guides-report-<date>.xlsx.
 
 Run log: 2026-12-09, new post /guides/20-foot-shipping-container-for-sale/ (primary "20 foot shipping container for sale" 4,400 / KD 1; supporting "20ft shipping container for sale" 4,400 / KD 10 and "20 ft container" 3,600 / KD 19). Workbook: guides-report-2026-12-09.xlsx (14 posts, new "New post checklist" tab, 23/23 checks). The SEO score for the new post comes from a check script run against the built page (title/meta limits, H1, keyword placement, words, schema, links, images, CTAs).
+
+Run log: 2026-12-10, new post /guides/40-foot-shipping-container-for-sale/ (primary "40ft shipping container for sale" 1,900 / KD 8; supporting "40 foot shipping container for sale" 1,900 / KD 10 and "40 ft container" 1,900 / KD 8). Workbook: guides-report-2026-12-10.xlsx (15 posts, checklist tab for both new posts, 22/23 automated checks plus the lead form confirmed in a browser).
