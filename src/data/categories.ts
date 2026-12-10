@@ -548,6 +548,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/shipping-container-ramps/',
     ],
     relatedGuides: [
+      '/guides/40-foot-shipping-container-for-sale/',
       '/guides/shipping-container-sizes/',
       '/guides/shipping-container-delivery-and-site-prep/',
       '/guides/shipping-container-cost/',
@@ -635,6 +636,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/modified-shipping-containers/',
     ],
     relatedGuides: [
+      '/guides/40-foot-shipping-container-for-sale/',
       '/guides/shipping-container-sizes/',
       '/guides/how-to-build-a-shipping-container-home/',
       '/guides/shipping-container-home-foundations/',

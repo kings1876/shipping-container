@@ -133,7 +133,7 @@ export const GUIDES_GROUP_1: GuidePageData[] = [
       '/40ft-high-cube-shipping-containers-for-sale/',
       '/10ft-shipping-containers-for-sale/',
     ],
-    relatedGuides: ['/guides/shipping-container-cost/', '/guides/20-foot-shipping-container-for-sale/', '/guides/shipping-container-delivery-and-site-prep/'],
+    relatedGuides: ['/guides/shipping-container-cost/', '/guides/20-foot-shipping-container-for-sale/', '/guides/40-foot-shipping-container-for-sale/', '/guides/shipping-container-delivery-and-site-prep/'],
   },
 
   // ------------------------------------------------------------------ 2. COST

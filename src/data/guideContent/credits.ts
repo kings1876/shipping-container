@@ -36,5 +36,8 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "shipping-container-grades-explained-2": "Julia Taubitz / Unsplash",
   "20-foot-shipping-container-for-sale-hero": "Abdelhamid Azoui / Unsplash",
   "20-foot-shipping-container-for-sale-1": "Daniel von Appen / Unsplash",
-  "20-foot-shipping-container-for-sale-2": "markusspiske / Pixabay"
+  "20-foot-shipping-container-for-sale-2": "markusspiske / Pixabay",
+  "40-foot-shipping-container-for-sale-hero": "Parsoa Khorsand / Unsplash",
+  "40-foot-shipping-container-for-sale-1": "Abhinav Kumar / Unsplash",
+  "40-foot-shipping-container-for-sale-2": "Oliver Flöricke / Unsplash"
 };

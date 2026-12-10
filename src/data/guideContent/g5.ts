@@ -159,6 +159,6 @@ export const GUIDES_GROUP_5: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/20ft-shipping-containers-for-sale/', '/used-shipping-containers-for-sale/', '/new-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/shipping-container-sizes/', '/guides/shipping-container-grades-explained/', '/guides/shipping-container-delivery-and-site-prep/'],
+    relatedGuides: ['/guides/40-foot-shipping-container-for-sale/', '/guides/shipping-container-sizes/', '/guides/shipping-container-grades-explained/'],
   },
 ];
