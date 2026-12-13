@@ -114,6 +114,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/40ft-high-cube-shipping-containers-for-sale/',
     ],
     relatedGuides: [
+      '/guides/how-much-is-a-shipping-container-to-buy/',
       '/guides/shipping-container-sizes/',
       '/guides/shipping-container-cost/',
       '/guides/shipping-container-grades-explained/',
@@ -222,6 +223,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/conex-boxes-for-sale/',
     ],
     relatedGuides: [
+      '/guides/second-hand-shipping-containers-for-sale/',
       '/guides/buying-a-used-shipping-container-checklist/',
       '/guides/one-trip-vs-used-shipping-containers/',
       '/guides/shipping-container-grades-explained/',
@@ -340,6 +342,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/modified-shipping-containers/',
     ],
     relatedGuides: [
+      '/guides/how-much-is-a-shipping-container-to-buy/',
       '/guides/one-trip-vs-used-shipping-containers/',
       '/guides/shipping-container-cost/',
       '/guides/shipping-container-delivery-and-site-prep/',

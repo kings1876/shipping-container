@@ -39,5 +39,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "20-foot-shipping-container-for-sale-2": "markusspiske / Pixabay",
   "40-foot-shipping-container-for-sale-hero": "Parsoa Khorsand / Unsplash",
   "40-foot-shipping-container-for-sale-1": "Abhinav Kumar / Unsplash",
-  "40-foot-shipping-container-for-sale-2": "Oliver Flöricke / Unsplash"
+  "40-foot-shipping-container-for-sale-2": "Oliver Flöricke / Unsplash",
+  "second-hand-shipping-containers-for-sale-hero": "Boba Jovanovic / Unsplash",
+  "second-hand-shipping-containers-for-sale-1": "Julian Hochgesang / Unsplash",
+  "second-hand-shipping-containers-for-sale-2": "Hoseung Han / Unsplash",
+  "how-much-is-a-shipping-container-to-buy-hero": "Timo Strüker / Unsplash",
+  "how-much-is-a-shipping-container-to-buy-1": "PortCalls Asia / Unsplash",
+  "how-much-is-a-shipping-container-to-buy-2": "Bernd Dittrich / Unsplash"
 };

@@ -283,7 +283,7 @@ export const GUIDES_GROUP_1: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/shipping-containers-for-sale/', '/used-shipping-containers-for-sale/', '/new-shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/shipping-container-sizes/', '/guides/one-trip-vs-used-shipping-containers/'],
+    relatedGuides: ['/guides/shipping-container-sizes/', '/guides/one-trip-vs-used-shipping-containers/', '/guides/how-much-is-a-shipping-container-to-buy/', '/guides/second-hand-shipping-containers-for-sale/'],
   },
 
   // ------------------------------------------------------------------ 3. HOME COST

@@ -397,7 +397,7 @@ export const GUIDES_GROUP_3: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/new-shipping-containers-for-sale/', '/used-shipping-containers-for-sale/', '/20ft-shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/shipping-container-grades-explained/', '/guides/shipping-container-cost/'],
+    relatedGuides: ['/guides/shipping-container-grades-explained/', '/guides/shipping-container-cost/', '/guides/second-hand-shipping-containers-for-sale/'],
   },
 
   // ------------------------------------------------------------------ 11. DELIVERY
