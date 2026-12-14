@@ -639,6 +639,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/modified-shipping-containers/',
     ],
     relatedGuides: [
+      '/guides/40ft-high-cube-shipping-container/',
       '/guides/40-foot-shipping-container-for-sale/',
       '/guides/shipping-container-sizes/',
       '/guides/how-to-build-a-shipping-container-home/',
@@ -718,6 +719,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/modified-shipping-containers/',
     ],
     relatedGuides: [
+      '/guides/10-foot-shipping-container-for-sale/',
       '/guides/shipping-container-sizes/',
       '/guides/shipping-container-permits-by-state/',
       '/guides/shipping-container-delivery-and-site-prep/',
