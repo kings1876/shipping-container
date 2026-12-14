@@ -4,9 +4,17 @@ import { Breadcrumbs } from '../components/Breadcrumbs';
 import { HeroImage } from '../components/HeroImage';
 import { SeoHead } from '../components/SeoHead';
 import { SpecTable } from '../components/SpecTable';
+import { DELIVERY_RATES } from '../data/deliveryRates';
 import { SITE_IMAGES } from '../data/images';
 import { LOCATION_PAGES } from '../data/locations';
 import { ContainerSpecRow, LocationPageData } from '../types/seo';
+
+/** Delivery price per container for the page's state, from the same table the order form uses. */
+const deliveryText = (stateCode: string) => {
+  const rate = DELIVERY_RATES[stateCode];
+  if (rate === undefined) return 'delivery quoted per address';
+  return rate === 0 ? 'free delivery' : `delivery $${rate.toLocaleString('en-US')}`;
+};
 
 interface LocationViewProps {
   location: LocationPageData;
@@ -92,7 +100,9 @@ export function LocationView({ location }: LocationViewProps) {
                 <span className="text-2xl font-bold font-mono tabular-nums text-orange-700">
                   from ${location.priceFrom20ftUsed.toLocaleString()}
                 </span>
-                <span className="text-xs text-slate-500">Houston yard pricing · {location.deliveryDays}</span>
+                <span className="text-xs text-slate-500">
+                  Container price · {deliveryText(location.stateCode)} · {location.deliveryDays}
+                </span>
               </div>
               <p className="mt-4 text-base text-slate-600 leading-relaxed">{location.localSummary}</p>
 

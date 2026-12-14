@@ -834,7 +834,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
     summary:
       'Originating from US military Container Express (CONEX) steel boxes, modern ISO Conex containers give general contractors, utilities, and industrial plants an impenetrable steel vault directly at ground level.',
     overviewParagraphs: [
-      'Whether your crew calls them Conex boxes, sea cans, or milvans, our commercial-grade steel containers resist break-ins, jobsite impacts, and severe weather far better than light-gauge trailers.',
+      'Whether your crew calls them Conex boxes, connex boxes, sea cans, or milvans, our commercial-grade steel containers resist break-ins, jobsite impacts, and severe weather far better than light-gauge trailers. If you are searching for a conex box for sale or a conex container to buy, these are the same ISO steel containers, sold in 10ft, 20ft and 40ft sizes.',
       'Available in used WWT and factory one-trip grades, every Conex box can be equipped with optional factory lockboxes, heavy-duty shelving brackets, and turbine roof vents before leaving our yard.',
     ],
     highlights: [

@@ -1,6 +1,7 @@
 import { LocationPageData } from '../types/seo';
+import { PRODUCT_BY_SLUG } from './products';
 
-export const LOCATION_PAGES: LocationPageData[] = [
+const RAW_LOCATION_PAGES: LocationPageData[] = [
   {
     slug: 'texas',
     path: '/shipping-containers-for-sale/texas/',
@@ -37,7 +38,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       {
         question: 'How much does container delivery cost across Texas?',
         answer:
-          'Local tilt-bed drops within 50 miles of Houston start around $325–$450, with flat per-mile freight to Dallas, San Antonio, Austin, Midland, or Lubbock.',
+          'Delivery to any Texas address is free. The container is delivered by tilt-bed truck from our Houston yard, and the price you see on the product page is the price you pay before sales tax.',
       },
     ],
   },
@@ -762,6 +763,28 @@ export const LOCATION_PAGES: LocationPageData[] = [
     ],
   },
 ];
+
+/** Container prices on location pages come from the product data, so titles, meta and cards never drift from the product pages. */
+const live = (slug: string) => {
+  const p = PRODUCT_BY_SLUG[slug];
+  if (!p) throw new Error('locations live(): unknown product slug ' + slug);
+  return p.priceFrom;
+};
+const usd = (n: number) => `$${n.toLocaleString('en-US')}`;
+const PRICE_IN_TEXT = /\$\d[\d,]*/;
+
+export const LOCATION_PAGES: LocationPageData[] = RAW_LOCATION_PAGES.map((loc) => {
+  const p20 = live('20ft-used-shipping-container');
+  return {
+    ...loc,
+    priceFrom20ftUsed: p20,
+    priceFrom40ftUsed: live('40ft-used-shipping-container'),
+    priceFrom20ftNew: live('20ft-one-trip-shipping-container'),
+    priceFrom40ftHcNew: live('40ft-high-cube-one-trip-shipping-container'),
+    title: loc.title.replace(PRICE_IN_TEXT, usd(p20)),
+    metaDescription: loc.metaDescription.replace(PRICE_IN_TEXT, usd(p20)),
+  };
+});
 
 export const LOCATION_BY_SLUG: Record<string, LocationPageData> = Object.fromEntries(
   LOCATION_PAGES.map((loc) => [loc.slug, loc]),

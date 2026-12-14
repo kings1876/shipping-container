@@ -439,7 +439,7 @@ export const GUIDES_GROUP_2: GuidePageData[] = [
         quoteAfter: true,
       },
       {
-        heading: `Courtyard, L-shaped and U-shaped layouts`,
+        heading: `Shipping container layout ideas: courtyard, L-shaped and U-shaped`,
         paragraphs: [
           `Arranging containers around a courtyard gives private outdoor space and keeps every room on an exterior wall. An L shape separates living and sleeping wings, and a U shape wraps a patio. These plans suit multi-bedroom families and let you build in stages, adding a module when the budget allows.`,
           `The [plans guide](/guides/shipping-container-home-plans/) shows how modules combine into larger layouts, and our [3-bedroom container homes](/3-bedroom-shipping-container-homes-for-sale/) are real examples.`,
