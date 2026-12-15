@@ -321,6 +321,6 @@ export const GUIDES_GROUP_8: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/40ft-high-cube-shipping-containers-for-sale/', '/40ft-shipping-containers-for-sale/', '/new-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/40-foot-shipping-container-for-sale/', '/guides/shipping-container-sizes/', '/guides/shipping-container-home-plans/'],
+    relatedGuides: ['/guides/40-foot-shipping-container-for-sale/', '/guides/shipping-container-sizes/', '/guides/53-foot-shipping-container-for-sale/'],
   },
 ];

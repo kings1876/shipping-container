@@ -90,6 +90,8 @@ Updated 2026-12-01. Each guide has exactly one main keyword and two supporting k
 /guides/how-much-is-a-shipping-container-to-buy/ | how much is a shipping container to buy (880 / 0) | how much to buy a shipping container (590 / 9), how much does it cost to buy a shipping container (390 / 21)
 /guides/10-foot-shipping-container-for-sale/ | 10 foot shipping container for sale (320 / 0) | 10 x 10 shipping container (260 / 0), 10x10 shipping container for sale (140 / 0)
 /guides/40ft-high-cube-shipping-container/ | 40ft high cube shipping container (590 / 1) | 40 foot high cube shipping container (590 / 3), 40ft hc shipping container for sale (260 / 19)
+/guides/53-foot-shipping-container-for-sale/ | 53 foot shipping container for sale (140 / 0) | 53 foot container (390 / 0), 53 ft shipping container for sale (110 / 0)
+/guides/affordable-shipping-containers/ | affordable shipping containers (720 / 8) | cheap containers for sale (170 / 21), average price for shipping container (260 / 11)
 
 ## 6. Trust & conversion pages
 /get-a-quote/ | Quote form (noindex not needed; internal link target)

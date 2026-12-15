@@ -51,5 +51,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "10-foot-shipping-container-for-sale-2": "Limi change / Unsplash",
   "40ft-high-cube-shipping-container-hero": "OSG Containers / Unsplash",
   "40ft-high-cube-shipping-container-1": "Marcus Reubenstein / Unsplash",
-  "40ft-high-cube-shipping-container-2": "Fujiphilm / Unsplash"
+  "40ft-high-cube-shipping-container-2": "Fujiphilm / Unsplash",
+  "53-foot-shipping-container-for-sale-hero": "Isher Singh / Unsplash",
+  "53-foot-shipping-container-for-sale-1": "Daphne Fecheyr / Unsplash",
+  "53-foot-shipping-container-for-sale-2": "Tom Jackson / Unsplash",
+  "affordable-shipping-containers-hero": "frank mckenna / Unsplash",
+  "affordable-shipping-containers-1": "Arlind Photography / Unsplash",
+  "affordable-shipping-containers-2": "Land O'Lakes, Inc. / Unsplash"
 };

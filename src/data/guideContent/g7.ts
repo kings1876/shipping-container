@@ -163,7 +163,7 @@ export const GUIDES_GROUP_7: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/used-shipping-containers-for-sale/', '/20ft-shipping-containers-for-sale/', '/40ft-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/buying-a-used-shipping-container-checklist/', '/guides/shipping-container-grades-explained/', '/guides/20-foot-shipping-container-for-sale/'],
+    relatedGuides: ['/guides/buying-a-used-shipping-container-checklist/', '/guides/shipping-container-grades-explained/', '/guides/affordable-shipping-containers/'],
   },
 
   // ------------------------------------------------------------------ 17. HOW MUCH TO BUY (commercial)
@@ -314,6 +314,6 @@ export const GUIDES_GROUP_7: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/shipping-containers-for-sale/', '/used-shipping-containers-for-sale/', '/new-shipping-containers-for-sale/', '/20ft-shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/shipping-container-cost/', '/guides/second-hand-shipping-containers-for-sale/', '/guides/shipping-container-delivery-and-site-prep/'],
+    relatedGuides: ['/guides/shipping-container-cost/', '/guides/second-hand-shipping-containers-for-sale/', '/guides/affordable-shipping-containers/'],
   },
 ];
