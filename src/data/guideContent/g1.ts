@@ -414,6 +414,6 @@ export const GUIDES_GROUP_1: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/shipping-container-homes-for-sale/', '/prefab-shipping-container-homes/', '/affordable-prefab-homes/'],
-    relatedGuides: ['/guides/shipping-container-home-plans/', '/guides/pros-and-cons-of-shipping-container-homes/'],
+    relatedGuides: ['/guides/shipping-container-home-plans/', '/guides/pros-and-cons-of-shipping-container-homes/', '/guides/prefabricated-shipping-container-homes/'],
   },
 ];

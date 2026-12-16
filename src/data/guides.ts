@@ -8,12 +8,13 @@ import { GUIDES_GROUP_6 } from './guideContent/g6';
 import { GUIDES_GROUP_7 } from './guideContent/g7';
 import { GUIDES_GROUP_8 } from './guideContent/g8';
 import { GUIDES_GROUP_9 } from './guideContent/g9';
+import { GUIDES_GROUP_10 } from './guideContent/g10';
 
 /**
  * The 15 buyer guides, in site order. Each has exactly one main keyword and two supporting keywords
  * (US volume >= 110, KD < 25). Prices in the copy are read live from the product data.
  */
-export const GUIDE_PAGES: GuidePageData[] = [...GUIDES_GROUP_1, ...GUIDES_GROUP_2, ...GUIDES_GROUP_3, ...GUIDES_GROUP_4, ...GUIDES_GROUP_5, ...GUIDES_GROUP_6, ...GUIDES_GROUP_7, ...GUIDES_GROUP_8, ...GUIDES_GROUP_9];
+export const GUIDE_PAGES: GuidePageData[] = [...GUIDES_GROUP_1, ...GUIDES_GROUP_2, ...GUIDES_GROUP_3, ...GUIDES_GROUP_4, ...GUIDES_GROUP_5, ...GUIDES_GROUP_6, ...GUIDES_GROUP_7, ...GUIDES_GROUP_8, ...GUIDES_GROUP_9, ...GUIDES_GROUP_10];
 
 export const GUIDE_BY_SLUG: Record<string, GuidePageData> = Object.fromEntries(
   GUIDE_PAGES.map((g) => [g.slug, g]),

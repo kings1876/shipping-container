@@ -57,5 +57,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "53-foot-shipping-container-for-sale-2": "Tom Jackson / Unsplash",
   "affordable-shipping-containers-hero": "frank mckenna / Unsplash",
   "affordable-shipping-containers-1": "Arlind Photography / Unsplash",
-  "affordable-shipping-containers-2": "Land O'Lakes, Inc. / Unsplash"
+  "affordable-shipping-containers-2": "Land O'Lakes, Inc. / Unsplash",
+  "metal-storage-containers-hero": "Asher Pardey / Unsplash",
+  "metal-storage-containers-1": "Josh Snader / Unsplash",
+  "metal-storage-containers-2": "mirukser / Unsplash",
+  "prefabricated-shipping-container-homes-hero": "Jubbar J. / Unsplash",
+  "prefabricated-shipping-container-homes-1": "Patrick PETIT / Unsplash",
+  "prefabricated-shipping-container-homes-2": "we-o_rd35jq8tyqt-xkkmx / Pixabay"
 };

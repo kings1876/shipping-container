@@ -92,6 +92,8 @@ Updated 2026-12-01. Each guide has exactly one main keyword and two supporting k
 /guides/40ft-high-cube-shipping-container/ | 40ft high cube shipping container (590 / 1) | 40 foot high cube shipping container (590 / 3), 40ft hc shipping container for sale (260 / 19)
 /guides/53-foot-shipping-container-for-sale/ | 53 foot shipping container for sale (140 / 0) | 53 foot container (390 / 0), 53 ft shipping container for sale (110 / 0)
 /guides/affordable-shipping-containers/ | affordable shipping containers (720 / 8) | cheap containers for sale (170 / 21), average price for shipping container (260 / 11)
+/guides/metal-storage-containers/ | metal storage containers (2,900 / 0) | storage shipping container for sale (320 / 21), shipping and storage containers for sale (320 / 21)
+/guides/prefabricated-shipping-container-homes/ | prefabricated shipping container homes (1,600 / 19) | pre made shipping container homes (170 / 14), pre built shipping container homes (170 / 14)
 
 ## 6. Trust & conversion pages
 /get-a-quote/ | Quote form (noindex not needed; internal link target)

@@ -1170,6 +1170,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/affordable-prefab-homes/',
     ],
     relatedGuides: [
+      '/guides/prefabricated-shipping-container-homes/',
       '/guides/how-much-do-shipping-container-homes-cost/',
       '/guides/shipping-container-home-foundations/',
       '/guides/shipping-container-permits-by-state/',
@@ -1265,6 +1266,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/prefab-adu/',
     ],
     relatedGuides: [
+      '/guides/prefabricated-shipping-container-homes/',
       '/guides/how-much-do-shipping-container-homes-cost/',
       '/guides/shipping-container-home-plans/',
       '/guides/pros-and-cons-of-shipping-container-homes/',

@@ -61,6 +61,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '/metal-storage-buildings/',
     ],
     relatedGuides: [
+      '/guides/metal-storage-containers/',
       '/guides/shipping-container-sizes/',
       '/guides/shipping-container-delivery-and-site-prep/',
       '/guides/shipping-container-grades-explained/',
