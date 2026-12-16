@@ -22,22 +22,22 @@ export const GUIDES_GROUP_7: GuidePageData[] = [
     path: `/guides/${SECOND_HAND}/`,
     category: 'buying-delivery',
     navLabel: 'Second Hand Containers for Sale',
-    h1: 'Second Hand Shipping Container for Sale: Prices, Condition and How to Order',
-    title: 'Second Hand Shipping Container for Sale: Prices & Order',
+    h1: 'Second Hand Shipping Container for Sale: Prices, Condition and How to Buy',
+    title: 'Second Hand Shipping Container for Sale: Prices & Free Quote',
     metaDescription:
-      'Buying a second hand shipping container for sale? See used 20ft and 40ft prices, what condition to expect, delivery cost by state and how to order online.',
+      'Buying a second hand shipping container for sale? See used 20ft and 40ft prices, what condition to expect, delivery cost by state and how to get a free quote.',
     primaryKeyword: 'second hand shipping container for sale',
     keywordMetrics: '6,600 / KD 17',
     supportingKeywords: ['used containers for sale', 'used 20ft container'],
     publishedDate: '2026-12-13',
     updatedDate: '2026-12-13',
-    summary: `A second hand shipping container for sale is the lowest-cost way to get a steel, lockable, weatherproof box on your land. This guide shows what second hand containers cost today by size, what condition to expect and what to reject, what delivery adds by state, and how to order online or get a free quote.`,
+    summary: `A second hand shipping container for sale is the lowest-cost way to get a steel, lockable, weatherproof box on your land. This guide shows what second hand containers cost today by size, what condition to expect and what to reject, what delivery adds by state, and how to get a free quote.`,
     heroImage: img(SECOND_HAND, 'hero', 'Rows of weathered steel shipping containers with closed doors stacked at a depot'),
     keyTakeaways: [
       `A second hand (used) shipping container is a wind and watertight steel box that has already done its sea voyages. It is the cheapest grade and the best value for storage.`,
       `A used 20ft container starts at ${price('20ft-used-shipping-container')}, a used 40ft at ${price('40ft-used-shipping-container')} and a used 40ft high cube at ${price('40ft-high-cube-used-shipping-container')}.`,
       `Dents, faded paint and surface rust are normal. Holes, a rotten floor, a bent frame and doors that will not seal are not.`,
-      `Delivery is priced by state and is free to Texas. You can order online in minutes or request a free delivered quote first.`,
+      `Delivery is priced by state and is free to Texas. Request a free delivered quote with your ZIP code and we reply with your exact total.`,
     ],
     sections: [
       {
@@ -105,13 +105,13 @@ export const GUIDES_GROUP_7: GuidePageData[] = [
         },
       },
       {
-        heading: `How to order a second hand container online`,
+        heading: `How to buy a second hand container with a free quote`,
         paragraphs: [`You can buy a used container from our site without a phone call. The steps are short:`],
         bulletPoints: [
           `**Pick your container** from the table above or from our [used shipping containers for sale](/used-shipping-containers-for-sale/) page.`,
-          `**Choose your delivery state and place your order** on the product page. The page shows the price, the delivery cost and your total before you confirm.`,
-          `**Pay by bank wire / ACH, Zelle or cryptocurrency.** We email the payment details within one business day.`,
-          `**We schedule delivery** as soon as payment is received.`,
+          `**Request your free quote** with the button on this page or on the product page. Tell us your delivery ZIP code and how many you need.`,
+          `**We reply with your delivered total,** usually within one business day: the container price, the delivery cost for your ZIP code and sales tax.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We schedule delivery as soon as payment is received.`,
         ],
         quoteAfter: true,
       },
@@ -155,7 +155,7 @@ export const GUIDES_GROUP_7: GuidePageData[] = [
       },
       {
         question: `Can I buy a used 20ft container online?`,
-        answer: `Yes. Choose the container, pick your delivery state and place the order on the product page. We email payment details within one business day and schedule delivery once payment is received.`,
+        answer: `Yes. Request a free quote on the product page or with the quote form on this page. We reply with your delivered total, usually within one business day, and schedule delivery once you approve it and payment is received.`,
       },
       {
         question: `Should I buy used or one-trip?`,
@@ -187,7 +187,7 @@ export const GUIDES_GROUP_7: GuidePageData[] = [
       `Container prices start at ${price('20ft-used-shipping-container')} for a used 20ft and ${price('40ft-used-shipping-container')} for a used 40ft. One-trip containers cost more: ${price('20ft-one-trip-shipping-container')} for a 20ft.`,
       `The price you pay is container plus delivery plus sales tax. Delivery is priced by state and is free to Texas.`,
       `Size and grade move the price the most. A used box costs the least, a cargo-worthy box costs more, and a one-trip box costs the most.`,
-      `You can see your exact total before you order online, or request a free delivered quote.`,
+      `Request a free delivered quote to see your exact total for your ZIP code.`,
     ],
     sections: [
       {
@@ -277,15 +277,15 @@ export const GUIDES_GROUP_7: GuidePageData[] = [
         paragraphs: [`You can buy from our site without a phone call:`],
         bulletPoints: [
           `**Pick your container** from the table above or browse [shipping containers for sale](/shipping-containers-for-sale/).`,
-          `**Choose your delivery state and place your order** on the product page. The page shows the price, the delivery cost and your total before you confirm.`,
-          `**Pay by bank wire / ACH, Zelle or cryptocurrency.** We email the payment details within one business day.`,
-          `**We schedule delivery** as soon as payment is received.`,
+          `**Request your free quote** with the button on this page or on the product page. Tell us your delivery ZIP code and how many you need.`,
+          `**We reply with your delivered total,** usually within one business day: the container price, the delivery cost for your ZIP code and sales tax.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We schedule delivery as soon as payment is received.`,
         ],
       },
       {
         heading: `What happens if the price changes?`,
         paragraphs: [
-          `The price shown on the product page is the price for the order you place. If you request a quote first, we confirm the container, delivery and total in writing so you can compare it with other offers. Our containers include a delivery inspection right and a structural weather-tightness warranty, both set out on the [shipping and returns page](/shipping-returns/).`,
+          `The price shown on the product page is the starting price for the container. When you request a quote, we confirm the container, delivery and total in writing so you can compare it with other offers. Our containers include a delivery inspection right and a structural weather-tightness warranty, both set out on the [shipping and returns page](/shipping-returns/).`,
         ],
       },
     ],
@@ -310,7 +310,7 @@ export const GUIDES_GROUP_7: GuidePageData[] = [
       },
       {
         question: `How can I get an exact price for my address?`,
-        answer: `Request a free quote with your ZIP code and container size. Our sales team replies with the container, delivery and total, usually within one business day, or you can see the total on the product page when you order online.`,
+        answer: `Request a free quote with your ZIP code and container size. Our sales team replies with the container, delivery and total, usually within one business day.`,
       },
     ],
     relatedCategories: ['/shipping-containers-for-sale/', '/used-shipping-containers-for-sale/', '/new-shipping-containers-for-sale/', '/20ft-shipping-containers-for-sale/'],

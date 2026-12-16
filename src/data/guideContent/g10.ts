@@ -15,22 +15,22 @@ export const GUIDES_GROUP_10: GuidePageData[] = [
     path: `/guides/${METAL}/`,
     category: 'buying-delivery',
     navLabel: 'Metal Storage Containers',
-    h1: 'Metal Storage Containers for Sale: Sizes, Prices and How to Order',
+    h1: 'Metal Storage Containers for Sale: Sizes, Prices and How to Buy',
     title: 'Metal Storage Containers for Sale: Sizes & Prices',
     metaDescription:
-      'Buying metal storage containers? Compare 10ft, 20ft and 40ft steel storage containers, current prices, delivery cost by state and how to order online.',
+      'Buying metal storage containers? Compare 10ft, 20ft and 40ft steel storage containers, current prices, delivery cost by state and how to get a free quote.',
     primaryKeyword: 'metal storage containers',
     keywordMetrics: '2,900 / KD 0',
     supportingKeywords: ['storage shipping container for sale', 'shipping and storage containers for sale'],
     publishedDate: '2026-12-17',
     updatedDate: '2026-12-17',
-    summary: `Metal storage containers are steel shipping containers sold as secure, weatherproof storage for tools, equipment, stock and household goods. This guide compares the 10ft, 20ft and 40ft sizes, shows current prices, explains which size fits each job, lists what delivery adds by state, and shows how to order online or get a free quote.`,
+    summary: `Metal storage containers are steel shipping containers sold as secure, weatherproof storage for tools, equipment, stock and household goods. This guide compares the 10ft, 20ft and 40ft sizes, shows current prices, explains which size fits each job, lists what delivery adds by state, and shows how to get a free quote.`,
     heroImage: img(METAL, 'hero', 'Stacked red, grey and green steel shipping containers in a container yard'),
     keyTakeaways: [
       `A metal storage container is a steel box with a locking door that keeps tools, stock and equipment dry and secure on your own land.`,
       `Ready-made storage containers start at ${price('10ft-storage-container')} for a 10ft, ${price('20ft-storage-container')} for a 20ft and ${price('40ft-storage-container')} for a 40ft.`,
       `Pick the size by what you store: a 10ft for tools, a 20ft for most homes and small businesses, a 40ft for large stock or vehicles.`,
-      `Delivery is priced by state and is free to Texas. You can order online or request a free delivered quote.`,
+      `Delivery is priced by state and is free to Texas. Request a free delivered quote with your ZIP code and we reply with your exact total.`,
     ],
     sections: [
       {
@@ -107,13 +107,13 @@ export const GUIDES_GROUP_10: GuidePageData[] = [
         image: img(METAL, '2', `Bright red steel container wall on wet paving between stacked containers`, `Storage containers sit on a level pad, so the doors stay square and the floor stays dry.`),
       },
       {
-        heading: `How to order a metal storage container online`,
+        heading: `How to buy a metal storage container with a free quote`,
         paragraphs: [`You can buy a storage container from our site without a phone call. The steps are short:`],
         bulletPoints: [
           `**Pick your container** from the table above or from our [storage containers for sale](/storage-containers-for-sale/) page.`,
-          `**Choose your delivery state and place your order** on the product page. The page shows the price, the delivery cost and your total before you confirm.`,
-          `**Pay by bank wire / ACH, Zelle or cryptocurrency.** We email the payment details within one business day.`,
-          `**We schedule delivery** as soon as payment is received.`,
+          `**Request your free quote** with the button on this page or on the product page. Tell us your delivery ZIP code and how many you need.`,
+          `**We reply with your delivered total,** usually within one business day: the container price, the delivery cost for your ZIP code and sales tax.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We schedule delivery as soon as payment is received.`,
         ],
         quoteAfter: true,
       },
@@ -161,7 +161,7 @@ export const GUIDES_GROUP_10: GuidePageData[] = [
       },
       {
         question: `Can I buy a storage container online?`,
-        answer: `Yes. Choose a container, pick your delivery state and place the order on the product page. We email the payment details within one business day and schedule delivery once payment is received.`,
+        answer: `Yes. Request a free quote on the product page or with the quote form on this page. We reply with your delivered total, usually within one business day, and schedule delivery once you approve it and payment is received.`,
       },
     ],
     relatedCategories: ['/storage-containers-for-sale/', '/20ft-shipping-containers-for-sale/', '/10ft-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],
@@ -271,7 +271,7 @@ export const GUIDES_GROUP_10: GuidePageData[] = [
         bulletPoints: [
           `**Pick your home** from the table above or browse [container homes for sale](/shipping-container-homes-for-sale/) and [prefab shipping container homes](/prefab-shipping-container-homes/).`,
           `**Request a free delivered quote** with your ZIP code. We confirm the price, inclusions, build time and delivery in writing.`,
-          `**Place your order and pay** by bank wire / ACH, Zelle or cryptocurrency. We email the payment details.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We email the payment details.`,
           `**We build and deliver** your home, then you set it on your prepared base.`,
         ],
         quoteAfter: true,

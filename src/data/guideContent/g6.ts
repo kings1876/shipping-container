@@ -13,22 +13,22 @@ export const GUIDES_GROUP_6: GuidePageData[] = [
     path: `/guides/${FORTY}/`,
     category: 'buying-delivery',
     navLabel: '40 Foot Container for Sale',
-    h1: '40ft Shipping Container for Sale: Prices, High Cube and How to Order',
-    title: '40ft Shipping Container for Sale: Prices & How to Order',
+    h1: '40ft Shipping Container for Sale: Prices, High Cube and How to Buy',
+    title: '40ft Shipping Container for Sale: Prices & Free Quote',
     metaDescription:
-      'Buying a 40ft shipping container for sale? See current prices for standard and high cube, delivery cost by state, what to check and how to order online.',
+      'Buying a 40ft shipping container for sale? See current prices for standard and high cube, delivery cost by state, what to check and how to get a free quote.',
     primaryKeyword: '40ft shipping container for sale',
     keywordMetrics: '1,900 / KD 8',
     supportingKeywords: ['40 foot shipping container for sale', '40 ft container'],
     publishedDate: '2026-12-10',
     updatedDate: '2026-12-10',
-    summary: `A 40ft shipping container for sale gives you twice the floor of a 20ft for far less than twice the price. This guide compares the standard and high cube 40 foot containers, shows what each grade costs today, what delivery adds by state, what to check before you pay, and how to order online or get a free quote.`,
+    summary: `A 40ft shipping container for sale gives you twice the floor of a 20ft for far less than twice the price. This guide compares the standard and high cube 40 foot containers, shows what each grade costs today, what delivery adds by state, what to check before you pay, and how to get a free quote.`,
     heroImage: img(FORTY, 'hero', 'Two long steel shipping container sides in brown and black against a clear teal sky'),
     keyTakeaways: [
       `A 40 foot container holds about 2,390 cubic feet, double a 20ft. A 40ft high cube is one foot taller and holds about 2,700 cubic feet.`,
       `A used 40ft starts at ${price('40ft-used-shipping-container')}, a cargo-worthy at ${price('40ft-cargo-worthy-shipping-container')} and a one-trip at ${price('40ft-one-trip-shipping-container')}. A used high cube starts at ${price('40ft-high-cube-used-shipping-container')}.`,
       `Delivery is priced by state, and it is free to Texas addresses. A 40ft needs more turning room and a longer, straighter approach than a 20ft.`,
-      `You can order online in a few minutes, or request a free delivered quote first.`,
+      `Request a free delivered quote with your ZIP code and we reply with your exact total.`,
     ],
     sections: [
       {
@@ -103,13 +103,13 @@ export const GUIDES_GROUP_6: GuidePageData[] = [
         ],
       },
       {
-        heading: `How to order a 40ft container online`,
+        heading: `How to buy a 40ft container with a free quote`,
         paragraphs: [`You can buy a 40 foot shipping container from our site without a phone call. The steps are short:`],
         bulletPoints: [
           `**Pick your container** from the table above or from our [40ft shipping containers for sale](/40ft-shipping-containers-for-sale/) page.`,
-          `**Choose your delivery state and place your order** on the product page. The page shows the price, the delivery cost and your total before you confirm.`,
-          `**Pay by bank wire / ACH, Zelle or cryptocurrency.** We email the payment details within one business day.`,
-          `**We schedule delivery** as soon as payment is received.`,
+          `**Request your free quote** with the button on this page or on the product page. Tell us your delivery ZIP code and how many you need.`,
+          `**We reply with your delivered total,** usually within one business day: the container price, the delivery cost for your ZIP code and sales tax.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We schedule delivery as soon as payment is received.`,
         ],
         image: img(FORTY, '1', `Steel container doors held shut with a chain and padlock on the locking bars`, `Lockable steel doors make a 40ft container a secure store for tools and stock.`),
         quoteAfter: true,
@@ -156,7 +156,7 @@ export const GUIDES_GROUP_6: GuidePageData[] = [
       },
       {
         question: `Can I buy a 40ft shipping container online?`,
-        answer: `Yes. Choose a container, pick your delivery state and place the order on the product page. We email the payment details within one business day and schedule delivery once payment is received.`,
+        answer: `Yes. Request a free quote on the product page or with the quote form on this page. We reply with your delivered total, usually within one business day, and schedule delivery once you approve it and payment is received.`,
       },
       {
         question: `How much space do I need for a 40 ft container?`,

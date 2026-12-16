@@ -13,22 +13,22 @@ export const GUIDES_GROUP_5: GuidePageData[] = [
     path: `/guides/${TWENTY}/`,
     category: 'buying-delivery',
     navLabel: '20 Foot Container for Sale',
-    h1: '20 Foot Shipping Container for Sale: Prices, Grades and How to Order',
-    title: '20 Foot Shipping Container for Sale: Prices & How to Order',
+    h1: '20 Foot Shipping Container for Sale: Prices, Grades and How to Buy',
+    title: '20 Foot Shipping Container for Sale: Prices & Free Quote',
     metaDescription:
-      'Buying a 20 foot shipping container for sale? See current prices by grade, delivery cost by state, what to check and how to order online or get a quote.',
+      'Buying a 20 foot shipping container for sale? See current prices by grade, delivery cost by state, what to check and how to get a free quote.',
     primaryKeyword: '20 foot shipping container for sale',
     keywordMetrics: '4,400 / KD 1',
     supportingKeywords: ['20ft shipping container for sale', '20 ft container'],
     publishedDate: '2026-12-09',
     updatedDate: '2026-12-09',
-    summary: `A 20 foot shipping container for sale is the most popular size for storage, workshops and conversions. This guide shows what a 20ft container is, what each grade costs today, what delivery adds to the price by state, what to check before you pay, and how to order online or get a free quote.`,
+    summary: `A 20 foot shipping container for sale is the most popular size for storage, workshops and conversions. This guide shows what a 20ft container is, what each grade costs today, what delivery adds to the price by state, what to check before you pay, and how to get a free quote.`,
     heroImage: img(TWENTY, 'hero', 'Orange and red steel shipping containers with corrugated sides against a clear blue sky'),
     keyTakeaways: [
       `A 20ft container is 20 feet long and 8 feet wide, with about 1,172 cubic feet inside. It is the size most buyers choose for storage, a workshop or a conversion.`,
       `The grade sets the price: wind and watertight starts at ${price('20ft-used-shipping-container')}, cargo-worthy at ${price('20ft-cargo-worthy-shipping-container')} and one-trip at ${price('20ft-one-trip-shipping-container')}.`,
       `The container price is only part of the cost. Delivery is priced by state, and it is free to Texas addresses.`,
-      `You can order online in a few minutes, or request a free delivered quote first.`,
+      `Request a free delivered quote with your ZIP code and we reply with your exact total.`,
     ],
     sections: [
       {
@@ -99,13 +99,13 @@ export const GUIDES_GROUP_5: GuidePageData[] = [
         ],
       },
       {
-        heading: `How to order a 20ft container online`,
+        heading: `How to buy a 20ft container with a free quote`,
         paragraphs: [`You can buy a 20 foot shipping container from our site without a phone call. The steps are short:`],
         bulletPoints: [
           `**Pick your container** from the table above or from our [20ft shipping containers for sale](/20ft-shipping-containers-for-sale/) page.`,
-          `**Choose your delivery state and place your order** on the product page. The page shows the price, the delivery cost and your total before you confirm.`,
-          `**Pay by bank wire / ACH, Zelle or cryptocurrency.** We email the payment details within one business day.`,
-          `**We schedule delivery** as soon as payment is received.`,
+          `**Request your free quote** with the button on this page or on the product page. Tell us your delivery ZIP code and how many you need.`,
+          `**We reply with your delivered total,** usually within one business day: the container price, the delivery cost for your ZIP code and sales tax.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We schedule delivery as soon as payment is received.`,
         ],
         quoteAfter: true,
       },
@@ -151,7 +151,7 @@ export const GUIDES_GROUP_5: GuidePageData[] = [
       },
       {
         question: `Can I buy a 20ft shipping container online?`,
-        answer: `Yes. Choose a container, pick your delivery state and place the order on the product page. We email the payment details within one business day and schedule delivery once payment is received.`,
+        answer: `Yes. Request a free quote on the product page or with the quote form on this page. We reply with your delivered total, usually within one business day, and schedule delivery once you approve it and payment is received.`,
       },
       {
         question: `Which grade of 20ft container is best for storage?`,

@@ -14,22 +14,22 @@ export const GUIDES_GROUP_8: GuidePageData[] = [
     path: `/guides/${TEN}/`,
     category: 'buying-delivery',
     navLabel: '10 Foot Container for Sale',
-    h1: '10 Foot Shipping Container for Sale: Prices, Size and How to Order',
-    title: '10 Foot Shipping Container for Sale: Prices & Order',
+    h1: '10 Foot Shipping Container for Sale: Prices, Size and How to Buy',
+    title: '10 Foot Shipping Container for Sale: Prices & Free Quote',
     metaDescription:
-      'Looking for a 10 foot shipping container for sale? See current prices, the real inside size, delivery cost by state and how to order online or get a free quote.',
+      'Looking for a 10 foot shipping container for sale? See current prices, the real inside size, delivery cost by state and how to get a free quote.',
     primaryKeyword: '10 foot shipping container for sale',
     keywordMetrics: '320 / KD 0',
     supportingKeywords: ['10 x 10 shipping container', '10x10 shipping container for sale'],
     publishedDate: '2026-12-14',
     updatedDate: '2026-12-14',
-    summary: `A 10 foot shipping container for sale is the smallest standard steel container, small enough for a backyard or a tight job site. This guide shows what a 10ft container measures, what it costs today, what delivery adds by state, what a 10 x 10 container really means, and how to order online or get a free quote.`,
+    summary: `A 10 foot shipping container for sale is the smallest standard steel container, small enough for a backyard or a tight job site. This guide shows what a 10ft container measures, what it costs today, what delivery adds by state, what a 10 x 10 container really means, and how to get a free quote.`,
     heroImage: img(TEN, 'hero', 'Blue corrugated steel storage container standing on a smooth floor in front of roller doors'),
     keyTakeaways: [
       `A 10ft container is 10 feet long and 8 feet wide outside, with about 560 cubic feet inside. It is the easiest container to place on a small lot.`,
       `A used 10ft starts at ${price('10ft-used-shipping-container')} and a one-trip 10ft at ${price('10ft-one-trip-shipping-container')}. A ready-made 10ft storage container starts at ${price('10ft-storage-container')}.`,
       `A 10 x 10 shipping container usually means a 10ft container on a 10 by 10 pad. The box itself is 10 feet by 8 feet.`,
-      `Delivery is priced by state and is free to Texas. You can order online in minutes or request a free delivered quote first.`,
+      `Delivery is priced by state and is free to Texas. Request a free delivered quote with your ZIP code and we reply with your exact total.`,
     ],
     sections: [
       {
@@ -104,13 +104,13 @@ export const GUIDES_GROUP_8: GuidePageData[] = [
         image: img(TEN, '2', `Padlock on the latch of a teal steel container door`, `Lockable steel doors make even the smallest container a secure store.`),
       },
       {
-        heading: `How to order a 10ft container online`,
+        heading: `How to buy a 10ft container with a free quote`,
         paragraphs: [`You can buy a 10 foot shipping container from our site without a phone call. The steps are short:`],
         bulletPoints: [
           `**Pick your container** from the table above or from our [10ft container category](/10ft-shipping-containers-for-sale/).`,
-          `**Choose your delivery state and place your order** on the product page. The page shows the price, the delivery cost and your total before you confirm.`,
-          `**Pay by bank wire / ACH, Zelle or cryptocurrency.** We email the payment details within one business day.`,
-          `**We schedule delivery** as soon as payment is received.`,
+          `**Request your free quote** with the button on this page or on the product page. Tell us your delivery ZIP code and how many you need.`,
+          `**We reply with your delivered total,** usually within one business day: the container price, the delivery cost for your ZIP code and sales tax.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We schedule delivery as soon as payment is received.`,
         ],
         quoteAfter: true,
       },
@@ -155,7 +155,7 @@ export const GUIDES_GROUP_8: GuidePageData[] = [
       },
       {
         question: `Can I buy a 10ft shipping container online?`,
-        answer: `Yes. Choose a container, pick your delivery state and place the order on the product page. We email the payment details within one business day and schedule delivery once payment is received.`,
+        answer: `Yes. Request a free quote on the product page or with the quote form on this page. We reply with your delivered total, usually within one business day, and schedule delivery once you approve it and payment is received.`,
       },
       {
         question: `How much space do I need for a 10ft container?`,
@@ -172,22 +172,22 @@ export const GUIDES_GROUP_8: GuidePageData[] = [
     path: `/guides/${HC}/`,
     category: 'buying-delivery',
     navLabel: '40ft High Cube Container',
-    h1: '40ft High Cube Shipping Container: Prices, Size and How to Order',
-    title: '40ft High Cube Shipping Container: Prices & How to Order',
+    h1: '40ft High Cube Shipping Container: Prices, Size and How to Buy',
+    title: '40ft High Cube Shipping Container: Prices & Free Quote',
     metaDescription:
-      'Buying a 40ft high cube shipping container? See used and one-trip prices, the extra height and space, delivery cost by state and how to order online.',
+      'Buying a 40ft high cube shipping container? See used and one-trip prices, the extra height and space, delivery cost by state and how to get a free quote.',
     primaryKeyword: '40ft high cube shipping container',
     keywordMetrics: '590 / KD 1',
     supportingKeywords: ['40 foot high cube shipping container', '40ft hc shipping container for sale'],
     publishedDate: '2026-12-14',
     updatedDate: '2026-12-14',
-    summary: `A 40ft high cube shipping container is the tallest standard container you can buy, with a full extra foot of headroom over a standard 40ft. This guide shows its exact size, what used and one-trip high cubes cost today, what delivery adds by state, when the extra height is worth paying for, and how to order online or get a free quote.`,
+    summary: `A 40ft high cube shipping container is the tallest standard container you can buy, with a full extra foot of headroom over a standard 40ft. This guide shows its exact size, what used and one-trip high cubes cost today, what delivery adds by state, when the extra height is worth paying for, and how to get a free quote.`,
     heroImage: img(HC, 'hero', 'Tall stacks of teal and red shipping container doors seen from ground level looking up at the sky'),
     keyTakeaways: [
       `A 40 foot high cube is 9 feet 6 inches tall outside, one foot taller than a standard 40ft, and holds about 2,700 cubic feet.`,
       `A used 40ft high cube starts at ${price('40ft-high-cube-used-shipping-container')} and a one-trip 40ft high cube at ${price('40ft-high-cube-one-trip-shipping-container')}.`,
       `The extra foot matters most for offices, homes and tall stock, because insulation and flooring use up headroom.`,
-      `Delivery is priced by state and is free to Texas. You can order online in minutes or request a free delivered quote first.`,
+      `Delivery is priced by state and is free to Texas. Request a free delivered quote with your ZIP code and we reply with your exact total.`,
     ],
     sections: [
       {
@@ -263,13 +263,13 @@ export const GUIDES_GROUP_8: GuidePageData[] = [
         image: img(HC, '2', `Yellow steel shipping container with its doors open against a blue sky`, `Check that the doors open, close and lock smoothly before you accept delivery.`),
       },
       {
-        heading: `How to order a 40ft high cube online`,
+        heading: `How to buy a 40ft high cube with a free quote`,
         paragraphs: [`You can buy a 40ft high cube from our site without a phone call. The steps are short:`],
         bulletPoints: [
           `**Pick your container** from the table above or from our [40ft high cube category](/40ft-high-cube-shipping-containers-for-sale/).`,
-          `**Choose your delivery state and place your order** on the product page. The page shows the price, the delivery cost and your total before you confirm.`,
-          `**Pay by bank wire / ACH, Zelle or cryptocurrency.** We email the payment details within one business day.`,
-          `**We schedule delivery** as soon as payment is received.`,
+          `**Request your free quote** with the button on this page or on the product page. Tell us your delivery ZIP code and how many you need.`,
+          `**We reply with your delivered total,** usually within one business day: the container price, the delivery cost for your ZIP code and sales tax.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We schedule delivery as soon as payment is received.`,
         ],
         quoteAfter: true,
       },
@@ -313,7 +313,7 @@ export const GUIDES_GROUP_8: GuidePageData[] = [
       },
       {
         question: `Can I buy a 40ft high cube container online?`,
-        answer: `Yes. Choose a container, pick your delivery state and place the order on the product page. We email the payment details within one business day and schedule delivery once payment is received.`,
+        answer: `Yes. Request a free quote on the product page or with the quote form on this page. We reply with your delivered total, usually within one business day, and schedule delivery once you approve it and payment is received.`,
       },
       {
         question: `How much does it cost to deliver a 40ft high cube?`,

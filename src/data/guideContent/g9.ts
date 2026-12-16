@@ -24,22 +24,22 @@ export const GUIDES_GROUP_9: GuidePageData[] = [
     path: `/guides/${FIFTY_THREE}/`,
     category: 'buying-delivery',
     navLabel: '53 Foot Container for Sale',
-    h1: '53 Foot Shipping Container for Sale: Price, Size and How to Order',
-    title: '53 Foot Shipping Container for Sale: Price & How to Order',
+    h1: '53 Foot Shipping Container for Sale: Price, Size and How to Buy',
+    title: '53 Foot Shipping Container for Sale: Price & Free Quote',
     metaDescription:
-      'Looking for a 53 foot shipping container for sale? See the price, inside size, delivery cost by state, site access needs and how to order online or get a quote.',
+      'Looking for a 53 foot shipping container for sale? See the price, inside size, delivery cost by state, site access needs and how to get a free quote.',
     primaryKeyword: '53 foot shipping container for sale',
     keywordMetrics: '140 / KD 0',
     supportingKeywords: ['53 foot container', '53 ft shipping container for sale'],
     publishedDate: '2026-12-16',
     updatedDate: '2026-12-16',
-    summary: `A 53 foot shipping container for sale is the longest standard box you can buy, with about 3,544 cubic feet of steel storage in one unit. This guide shows its exact size, the current price, what delivery adds by state, the site access a 53ft needs, and how to order online or get a free quote.`,
+    summary: `A 53 foot shipping container for sale is the longest standard box you can buy, with about 3,544 cubic feet of steel storage in one unit. This guide shows its exact size, the current price, what delivery adds by state, the site access a 53ft needs, and how to get a free quote.`,
     heroImage: img(FIFTY_THREE, 'hero', 'White semi truck pulling a long trailer on an open road at sunset'),
     keyTakeaways: [
       `A 53 foot container is 53 feet long, 8 feet 6 inches wide and 9 feet 6 inches tall outside, and holds about 3,544 cubic feet.`,
       `Our 53ft high cube starts at ${price('53ft-high-cube-shipping-container')}. You pay more per cubic foot than for a 40ft, in return for the most space in a single unit.`,
       `A 53ft needs a long, wide, level approach and extra overhead clearance. Check your access before you order.`,
-      `Delivery is priced by state. You can order online or request a free delivered quote first.`,
+      `Delivery is priced by state. Request a free delivered quote with your ZIP code.`,
     ],
     sections: [
       {
@@ -108,13 +108,13 @@ export const GUIDES_GROUP_9: GuidePageData[] = [
         image: img(FIFTY_THREE, '2', `Three white semi trailers backed up to warehouse loading docks`, `Plan the same turning space and level ground a loading dock gives a trailer.`),
       },
       {
-        heading: `How to order a 53ft container online`,
+        heading: `How to buy a 53ft container with a free quote`,
         paragraphs: [`You can buy a 53 foot container from our site without a phone call. Because access matters more with this size, we recommend a quick access check first:`],
         bulletPoints: [
           `**Open the product page** for the [53ft high cube container](/products/53ft-high-cube-shipping-container/) and read the access notes.`,
-          `**Choose your delivery state and place your order.** The page shows the price, the delivery cost and your total before you confirm.`,
-          `**Pay by bank wire / ACH, Zelle or cryptocurrency.** We email the payment details within one business day.`,
-          `**We schedule delivery** as soon as payment is received. If you are unsure about access, request a free quote first and we will confirm it with you.`,
+          `**Request your free quote** with the button on this page or on the product page. Tell us your delivery ZIP code and how many you need.`,
+          `**We reply with your delivered total,** usually within one business day: the container price, the delivery cost for your ZIP code and sales tax.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We schedule delivery as soon as payment is received. If you are unsure about access, we confirm it with you before delivery.`,
         ],
         quoteAfter: true,
       },
@@ -162,7 +162,7 @@ export const GUIDES_GROUP_9: GuidePageData[] = [
       },
       {
         question: `Can I buy a 53ft container online?`,
-        answer: `Yes. Open the product page, pick your delivery state and place the order. We email the payment details within one business day and schedule delivery once payment is received.`,
+        answer: `Yes. Request a free quote on the product page or with the quote form on this page. We reply with your delivered total, usually within one business day, and schedule delivery once you approve it and payment is received.`,
       },
     ],
     relatedCategories: ['/shipping-containers-for-sale/', '/40ft-high-cube-shipping-containers-for-sale/', '/storage-containers-for-sale/', '/used-shipping-containers-for-sale/'],
@@ -190,7 +190,7 @@ export const GUIDES_GROUP_9: GuidePageData[] = [
       `The lowest prices we sell start at ${price('20ft-used-shipping-container')} for a used 20ft and ${price('40ft-used-shipping-container')} for a used 40ft.`,
       `A 40ft costs the least per square foot of floor, while a 20ft has the lowest price to get started.`,
       `The cheapest container is the one that is sound and delivered to you for a fair total. A very low price with a hidden delivery fee is not a bargain.`,
-      `Delivery is priced by state and is free to Texas. You can see your total before you order or request a free quote.`,
+      `Delivery is priced by state and is free to Texas. Request a free quote to see your exact delivered total.`,
     ],
     sections: [
       {
@@ -203,7 +203,7 @@ export const GUIDES_GROUP_9: GuidePageData[] = [
       {
         heading: `Lowest prices by size: what you can buy today`,
         paragraphs: [
-          `These are the lowest prices we sell, shown for the container itself before delivery and sales tax. Prices come straight from our product pages, so they match what you will see when you order.`,
+          `These are the lowest prices we sell, shown for the container itself before delivery and sales tax. Prices come straight from our product pages, so they match what you will see in your quote.`,
         ],
         table: {
           caption: `Lowest container prices by size`,
@@ -280,9 +280,9 @@ export const GUIDES_GROUP_9: GuidePageData[] = [
         paragraphs: [`You can buy from our site without a phone call:`],
         bulletPoints: [
           `**Pick your container** from the tables above or browse [used shipping containers for sale](/used-shipping-containers-for-sale/).`,
-          `**Choose your delivery state and place your order** on the product page. The page shows the price, the delivery cost and your total before you confirm.`,
-          `**Pay by bank wire / ACH, Zelle or cryptocurrency.** We email the payment details within one business day.`,
-          `**We schedule delivery** as soon as payment is received.`,
+          `**Request your free quote** with the button on this page or on the product page. Tell us your delivery ZIP code and how many you need.`,
+          `**We reply with your delivered total,** usually within one business day: the container price, the delivery cost for your ZIP code and sales tax.`,
+          `**Approve the quote and pay** by bank wire / ACH, Zelle or cryptocurrency. We schedule delivery as soon as payment is received.`,
         ],
       },
       {
@@ -314,7 +314,7 @@ export const GUIDES_GROUP_9: GuidePageData[] = [
       },
       {
         question: `Can I buy an affordable container online?`,
-        answer: `Yes. Choose a container, pick your delivery state and place the order on the product page. We email payment details within one business day and schedule delivery once payment is received.`,
+        answer: `Yes. Request a free quote on the product page or with the quote form on this page. We reply with your delivered total, usually within one business day, and schedule delivery once you approve it and payment is received.`,
       },
     ],
     relatedCategories: ['/used-shipping-containers-for-sale/', '/20ft-shipping-containers-for-sale/', '/40ft-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],

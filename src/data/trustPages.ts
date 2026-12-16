@@ -202,13 +202,13 @@ export const TRUST_PAGES: TrustPageData[] = [
       {
         heading: 'Payment Methods',
         paragraphs: [
-          'We accept bank wire / ACH, Zelle and cryptocurrency. After you place an order we email you the payment details within one business day. Your order is confirmed once payment is received, and we then schedule delivery. We never ask for payment details by phone or text, and we only send them from sales@steelridgecontainer.org.',
+          'We accept bank wire / ACH, Zelle and cryptocurrency. After you approve a quote we email you the payment details within one business day. Your order is confirmed once payment is received, and we then schedule delivery. We never ask for payment details by phone or text, and we only send them from sales@steelridgecontainer.org.',
         ],
       },
       {
         heading: 'Sales Tax Policy',
         paragraphs: [
-          'Prices shown on the site do not include sales tax. Tax is calculated from your delivery ZIP code and added to the payment details we email you after you place your order.',
+          'Prices shown on the site do not include sales tax. Tax is calculated from your delivery ZIP code and added to the quote and payment details we email you.',
         ],
         bullets: [
           'Texas residents: 6.25% state sales tax plus local district taxes (these vary by county and city) are added to your order.',
