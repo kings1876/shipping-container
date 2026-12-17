@@ -63,5 +63,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "metal-storage-containers-2": "mirukser / Unsplash",
   "prefabricated-shipping-container-homes-hero": "Jubbar J. / Unsplash",
   "prefabricated-shipping-container-homes-1": "Patrick PETIT / Unsplash",
-  "prefabricated-shipping-container-homes-2": "we-o_rd35jq8tyqt-xkkmx / Pixabay"
+  "prefabricated-shipping-container-homes-2": "we-o_rd35jq8tyqt-xkkmx / Pixabay",
+  "10-x-10-storage-shed-for-sale-hero": "Josh Lemmon / Unsplash",
+  "10-x-10-storage-shed-for-sale-1": "Danielle Rice / Unsplash",
+  "10-x-10-storage-shed-for-sale-2": "fietzfotos / Pixabay",
+  "luxury-container-homes-hero": "Giovanni_cg / Pixabay",
+  "luxury-container-homes-1": "Sayless studios / Unsplash",
+  "luxury-container-homes-2": "John Fornander / Unsplash"
 };

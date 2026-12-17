@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steelridge Quote and Invoice Template</title>
+<style>
+body{font:14px/1.45 Arial,sans-serif;color:#1a1a1a;max-width:860px;margin:24px auto;padding:0 16px}
+h1{margin:0;font-size:22px}h2{font-size:18px;margin:28px 0 6px;border-top:2px solid #1f3a5f;padding-top:12px}
+.sub{color:#555;font-size:12px}table{width:100%;border-collapse:collapse;margin:10px 0}
+th{background:#1f3a5f;color:#fff;text-align:left;padding:6px}td{padding:6px;border-bottom:1px solid #ddd}
+td.n,th.n{text-align:right}tr.t td{font-weight:bold;background:#eef2f7}
+input{width:90px;text-align:right;background:#fff2cc;border:1px solid #bbb;padding:2px}
+input.w{width:220px;text-align:left}.pb{page-break-before:always}
+@media print{.noprint{display:none}input{border:0;background:none}}
+.ed{background:#fff2cc;padding:0 3px}.note{background:#fff8e1;border:1px solid #e6c200;padding:8px;font-size:12px}
+</style></head><body>
+<p class="noprint note">TEMPLATE. Click any yellow field to edit; totals recalculate. Defaults: used 20ft reefer $5,000, California delivery $1,200, tax 8.25% (confirm per delivery address), 40% deposit. Keep logo.webp in this folder. Print, Save as PDF to send.</p>
+<img src="logo.webp" alt="Steelridge Containers logo" style="height:64px;display:block;margin-bottom:6px">
+<h1>Steelridge Containers</h1>
+<div class="sub">1734 Elmview Drive, Houston, TX 77080 · (240) 943-0823 · sales@steelridgecontainer.org · steelridgecontainer.org</div>
+
+<h2 style="border:0;margin-top:16px">QUOTE <span contenteditable class="ed">SR-Q-YYYYMMDD-01</span></h2>
+<div>Date: <span contenteditable class="ed">[date]</span> · Valid until: <span contenteditable class="ed">[date]</span><br>
+Prepared for: <input class="w" id="buyer" value="[Buyer name]" oninput="buyers()"><br>
+Deliver to: <span contenteditable class="ed">[delivery address]</span></div>
+
+<table id="calc"><thead><tr><th>Used 20ft high-cube NOR reefer (insulated box, no refrigeration unit)</th><th class="n">1 unit</th><th class="n">2 units</th></tr></thead><tbody>
+<tr><td>Unit price</td><td class="n"><input id="u1" value="5000"></td><td class="n"><input id="u2" value="5000"></td></tr>
+<tr><td>Quantity</td><td class="n">1</td><td class="n">2</td></tr>
+<tr><td>Container subtotal</td><td class="n" id="s1"></td><td class="n" id="s2"></td></tr>
+<tr><td>Delivery per unit, from Houston TX</td><td class="n"><input id="d1" value="1200"></td><td class="n"><input id="d2" value="1200"></td></tr>
+<tr><td>Delivery subtotal</td><td class="n" id="ds1"></td><td class="n" id="ds2"></td></tr>
+<tr><td>Sales tax rate (%)</td><td class="n"><input id="r1" value="8.25"></td><td class="n"><input id="r2" value="8.25"></td></tr>
+<tr><td>Sales tax on container + delivery</td><td class="n" id="tx1"></td><td class="n" id="tx2"></td></tr>
+<tr class="t"><td>TOTAL, delivered, tax included</td><td class="n" id="t1"></td><td class="n" id="t2"></td></tr>
+<tr><td>Deposit due now (40%)</td><td class="n" id="dp1"></td><td class="n" id="dp2"></td></tr>
+<tr><td>Balance due after inspection (60%)</td><td class="n" id="bl1"></td><td class="n" id="bl2"></td></tr>
+</tbody></table>
+
+<table><thead><tr><th style="width:34%">Your question</th><th>Answer</th></tr></thead><tbody>
+<tr><td>1. Total with tax and delivery</td><td>See the totals above, for 1 unit and for 2 units.</td></tr>
+<tr><td>2. Where the container is now</td><td>Houston, TX yard. <input class="w" value="[confirm unit location]"></td></tr>
+<tr><td>3. Insulation and door seal condition</td><td>Insulation and door seals are checked for temperature stability, moisture control and power efficiency, and you can verify them at your inspection before paying the balance.</td></tr>
+<tr><td>4. Payment terms</td><td>40% deposit to reserve the unit, 60% balance after your inspection. Bank wire/ACH, Zelle or crypto. Payment details are sent only from sales@steelridgecontainer.org.</td></tr>
+</tbody></table>
+<p><b>Note:</b> Check attachment for the images.</p>
+<div class="sub">Delivery by tilt-bed, typically 2 to 6 business days after payment confirms. Sales tax is based on the delivery address; confirm the exact rate before issuing.</div>
+
+<h2 class="pb"><img src="logo.webp" alt="" style="height:48px;display:block;margin-bottom:6px">PROFORMA INVOICE <span contenteditable class="ed">SR-INV-YYYYMMDD-01</span></h2>
+<div>Date: <span contenteditable class="ed">[date]</span> · Terms: 40% deposit on acceptance, balance after inspection<br>
+Bill to: <span id="b2"></span><br><span contenteditable class="ed">[delivery address]</span></div>
+<table><thead><tr><th>Item</th><th class="n">Qty</th><th class="n">Unit</th><th class="n">Amount</th></tr></thead><tbody>
+<tr><td>20ft Refrigerated Container (used), high-cube NOR, insulated box only, no refrigeration unit<br><span class="sub">Ref: steelridgecontainer.org/products/20ft-refrigerated-container/</span></td><td class="n" id="iq"></td><td class="n" id="iu"></td><td class="n" id="ia"></td></tr>
+<tr><td>Delivery to <span contenteditable class="ed">[city, state]</span></td><td class="n" id="dq"></td><td class="n" id="du"></td><td class="n" id="da"></td></tr>
+<tr><td>Sales tax <span id="irt"></span></td><td></td><td></td><td class="n" id="itx"></td></tr>
+<tr class="t"><td colspan="3">Total</td><td class="n" id="itot"></td></tr>
+<tr><td colspan="3">Deposit due now (40%)</td><td class="n" id="idep"></td></tr>
+<tr><td colspan="3">Balance after inspection</td><td class="n" id="ibal"></td></tr>
+</tbody></table>
+<p class="noprint">Invoice shows: <select id="sel" onchange="calc()"><option value="1">1 unit</option><option value="2">2 units</option></select></p>
+<div class="sub">Pay by bank wire/ACH, Zelle or crypto. Details are emailed from sales@steelridgecontainer.org after you accept.</div>
+<script>
+const $=i=>document.getElementById(i),f=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function buyers(){$('b2').textContent=$('buyer').value}
+function calc(){const o={};for(const k of [1,2]){const q=k,u=+$('u'+k).value,d=+$('d'+k).value,r=+$('r'+k).value/100;
+const s=u*q,ds=d*q,tx=Math.round((s+ds)*r*100)/100,t=s+ds+tx,dp=Math.round(t*40)/100,bl=t-dp;
+$('s'+k).textContent=f(s);$('ds'+k).textContent=f(ds);$('tx'+k).textContent=f(tx);$('t'+k).textContent=f(t);$('dp'+k).textContent=f(dp);$('bl'+k).textContent=f(bl);
+o[k]={q,u,d,s,ds,tx,t,dp,bl,r}}
+const k=+$('sel').value,v=o[k];$('iq').textContent=k;$('iu').textContent=f(v.u);$('ia').textContent=f(v.s);
+$('dq').textContent=k;$('du').textContent=f(v.d);$('da').textContent=f(v.ds);$('irt').textContent='('+(v.r*100).toFixed(2)+'%)';
+$('itx').textContent=f(v.tx);$('itot').textContent=f(v.t);$('idep').textContent=f(v.dp);$('ibal').textContent=f(v.bl)}
+document.querySelectorAll('#calc input').forEach(i=>i.addEventListener('input',calc));buyers();calc();
+</script></body></html>

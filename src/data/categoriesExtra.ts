@@ -436,7 +436,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '/3-bedroom-shipping-container-homes-for-sale/',
       '/prefab-adu/',
     ],
-    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-permits-by-state/'],
+    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-permits-by-state/', '/guides/luxury-container-homes/'],
     faqs: [
       {
         question: 'How much does a tiny house container home cost?',
@@ -489,7 +489,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '/10ft-shipping-containers-for-sale/',
       '/prefab-sheds/',
     ],
-    relatedGuides: ['/guides/shipping-container-delivery-and-site-prep/', '/guides/shipping-container-sizes/'],
+    relatedGuides: ['/guides/shipping-container-delivery-and-site-prep/', '/guides/shipping-container-sizes/', '/guides/10-x-10-storage-shed-for-sale/'],
     faqs: [
       {
         question: 'Do I need a permit for a container shed?',
@@ -866,7 +866,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '/metal-storage-buildings/',
       '/10ft-shipping-containers-for-sale/',
     ],
-    relatedGuides: ['/guides/shipping-container-sizes/', '/guides/shipping-container-delivery-and-site-prep/'],
+    relatedGuides: ['/guides/shipping-container-sizes/', '/guides/shipping-container-delivery-and-site-prep/', '/guides/10-x-10-storage-shed-for-sale/'],
     featuredProducts: [
       '10ft-shipping-container-with-end-roll-up-door',
       '10-hc-used-container-with-rollup-door',

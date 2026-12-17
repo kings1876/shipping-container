@@ -165,7 +165,7 @@ export const GUIDES_GROUP_10: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/storage-containers-for-sale/', '/20ft-shipping-containers-for-sale/', '/10ft-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/20-foot-shipping-container-for-sale/', '/guides/shipping-container-sizes/', '/guides/affordable-shipping-containers/'],
+    relatedGuides: ['/guides/20-foot-shipping-container-for-sale/', '/guides/shipping-container-sizes/', '/guides/10-x-10-storage-shed-for-sale/'],
   },
 
   // ------------------------------------------------------------------ 23. PREFABRICATED HOMES (commercial)
@@ -309,6 +309,6 @@ export const GUIDES_GROUP_10: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/prefab-shipping-container-homes/', '/shipping-container-homes-for-sale/', '/tiny-house-container-homes/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-home-plans/', '/guides/shipping-container-permits-by-state/'],
+    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-home-plans/', '/guides/shipping-container-permits-by-state/', '/guides/luxury-container-homes/'],
   },
 ];

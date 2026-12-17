@@ -94,6 +94,8 @@ Updated 2026-12-01. Each guide has exactly one main keyword and two supporting k
 /guides/affordable-shipping-containers/ | affordable shipping containers (720 / 8) | cheap containers for sale (170 / 21), average price for shipping container (260 / 11)
 /guides/metal-storage-containers/ | metal storage containers (2,900 / 0) | storage shipping container for sale (320 / 21), shipping and storage containers for sale (320 / 21)
 /guides/prefabricated-shipping-container-homes/ | prefabricated shipping container homes (1,600 / 19) | pre made shipping container homes (170 / 14), pre built shipping container homes (170 / 14)
+/guides/10-x-10-storage-shed-for-sale/ | 10 x 10 storage shed for sale (590 / 0) | 10 x 12 storage shed for sale (480 / 0), 12 x 12 storage shed for sale (320 / 0)
+/guides/luxury-container-homes/ | luxury container homes (1,000 / 13) | luxury shipping container homes (590 / 12), shipping container luxury homes (590 / 9)
 
 ## 6. Trust & conversion pages
 /get-a-quote/ | Quote form (noindex not needed; internal link target)
