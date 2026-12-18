@@ -165,7 +165,7 @@ export const GUIDES_GROUP_10: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/storage-containers-for-sale/', '/20ft-shipping-containers-for-sale/', '/10ft-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/20-foot-shipping-container-for-sale/', '/guides/shipping-container-sizes/', '/guides/10-x-10-storage-shed-for-sale/'],
+    relatedGuides: ['/guides/20-foot-shipping-container-for-sale/', '/guides/shipping-container-sizes/', '/guides/reefer-containers-for-sale/'],
   },
 
   // ------------------------------------------------------------------ 23. PREFABRICATED HOMES (commercial)

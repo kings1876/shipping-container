@@ -96,6 +96,8 @@ Updated 2026-12-01. Each guide has exactly one main keyword and two supporting k
 /guides/prefabricated-shipping-container-homes/ | prefabricated shipping container homes (1,600 / 19) | pre made shipping container homes (170 / 14), pre built shipping container homes (170 / 14)
 /guides/10-x-10-storage-shed-for-sale/ | 10 x 10 storage shed for sale (590 / 0) | 10 x 12 storage shed for sale (480 / 0), 12 x 12 storage shed for sale (320 / 0)
 /guides/luxury-container-homes/ | luxury container homes (1,000 / 13) | luxury shipping container homes (590 / 12), shipping container luxury homes (590 / 9)
+/guides/reefer-containers-for-sale/ | reefer container (1,300 / 10) | refrigerated container for sale (320 / 0), 40 feet reefer container (170 / 2)
+/guides/two-story-shipping-container-homes/ | two story shipping container homes (720 / 3) | 2 story container home (880 / 0), 2 story shipping container home (720 / 0)
 
 ## 6. Trust & conversion pages
 /get-a-quote/ | Quote form (noindex not needed; internal link target)

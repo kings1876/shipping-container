@@ -526,6 +526,6 @@ export const GUIDES_GROUP_2: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/shipping-container-homes-for-sale/', '/modular-homes-for-sale/', '/prefab-shipping-container-homes/'],
-    relatedGuides: ['/guides/shipping-container-home-plans/', '/guides/pros-and-cons-of-shipping-container-homes/'],
+    relatedGuides: ['/guides/shipping-container-home-plans/', '/guides/pros-and-cons-of-shipping-container-homes/', '/guides/two-story-shipping-container-homes/'],
   },
 ];

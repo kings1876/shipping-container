@@ -114,6 +114,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/40ft-high-cube-shipping-containers-for-sale/',
     ],
     relatedGuides: [
+      '/guides/reefer-containers-for-sale/',
       '/guides/affordable-shipping-containers/',
       '/guides/53-foot-shipping-container-for-sale/',
       '/guides/how-much-is-a-shipping-container-to-buy/',
@@ -1170,6 +1171,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/affordable-prefab-homes/',
     ],
     relatedGuides: [
+      '/guides/two-story-shipping-container-homes/',
       '/guides/luxury-container-homes/',
       '/guides/prefabricated-shipping-container-homes/',
       '/guides/how-much-do-shipping-container-homes-cost/',
@@ -1267,6 +1269,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/prefab-adu/',
     ],
     relatedGuides: [
+      '/guides/two-story-shipping-container-homes/',
       '/guides/prefabricated-shipping-container-homes/',
       '/guides/how-much-do-shipping-container-homes-cost/',
       '/guides/shipping-container-home-plans/',

@@ -69,5 +69,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "10-x-10-storage-shed-for-sale-2": "fietzfotos / Pixabay",
   "luxury-container-homes-hero": "Giovanni_cg / Pixabay",
   "luxury-container-homes-1": "Sayless studios / Unsplash",
-  "luxury-container-homes-2": "John Fornander / Unsplash"
+  "luxury-container-homes-2": "John Fornander / Unsplash",
+  "reefer-containers-for-sale-hero": "Wolfgang Weiser / Unsplash",
+  "reefer-containers-for-sale-1": "Georg Pflueger / Unsplash",
+  "reefer-containers-for-sale-2": "rauschenberger / Pixabay",
+  "two-story-shipping-container-homes-hero": "André François McKenzie / Unsplash",
+  "two-story-shipping-container-homes-1": "Alef Morais / Unsplash",
+  "two-story-shipping-container-homes-2": "Hardik Panchal / Unsplash"
 };

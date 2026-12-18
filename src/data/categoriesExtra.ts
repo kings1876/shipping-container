@@ -61,6 +61,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '/metal-storage-buildings/',
     ],
     relatedGuides: [
+      '/guides/reefer-containers-for-sale/',
       '/guides/metal-storage-containers/',
       '/guides/shipping-container-sizes/',
       '/guides/shipping-container-delivery-and-site-prep/',
@@ -436,7 +437,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '/3-bedroom-shipping-container-homes-for-sale/',
       '/prefab-adu/',
     ],
-    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-permits-by-state/', '/guides/luxury-container-homes/'],
+    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-permits-by-state/', '/guides/luxury-container-homes/', '/guides/two-story-shipping-container-homes/'],
     faqs: [
       {
         question: 'How much does a tiny house container home cost?',
