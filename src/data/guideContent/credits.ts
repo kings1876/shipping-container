@@ -75,5 +75,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "reefer-containers-for-sale-2": "rauschenberger / Pixabay",
   "two-story-shipping-container-homes-hero": "André François McKenzie / Unsplash",
   "two-story-shipping-container-homes-1": "Alef Morais / Unsplash",
-  "two-story-shipping-container-homes-2": "Hardik Panchal / Unsplash"
+  "two-story-shipping-container-homes-2": "Hardik Panchal / Unsplash",
+  "container-pools-for-sale-hero": "Salman Saqib / Unsplash",
+  "container-pools-for-sale-1": "Marc Wieland / Unsplash",
+  "container-pools-for-sale-2": "Engin_Akyurt / Pixabay",
+  "custom-shipping-container-homes-hero": "Ryan Stone / Unsplash",
+  "custom-shipping-container-homes-1": "Clay Banks / Unsplash",
+  "custom-shipping-container-homes-2": "David Dvořáček / Unsplash"
 };

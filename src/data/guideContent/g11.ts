@@ -298,6 +298,6 @@ export const GUIDES_GROUP_11: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/shipping-container-homes-for-sale/', '/prefab-shipping-container-homes/', '/tiny-house-container-homes/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/prefabricated-shipping-container-homes/', '/guides/shipping-container-home-ideas/', '/guides/two-story-shipping-container-homes/'],
+    relatedGuides: ['/guides/prefabricated-shipping-container-homes/', '/guides/two-story-shipping-container-homes/', '/guides/custom-shipping-container-homes/'],
   },
 ];

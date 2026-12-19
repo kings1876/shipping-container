@@ -144,7 +144,7 @@ export const GUIDES_GROUP_12: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/shipping-containers-for-sale/', '/storage-containers-for-sale/', '/40ft-shipping-containers-for-sale/', '/20ft-shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/metal-storage-containers/', '/guides/20-foot-shipping-container-for-sale/', '/guides/40-foot-shipping-container-for-sale/'],
+    relatedGuides: ['/guides/metal-storage-containers/', '/guides/20-foot-shipping-container-for-sale/', '/guides/container-pools-for-sale/'],
   },
 
   // ------------------------------------------------------------------ 27. TWO STORY HOMES (commercial)
