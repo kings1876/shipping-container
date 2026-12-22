@@ -81,5 +81,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "container-pools-for-sale-2": "Engin_Akyurt / Pixabay",
   "custom-shipping-container-homes-hero": "Ryan Stone / Unsplash",
   "custom-shipping-container-homes-1": "Clay Banks / Unsplash",
-  "custom-shipping-container-homes-2": "David Dvořáček / Unsplash"
+  "custom-shipping-container-homes-2": "David Dvořáček / Unsplash",
+  "container-office-for-sale-hero": "Roman Kravtsov / Unsplash",
+  "container-office-for-sale-1": "Annie Spratt / Unsplash",
+  "container-office-for-sale-2": "ddzphoto / Pixabay",
+  "contemporary-shipping-container-homes-hero": "Maverick Frame / Unsplash",
+  "contemporary-shipping-container-homes-1": "Hans / Unsplash",
+  "contemporary-shipping-container-homes-2": "Andreas Andreas Conrad / Unsplash"
 };

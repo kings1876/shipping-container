@@ -272,6 +272,6 @@ export const GUIDES_GROUP_13: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/shipping-container-homes-for-sale/', '/tiny-house-container-homes/', '/prefab-shipping-container-homes/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/prefabricated-shipping-container-homes/', '/guides/shipping-container-home-plans/', '/guides/how-much-do-shipping-container-homes-cost/'],
+    relatedGuides: ['/guides/prefabricated-shipping-container-homes/', '/guides/contemporary-shipping-container-homes/', '/guides/how-much-do-shipping-container-homes-cost/'],
   },
 ];

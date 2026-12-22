@@ -100,6 +100,8 @@ Updated 2026-12-01. Each guide has exactly one main keyword and two supporting k
 /guides/two-story-shipping-container-homes/ | two story shipping container homes (720 / 3) | 2 story container home (880 / 0), 2 story shipping container home (720 / 0)
 /guides/container-pools-for-sale/ | container pool (14,800 / 11) | container swimming pool (1,900 / 3), container pool for sale (720 / 5)
 /guides/custom-shipping-container-homes/ | custom shipping container homes (170 / 14) | off grid shipping container homes (170 / 0), single shipping container home (170 / 8)
+/guides/container-office-for-sale/ | container office for sale (1,000 / 0) | mobile office for sale (880 / 0), office container for sale (1,000 / 0)
+/guides/contemporary-shipping-container-homes/ | contemporary shipping container homes (260 / 16) | cool shipping container homes (170 / 14), awesome shipping container homes (170 / 14)
 
 ## 6. Trust & conversion pages
 /get-a-quote/ | Quote form (noindex not needed; internal link target)

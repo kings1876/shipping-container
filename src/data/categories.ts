@@ -465,6 +465,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/40ft-shipping-containers-for-sale/',
     ],
     relatedGuides: [
+      '/guides/container-office-for-sale/',
       '/guides/20-foot-shipping-container-for-sale/',
       '/guides/shipping-container-sizes/',
       '/guides/buying-a-used-shipping-container-checklist/',
@@ -1171,6 +1172,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/affordable-prefab-homes/',
     ],
     relatedGuides: [
+      '/guides/contemporary-shipping-container-homes/',
       '/guides/custom-shipping-container-homes/',
       '/guides/two-story-shipping-container-homes/',
       '/guides/luxury-container-homes/',
@@ -1270,6 +1272,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/prefab-adu/',
     ],
     relatedGuides: [
+      '/guides/contemporary-shipping-container-homes/',
       '/guides/custom-shipping-container-homes/',
       '/guides/two-story-shipping-container-homes/',
       '/guides/prefabricated-shipping-container-homes/',

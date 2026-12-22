@@ -206,6 +206,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '/20ft-shipping-containers-for-sale/',
     ],
     relatedGuides: [
+      '/guides/container-office-for-sale/',
       '/guides/shipping-container-cost/',
       '/guides/shipping-container-permits-by-state/',
       '/guides/shipping-container-delivery-and-site-prep/',
@@ -438,7 +439,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '/3-bedroom-shipping-container-homes-for-sale/',
       '/prefab-adu/',
     ],
-    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-permits-by-state/', '/guides/luxury-container-homes/', '/guides/two-story-shipping-container-homes/', '/guides/custom-shipping-container-homes/'],
+    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-permits-by-state/', '/guides/luxury-container-homes/', '/guides/two-story-shipping-container-homes/', '/guides/custom-shipping-container-homes/', '/guides/contemporary-shipping-container-homes/'],
     faqs: [
       {
         question: 'How much does a tiny house container home cost?',
