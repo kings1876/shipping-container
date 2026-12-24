@@ -102,6 +102,8 @@ Updated 2026-12-01. Each guide has exactly one main keyword and two supporting k
 /guides/custom-shipping-container-homes/ | custom shipping container homes (170 / 14) | off grid shipping container homes (170 / 0), single shipping container home (170 / 8)
 /guides/container-office-for-sale/ | container office for sale (1,000 / 0) | mobile office for sale (880 / 0), office container for sale (1,000 / 0)
 /guides/contemporary-shipping-container-homes/ | contemporary shipping container homes (260 / 16) | cool shipping container homes (170 / 14), awesome shipping container homes (170 / 14)
+/guides/used-shipping-containers-for-sale-near-me/ | used shipping containers for sale near me (1,000 / 16) | 20-foot shipping container for sale near me (880 / 1), 10 foot shipping container for sale near me (480 / 0)
+/guides/container-homes-texas/ | container homes texas (390 / 22) | texas container homes (390 / 18), shipping container homes texas (210 / 18)
 
 ## 6. Trust & conversion pages
 /get-a-quote/ | Quote form (noindex not needed; internal link target)

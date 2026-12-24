@@ -226,6 +226,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/conex-boxes-for-sale/',
     ],
     relatedGuides: [
+      '/guides/used-shipping-containers-for-sale-near-me/',
       '/guides/affordable-shipping-containers/',
       '/guides/second-hand-shipping-containers-for-sale/',
       '/guides/buying-a-used-shipping-container-checklist/',
@@ -465,6 +466,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/40ft-shipping-containers-for-sale/',
     ],
     relatedGuides: [
+      '/guides/used-shipping-containers-for-sale-near-me/',
       '/guides/container-office-for-sale/',
       '/guides/20-foot-shipping-container-for-sale/',
       '/guides/shipping-container-sizes/',
@@ -724,6 +726,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/modified-shipping-containers/',
     ],
     relatedGuides: [
+      '/guides/used-shipping-containers-for-sale-near-me/',
       '/guides/10-foot-shipping-container-for-sale/',
       '/guides/shipping-container-sizes/',
       '/guides/shipping-container-permits-by-state/',
@@ -1172,6 +1175,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/affordable-prefab-homes/',
     ],
     relatedGuides: [
+      '/guides/container-homes-texas/',
       '/guides/contemporary-shipping-container-homes/',
       '/guides/custom-shipping-container-homes/',
       '/guides/two-story-shipping-container-homes/',

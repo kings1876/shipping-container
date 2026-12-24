@@ -163,7 +163,7 @@ export const GUIDES_GROUP_7: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/used-shipping-containers-for-sale/', '/20ft-shipping-containers-for-sale/', '/40ft-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/buying-a-used-shipping-container-checklist/', '/guides/shipping-container-grades-explained/', '/guides/affordable-shipping-containers/'],
+    relatedGuides: ['/guides/buying-a-used-shipping-container-checklist/', '/guides/shipping-container-grades-explained/', '/guides/used-shipping-containers-for-sale-near-me/'],
   },
 
   // ------------------------------------------------------------------ 17. HOW MUCH TO BUY (commercial)
