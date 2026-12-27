@@ -143,9 +143,9 @@ export const GUIDES_GROUP_1: GuidePageData[] = [
     category: 'sizing-pricing',
     navLabel: 'Shipping Container Cost',
     h1: 'Shipping Container Price: What a Container Really Costs in 2026',
-    title: 'Shipping Container Price Guide: What You Will Pay (2026)',
+    title: 'Shipping Container Price & Cost: What You Will Pay (2026)',
     metaDescription:
-      'Shipping container price guide with real starting prices for 10ft, 20ft and 40ft units, new vs used, and what delivery adds. Get a free quote.',
+      'How much does a shipping container cost? Real starting prices for 10ft, 20ft and 40ft units, new vs used, and what delivery adds. Get a free quote.',
     primaryKeyword: 'shipping container price',
     keywordMetrics: '1,900 / KD 2',
     supportingKeywords: ['how much do used shipping containers cost', 'price 20 foot shipping container'],

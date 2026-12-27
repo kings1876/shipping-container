@@ -14,9 +14,9 @@ export const GUIDES_GROUP_2: GuidePageData[] = [
     category: 'container-homes',
     navLabel: 'Container Home Plans',
     h1: 'Building Plans for Shipping Container Homes: Layouts That Work',
-    title: 'Building Plans for Shipping Container Homes: Layouts',
+    title: 'Building Plans for Shipping Container Homes: House Plans',
     metaDescription:
-      'Building plans for shipping container homes: 8-foot grid rules, 1 to 4 bedroom layouts, blueprint basics and what to ask before you buy.',
+      'Shipping container house plans and building plans: 8-foot grid rules, 1 to 4 bedroom layouts, blueprint basics and what to ask before you buy.',
     primaryKeyword: 'building plans for shipping container homes',
     keywordMetrics: '3,600 / KD 0',
     supportingKeywords: ['shipping container home blueprints', '4 bedroom shipping container home plans'],
@@ -35,7 +35,7 @@ export const GUIDES_GROUP_2: GuidePageData[] = [
         heading: `Building plans for shipping container homes start with the 8-foot grid`,
         paragraphs: [
           `Standard houses are designed on a flexible grid, but building plans for shipping container homes work on a fixed one. Every container is 8 feet wide and 20 or 40 feet long, with an inside width of only about 7'8". That is narrow, so a single container works best as a long, linear plan: bath at one end, then kitchen, living and sleeping areas in a row.`,
-          `Designers solve the narrow width in two ways. They place containers side by side and cut a wide opening between them, or they keep the single-container plan and use clever built-ins. The first gives a more conventional room width, and the second keeps cost and structural work to a minimum.`,
+          `Designers solve the narrow width in two ways. They place containers side by side and cut a wide opening between them, or they keep the single-container plan and use clever built-ins. The first gives a more conventional room width, and the second keeps cost and structural work to a minimum. Whether you call them shipping container house plans, container home plans or floor plans, the same grid rules apply.`,
         ],
         image: img(PLANS, '1', `Sample 40ft container studio plan showing bath, kitchen, living and sleeping zones and ways to combine modules`, `A 40ft container as a studio, and how modules combine.`),
       },
@@ -407,7 +407,7 @@ export const GUIDES_GROUP_2: GuidePageData[] = [
     h1: 'Shipping Container Homes Ideas: Layouts, Exteriors and Interiors',
     title: 'Shipping Container Homes Ideas: Layouts & Interiors',
     metaDescription:
-      'Shipping container homes ideas: compact studios, two-story stacks, courtyard plans, rooftop decks and warm interiors, with real homes to compare.',
+      'Shipping container homes ideas: compact studios, stacked container designs, courtyard plans, rooftop decks and warm interiors, with real homes to compare.',
     primaryKeyword: 'shipping container homes ideas',
     keywordMetrics: '480 / KD 16',
     supportingKeywords: ['modern shipping container homes', 'shipping container homes interior'],

@@ -37,7 +37,7 @@ export const GUIDES_GROUP_10: GuidePageData[] = [
         heading: `What are metal storage containers?`,
         paragraphs: [
           `When buyers search for metal storage containers they are usually looking for a strong, lockable store that will not rot, warp or blow over like a timber or plastic shed. A metal storage container is a steel shipping container sold for storage. It has welded steel walls, a steel floor frame, a weather-sealed roof and heavy locking doors, and it sits on your own land as a secure outbuilding.`,
-          `Every storage shipping container for sale in the US follows the same standard sizes, so you can compare them easily. The table below shows the three most popular. For all sizes, see the [container size guide](/guides/shipping-container-sizes/).`,
+          `Every storage shipping container for sale in the US follows the same standard sizes, so you can compare them easily. The table below shows the three most popular. For all sizes, see the [container size guide](/guides/shipping-container-sizes/), or browse every model in our [steel storage containers for sale](/storage-containers-for-sale/).`,
         ],
         table: {
           caption: `Metal storage container sizes`,
@@ -196,7 +196,7 @@ export const GUIDES_GROUP_10: GuidePageData[] = [
         heading: `What are prefabricated shipping container homes?`,
         paragraphs: [
           `Prefabricated shipping container homes are made from steel containers that are cut, insulated and fitted out in a factory, then delivered to your land as a finished or near-finished unit. Buyers also call them pre made shipping container homes or pre built shipping container homes. The attraction is speed and certainty: most of the work happens indoors, off site, to a fixed price, instead of over months on your land.`,
-          `They range from a compact 20ft home to multi-container villas. The sections below show real starting prices, what to expect and what to budget on top. For the build-it-yourself route, compare the [cost of container homes](/guides/how-much-do-shipping-container-homes-cost/) and the [step by step build guide](/guides/how-to-build-a-shipping-container-home/).`,
+          `They range from a compact 20ft home to multi-container villas. The sections below show real starting prices, what to expect and what to budget on top. For the build-it-yourself route, compare the [cost of container homes](/guides/how-much-do-shipping-container-homes-cost/) and the [step by step build guide](/guides/how-to-build-a-shipping-container-home/). To see finished models, browse our [prefab shipping container homes for sale](/prefab-shipping-container-homes/).`,
         ],
       },
       {
