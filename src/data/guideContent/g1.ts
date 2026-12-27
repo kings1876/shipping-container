@@ -1,6 +1,26 @@
 import { GuidePageData } from '../../types/seo';
+import { DELIVERY_RATES, US_STATES, deliveryStates } from '../deliveryRates';
 import { SIZES } from '../sizes';
 import { PUBLISHED, UPDATED, catFrom, img, price } from './helpers';
+
+const usd = (n: number) => `$${n.toLocaleString('en-US')}`;
+const delivery = (code: string) => (DELIVERY_RATES[code] === 0 ? 'Free' : usd(DELIVERY_RATES[code]));
+
+/** Every state we deliver to, three states per table row, cheapest delivery first. */
+const stateCodes = deliveryStates().sort((a, b) => DELIVERY_RATES[a] - DELIVERY_RATES[b] || US_STATES[a].localeCompare(US_STATES[b]));
+const stateRows = (() => {
+  const rows: string[][] = [];
+  for (let i = 0; i < stateCodes.length; i += 3) {
+    const row: string[] = [];
+    for (const c of stateCodes.slice(i, i + 3)) row.push(US_STATES[c], delivery(c));
+    while (row.length < 6) row.push('', '');
+    rows.push(row);
+  }
+  return rows;
+})();
+const paidRates = stateCodes.map((c) => DELIVERY_RATES[c]).filter((n) => n > 0);
+const cheapestPaid = usd(Math.min(...paidRates));
+const dearest = usd(Math.max(...paidRates));
 
 const SIZES_SLUG = 'shipping-container-sizes';
 const COST_SLUG = 'shipping-container-cost';
@@ -163,7 +183,7 @@ export const GUIDES_GROUP_1: GuidePageData[] = [
       {
         heading: `Shipping container price by size and grade`,
         paragraphs: [
-          `A shipping container price is really a set of prices, one for each size and grade. These are the current starting prices from our catalog. They are depot prices for the container itself, so delivery is extra and is quoted for your address.`,
+          `A shipping container price is really a set of prices, one for each size and grade. These are the current starting prices from our catalog, last checked in December 2026. They are depot prices for the container itself, so delivery is extra and is quoted for your address.`,
         ],
         table: {
           caption: `Current starting prices by size and grade`,
@@ -233,8 +253,13 @@ export const GUIDES_GROUP_1: GuidePageData[] = [
         heading: `What delivery adds to the cost`,
         paragraphs: [
           `Delivery is the part buyers forget. It is priced by distance and by how hard the site is to reach, so two buyers of the same container can pay different totals. A long straight driveway on level ground is cheap to serve, while a tight lot that needs a crane costs more.`,
-          `That is why we quote delivery for your ZIP code instead of showing one flat number. Read [delivery and site prep](/guides/shipping-container-delivery-and-site-prep/) to see what the driver needs, so nothing surprises you on the day.`,
+          `The table below shows our delivery price per container to every state we serve, from our Houston, TX yard. Find your state and add that figure to the container price above to get your total before sales tax. Your quote confirms the exact cost for your ZIP code and site. Read [delivery and site prep](/guides/shipping-container-delivery-and-site-prep/) to see what the driver needs, so nothing surprises you on the day.`,
         ],
+        table: {
+          caption: `Delivery price per container by state, cheapest first`,
+          headers: ['State', 'Delivery', 'State', 'Delivery', 'State', 'Delivery'],
+          rows: stateRows,
+        },
         image: img(COST_SLUG, '2', `Rows of yellow and red steel shipping containers stacked in a yard`, `Containers waiting for dispatch at a yard.`),
       },
       {
@@ -276,6 +301,18 @@ export const GUIDES_GROUP_1: GuidePageData[] = [
       {
         question: `Why do shipping container prices change?`,
         answer: `Container prices move with steel costs, import volumes and regional supply. They are usually lower near ports and higher inland.`,
+      },
+      {
+        question: `How much does a 40 foot container cost?`,
+        answer: `In our catalog a used 40ft starts at ${price('40ft-used-shipping-container')} and a one-trip (new) 40ft at ${price('40ft-one-trip-shipping-container')}. A 40ft high cube, which is one foot taller, starts at ${price('40ft-high-cube-used-shipping-container')} used and ${price('40ft-high-cube-one-trip-shipping-container')} one-trip. These are container prices before delivery and sales tax.`,
+      },
+      {
+        question: `How much does it cost to ship a 40 foot container?`,
+        answer: `Delivery is priced per state from our Houston, TX yard. It is free to Texas and runs from ${cheapestPaid} to ${dearest} across the other states we serve, as the table above shows. Your quote confirms the exact figure for your ZIP code and site access.`,
+      },
+      {
+        question: `Is it cheaper to buy a shipping container or build a shed?`,
+        answer: `It depends on the size and finish. A used 20ft starts at ${price('20ft-used-shipping-container')} for 160 square feet of steel, lockable storage that arrives ready to use, with no construction. A site-built shed needs materials, labor and sometimes a permit, so get a quote for the same floor area and compare the delivered total.`,
       },
       {
         question: `Do you rent containers?`,

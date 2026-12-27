@@ -62,6 +62,24 @@ export const GUIDES_GROUP_2: GuidePageData[] = [
         ],
       },
       {
+        heading: `Container home plans compared: size, floor area and bedrooms`,
+        paragraphs: [
+          `Use this table to match a plan to your space and budget. Floor areas are outside dimensions (each container is 8ft wide), and the example homes are real models you can price today.`,
+        ],
+        table: {
+          caption: `Container home layouts compared`,
+          headers: ['Layout', 'Outside floor area', 'Typical use', 'Example home'],
+          rows: [
+            ['One 20ft container', '160 sq ft', 'Tiny home, office or guest house', '[20ft pre-assembled home](/products/20ft-pre-assembled-container-home/)'],
+            ['One 40ft container', '320 sq ft', 'Studio or compact one-bedroom', '[40ft prefab modern home](/products/40ft-luxury-good-quality-prefab-modern-container-home/)'],
+            ['Two 40ft containers', '640 sq ft', 'Two-bedroom with a wide living space', '[2-bedroom refurbished home](/products/2-bedroom-refurbished-shipping-container-home/)'],
+            ['Three 40ft modules', '960 sq ft', '3-bedroom family home', '[3 bedroom villa](/products/luxury-3-bedroom-prefabricated-modular-container-home-villa/)'],
+            ['Four 40ft modules', '1,280 sq ft', '4-bedroom, often two levels', '[4-bedroom 2-story home](/products/4-bedroom-2-story-luxury-modular-container-home-villa/)'],
+          ],
+        },
+        quoteAfter: true,
+      },
+      {
         heading: `Shipping container home blueprints: what a complete set includes`,
         paragraphs: [
           `Shipping container home blueprints are the drawings your building department reviews and your builder follows. A complete set normally includes:`,
@@ -123,6 +141,14 @@ export const GUIDES_GROUP_2: GuidePageData[] = [
       {
         question: `What is the smallest practical container home?`,
         answer: `A single 20ft container works as a tiny home, office or guest house. For full-time living most people choose at least one 40ft high cube.`,
+      },
+      {
+        question: `How many bedrooms can fit in a 40ft container?`,
+        answer: `A 40ft container gives about 300 square feet of usable floor. That fits one bedroom with a bath, kitchen and living area in a row, or a studio. Two bedrooms in one 40ft is tight because the inside width is only about 7'8", so most two-bedroom plans join two containers.`,
+      },
+      {
+        question: `Is it cheaper to build a shipping container house?`,
+        answer: `Not always. The steel shell is inexpensive, but cutting openings, insulation, a foundation, utilities and permits add up. A ready-made prefab home starts from ${price('custom-20ft-shipping-container-house')} for a custom 20ft house, which can be easier to budget. See the [cost of container homes](/guides/how-much-do-shipping-container-homes-cost/) for the full breakdown.`,
       },
     ],
     relatedCategories: ['/shipping-container-homes-for-sale/', '/3-bedroom-shipping-container-homes-for-sale/', '/prefab-shipping-container-homes/'],
@@ -261,6 +287,10 @@ export const GUIDES_GROUP_2: GuidePageData[] = [
       {
         question: `Do I need an engineer to build a container home?`,
         answer: `Usually yes for homes. Openings, stacking and local wind, snow or seismic requirements need engineered details, and the building department often asks for a stamp.`,
+      },
+      {
+        question: `Can you legally live in a shipping container?`,
+        answer: `In many places yes, but it depends on your city, county and any HOA. A container home usually has to meet the same building, zoning and utility rules as any other house, and some areas restrict it. Check with your building department before you buy, and see our [permits by state guide](/guides/shipping-container-permits-by-state/).`,
       },
     ],
     relatedCategories: ['/40ft-high-cube-shipping-containers-for-sale/', '/shipping-container-homes-for-sale/', '/prefab-shipping-container-homes/'],

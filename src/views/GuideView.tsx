@@ -132,7 +132,7 @@ export function GuideView({ guide }: GuideViewProps) {
   const minutes = guideReadMinutes(guide);
   const toc = [
     ...guide.sections.map((s) => ({ id: slugify(s.heading), label: s.heading })),
-    ...(products.length ? [{ id: 'order-these-containers', label: 'Order these containers' }] : []),
+    ...(products.length ? [{ id: 'order-these-containers', label: 'See these containers' }] : []),
     ...(guide.faqs.length ? [{ id: 'faq', label: 'Frequently asked questions' }] : []),
   ];
 
@@ -253,7 +253,7 @@ export function GuideView({ guide }: GuideViewProps) {
 
                   {products.length > 0 && (
                     <section id="order-these-containers" className="space-y-4 scroll-mt-24">
-                      <h2 className="text-2xl font-bold text-slate-900 tracking-tight">Order these containers</h2>
+                      <h2 className="text-2xl font-bold text-slate-900 tracking-tight">See these containers</h2>
                       <p className="text-base text-slate-700 leading-relaxed">
                         These are the units readers of this guide ask about most. Prices are starting prices at the depot;
                         delivery is quoted separately for your ZIP code. Open any product to see photos, specifications
