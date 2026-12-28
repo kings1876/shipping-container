@@ -93,5 +93,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "used-shipping-containers-for-sale-near-me-2": "robergo12 / Pixabay",
   "container-homes-texas-hero": "Vilkasss / Pixabay",
   "container-homes-texas-1": "Lewis Guapo / Unsplash",
-  "container-homes-texas-2": "gabedejong / Pixabay"
+  "container-homes-texas-2": "gabedejong / Pixabay",
+  "container-home-kits-for-sale-hero": "Thomas Werneken / Unsplash",
+  "container-home-kits-for-sale-1": "Clay Banks / Unsplash",
+  "container-home-kits-for-sale-2": "Jed Owen / Unsplash",
+  "container-home-builders-hero": "Hithesh Shivakumar / Unsplash",
+  "container-home-builders-1": "Josh Beech / Unsplash",
+  "container-home-builders-2": "ValterM / Pixabay"
 };

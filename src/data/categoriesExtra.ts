@@ -439,7 +439,7 @@ export const EXTRA_CATEGORY_PAGES: CategoryPageData[] = [
       '/3-bedroom-shipping-container-homes-for-sale/',
       '/prefab-adu/',
     ],
-    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-permits-by-state/', '/guides/luxury-container-homes/', '/guides/two-story-shipping-container-homes/', '/guides/custom-shipping-container-homes/', '/guides/contemporary-shipping-container-homes/', '/guides/container-homes-texas/'],
+    relatedGuides: ['/guides/how-much-do-shipping-container-homes-cost/', '/guides/shipping-container-permits-by-state/', '/guides/luxury-container-homes/', '/guides/two-story-shipping-container-homes/', '/guides/custom-shipping-container-homes/', '/guides/contemporary-shipping-container-homes/', '/guides/container-homes-texas/', '/guides/container-home-builders/', '/guides/container-home-kits-for-sale/'],
     faqs: [
       {
         question: 'How much does a tiny house container home cost?',
