@@ -247,6 +247,12 @@ export const GUIDES_GROUP_17: GuidePageData[] = [
         image: img(STORAGE_HOMES, '2', `Bright open living and dining area with a timber table, grey chairs and large glass doors to a deck`, `A finished interior is what you are really buying, so ask for the specification in writing.`),
       },
       {
+        heading: `Storage container home or traditional build?`,
+        paragraphs: [
+          `A traditional house is built on site over many months, in all weather, and its price depends on labour and material costs that can move during the job. A storage container home is made in a workshop, so the build time is short and fixed, and you know the price of the home before work starts. The trade-offs are real, though. Steel needs good insulation to stay comfortable, openings must be framed properly, and some lenders and local offices treat container homes differently from conventional houses. Talk to your lender, insurer and planning office early, and compare the full installed cost of both routes, not only the price of the home.`,
+        ],
+      },
+      {
         heading: `Buying a shell and finishing it yourself`,
         paragraphs: [
           `Some buyers prefer to start with the container and finish it themselves. A [used 20ft container](/products/20ft-used-shipping-container/) starts at ${price('20ft-used-shipping-container')}. Be realistic about the skill and time involved, because cutting steel weakens the box unless it is framed properly. Read our [how to build a shipping container home guide](/guides/how-to-build-a-shipping-container-home/) and the [building plans guide](/guides/shipping-container-home-plans/) before you start.`,
