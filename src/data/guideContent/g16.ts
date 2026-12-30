@@ -132,7 +132,7 @@ export const GUIDES_GROUP_16: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/shipping-container-homes-for-sale/', '/tiny-house-container-homes/', '/prefab-shipping-container-homes/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/prefabricated-shipping-container-homes/', '/guides/how-to-build-a-shipping-container-home/', '/guides/how-much-do-shipping-container-homes-cost/'],
+    relatedGuides: ['/guides/prefabricated-shipping-container-homes/', '/guides/how-to-build-a-shipping-container-home/', '/guides/how-much-do-shipping-container-homes-cost/', '/guides/storage-container-homes/'],
   },
 
   // ------------------------------------------------------------------ 35. CONTAINER HOME BUILDERS (commercial)

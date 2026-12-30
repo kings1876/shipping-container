@@ -318,6 +318,6 @@ export const GUIDES_GROUP_9: GuidePageData[] = [
       },
     ],
     relatedCategories: ['/used-shipping-containers-for-sale/', '/20ft-shipping-containers-for-sale/', '/40ft-shipping-containers-for-sale/', '/shipping-containers-for-sale/'],
-    relatedGuides: ['/guides/how-much-is-a-shipping-container-to-buy/', '/guides/shipping-container-cost/', '/guides/second-hand-shipping-containers-for-sale/'],
+    relatedGuides: ['/guides/how-much-is-a-shipping-container-to-buy/', '/guides/shipping-container-cost/', '/guides/second-hand-shipping-containers-for-sale/', '/guides/sea-containers-for-sale/'],
   },
 ];

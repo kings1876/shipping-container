@@ -226,6 +226,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/conex-boxes-for-sale/',
     ],
     relatedGuides: [
+      '/guides/sea-containers-for-sale/',
       '/guides/used-shipping-containers-for-sale-near-me/',
       '/guides/affordable-shipping-containers/',
       '/guides/second-hand-shipping-containers-for-sale/',
@@ -1175,6 +1176,7 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/affordable-prefab-homes/',
     ],
     relatedGuides: [
+      '/guides/storage-container-homes/',
       '/guides/container-home-builders/',
       '/guides/container-home-kits-for-sale/',
       '/guides/container-homes-texas/',

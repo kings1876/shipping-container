@@ -99,5 +99,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "container-home-kits-for-sale-2": "Jed Owen / Unsplash",
   "container-home-builders-hero": "Hithesh Shivakumar / Unsplash",
   "container-home-builders-1": "Josh Beech / Unsplash",
-  "container-home-builders-2": "ValterM / Pixabay"
+  "container-home-builders-2": "ValterM / Pixabay",
+  "sea-containers-for-sale-hero": "Paul .T / Unsplash",
+  "sea-containers-for-sale-1": "PortCalls Asia / Unsplash",
+  "sea-containers-for-sale-2": "frank mckenna / Unsplash",
+  "storage-container-homes-hero": "we-o_rd35jq8tyqt-xkkmx / Pixabay",
+  "storage-container-homes-1": "palesa / Unsplash",
+  "storage-container-homes-2": "Clay Banks / Unsplash"
 };
