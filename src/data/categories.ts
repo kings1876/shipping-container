@@ -1176,6 +1176,8 @@ const BASE_CATEGORY_PAGES: CategoryPageData[] = [
       '/affordable-prefab-homes/',
     ],
     relatedGuides: [
+      '/guides/buy-shipping-container-home/',
+      '/guides/container-home-manufacturers/',
       '/guides/storage-container-homes/',
       '/guides/container-home-builders/',
       '/guides/container-home-kits-for-sale/',

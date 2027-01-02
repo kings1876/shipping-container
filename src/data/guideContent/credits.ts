@@ -105,5 +105,11 @@ export const GUIDE_PHOTO_CREDITS: Record<string, string> = {
   "sea-containers-for-sale-2": "frank mckenna / Unsplash",
   "storage-container-homes-hero": "we-o_rd35jq8tyqt-xkkmx / Pixabay",
   "storage-container-homes-1": "palesa / Unsplash",
-  "storage-container-homes-2": "Clay Banks / Unsplash"
+  "storage-container-homes-2": "Clay Banks / Unsplash",
+  "buy-shipping-container-home-hero": "Declan Sun / Unsplash",
+  "buy-shipping-container-home-1": "Phil Hearing / Unsplash",
+  "buy-shipping-container-home-2": "The Prototype / Unsplash",
+  "container-home-manufacturers-hero": "TECNIC Bioprocess Solutions / Unsplash",
+  "container-home-manufacturers-1": "Rook of Arts / Unsplash",
+  "container-home-manufacturers-2": "Homa Appliances / Unsplash"
 };
