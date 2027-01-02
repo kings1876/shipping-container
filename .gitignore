@@ -14,3 +14,6 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# customer invoices (contain personal details)
+invoice-template/invoices/

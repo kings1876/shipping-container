@@ -2,7 +2,7 @@ import { CATEGORY_PAGES } from '../data/categories';
 import { GUIDE_PAGES } from '../data/guides';
 import { LOCATION_PAGES } from '../data/locations';
 import { TRUST_PAGES } from '../data/trustPages';
-import { CONTACT, CONTACT_ADDRESS } from '../lib/contact';
+import { CONTACT, CONTACT_ADDRESS, WHATSAPP_URL } from '../lib/contact';
 import { AppLink } from './AppLink';
 import { Logo } from './Logo';
 
@@ -24,6 +24,11 @@ export function Footer() {
             </p>
             <div className="text-xs text-slate-400 space-y-1 font-mono tabular-nums">
               <div>{CONTACT.phone}</div>
+              <div>
+                <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                  WhatsApp {CONTACT.whatsapp}
+                </a>
+              </div>
               <div>{CONTACT.email}</div>
               <div>{CONTACT_ADDRESS}</div>
             </div>

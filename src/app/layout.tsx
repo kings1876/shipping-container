@@ -4,6 +4,7 @@ import { Analytics } from '../components/Analytics';
 import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
 import { TopBar } from '../components/TopBar';
+import { WhatsAppButton } from '../components/WhatsAppButton';
 import { SITE_NAME, SITE_URL } from '../lib/site';
 import './globals.css';
 
@@ -34,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main" className="flex-1">{children}</main>
           <Footer />
         </div>
+        <WhatsAppButton />
         <Analytics />
       </body>
     </html>

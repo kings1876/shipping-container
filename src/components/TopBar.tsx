@@ -1,5 +1,5 @@
-import { Clock, Mail, MapPin, Phone } from 'lucide-react';
-import { CONTACT, CONTACT_ADDRESS } from '../lib/contact';
+import { Clock, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { CONTACT, CONTACT_ADDRESS, WHATSAPP_URL } from '../lib/contact';
 
 const item = 'inline-flex items-center gap-2 whitespace-nowrap';
 const icon = 'w-4 h-4 text-orange-500 shrink-0';
@@ -11,6 +11,10 @@ export function TopBar() {
         <a href={`tel:${CONTACT.phoneE164}`} className={`${item} hover:text-white`}>
           <Phone className={icon} aria-hidden="true" />
           {CONTACT.phone}
+        </a>
+        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className={`${item} hover:text-white`}>
+          <MessageCircle className={icon} aria-hidden="true" />
+          WhatsApp
         </a>
         <a href={`mailto:${CONTACT.email}`} className={`${item} hover:text-white`}>
           <Mail className={icon} aria-hidden="true" />
